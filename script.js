@@ -73,29 +73,61 @@ const pilihPaket = document.getElementById("paket");
 
 let daftarPaket = [];
 
+const pilihProdiku = document.getElementById("prodiku");
+
+function isiPilihanPaket() {
+  const prodiku = pilihProdiku.value;
+  const lama = pilihPaket.value;
+  pilihPaket.replaceChildren(new Option("Semua matkul", ""));
+
+  for (const jenis of ["Spesialisasi", "Minor"]) {
+    const isi = daftarPaket
+      .filter((paket) => paket.jenis === jenis)
+      .filter((paket) => !prodiku || (jenis === "Spesialisasi") === (paket.prodi === prodiku))
+      .map((paket) => {
+        const prodi = daftarKode[paket.prodi] ?? paket.prodi;
+        return { id: paket.id, teks: `${prodi}: ${paket.nama} (${paket.sks} SKS)` };
+      })
+      .sort((a, b) => a.teks.localeCompare(b.teks));
+
+    if (isi.length === 0) continue;
+
+    const grup = document.createElement("optgroup");
+    grup.label = jenis;
+    for (const { id, teks } of isi) {
+      grup.append(new Option(teks, id));
+    }
+    pilihPaket.append(grup);
+  }
+
+  pilihPaket.value = lama;
+  if (pilihPaket.selectedIndex === -1) pilihPaket.value = "";
+}
+
+function isiPilihanProdiku() {
+  const urut = Object.entries(daftarKode)
+    .filter(([awalan]) => awalan !== "WI" && awalan !== "WF")
+    .sort((a, b) => a[1].localeCompare(b[1]));
+
+  for (const [awalan, nama] of urut) {
+    pilihProdiku.add(new Option(nama, awalan));
+  }
+
+  try {
+    pilihProdiku.value = localStorage.getItem("prodiku") ?? "";
+  } catch (error) {
+    console.warn(error);
+  }
+}
+
 async function muatPaket() {
   try {
     const respons = await fetch("data/peminatan.json");
     if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
 
     daftarPaket = await respons.json();
-    for (const jenis of ["Spesialisasi", "Minor"]) {
-      const grup = document.createElement("optgroup");
-      grup.label = jenis;
-
-      const isi = daftarPaket
-        .filter((paket) => paket.jenis === jenis)
-        .map((paket) => {
-          const prodi = daftarKode[paket.prodi] ?? paket.prodi;
-          return { id: paket.id, teks: `${prodi}: ${paket.nama} (${paket.sks} SKS)` };
-        })
-        .sort((a, b) => a.teks.localeCompare(b.teks));
-
-      for (const { id, teks } of isi) {
-        grup.append(new Option(teks, id));
-      }
-      pilihPaket.append(grup);
-    }
+    isiPilihanProdiku();
+    isiPilihanPaket();
   } catch (error) {
     console.error(error);
     pilihPaket.disabled = true;
@@ -210,4 +242,13 @@ pilihProdi.addEventListener("change", ubahPilihan);
 pilihSemester.addEventListener("change", ubahPilihan);
 pilihJenis.addEventListener("change", ubahPilihan);
 pilihPaket.addEventListener("change", ubahPilihan);
+pilihProdiku.addEventListener("change", () => {
+  try {
+    localStorage.setItem("prodiku", pilihProdiku.value);
+  } catch (error) {
+    console.warn(error);
+  }
+  isiPilihanPaket();
+  ubahPilihan();
+});
 mulai();
