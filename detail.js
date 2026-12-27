@@ -48,10 +48,15 @@ function tambahTombolUsul(mk) {
 }
 
 function tambahTabel(judulBagian, judulKolom, baris) {
-  if (baris.length === 0) return;
-
   const h2 = document.createElement("h2");
   h2.textContent = judulBagian;
+
+  if (baris.length === 0) {
+    const p = document.createElement("p");
+    p.textContent = "Belum ada data resmi.";
+    wadah.append(h2, p);
+    return;
+  }
 
   const tabel = document.createElement("table");
   const kepala = tabel.createTHead().insertRow();
@@ -74,14 +79,16 @@ function tambahTabel(judulBagian, judulKolom, baris) {
 
 function tambahTabelIndeks(indeks) {
   const daftar = Object.entries(indeks ?? {});
-  if (daftar.length === 0) return;
 
   const baris = daftar.map(([huruf, batas], i) =>
     i === 0
       ? [huruf, `NA ≥ ${batas}`]
       : [huruf, `${batas} ≤ NA < ${daftar[i - 1][1]}`]
   );
-  baris.push(["E", `NA < ${daftar[daftar.length - 1][1]}`]);
+
+  if (daftar.length > 0) {
+    baris.push(["E", `NA < ${daftar[daftar.length - 1][1]}`]);
+  }
 
   tambahTabel("Batas Indeks", ["Indeks", "Rentang Nilai"], baris);
 }
