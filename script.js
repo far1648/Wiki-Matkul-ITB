@@ -63,14 +63,20 @@ function awalanKode(kode) {
   return kode.match(/^[A-Z]+/)?.[0] ?? "";
 }
 
+const pilihSemester = document.getElementById("semester");
+
+let semesterMatkul = {};
+
 function saringDaftar() {
   const kata = inputCari.value.trim().toLowerCase();
   const prodi = pilihProdi.value;
+  const semester = Number(pilihSemester.value);
 
   const hasil = semuaMatkul.filter((mk) => {
     const cocokKata = `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata);
     const cocokProdi = !prodi || awalanKode(mk.kode) === prodi;
-    return cocokKata && cocokProdi;
+    const cocokSemester = !semester || (semesterMatkul[mk.kode] ?? []).includes(semester);
+    return cocokKata && cocokProdi && cocokSemester;
   });
 
   tampilkanDaftar(hasil);
@@ -92,10 +98,26 @@ async function muatProdi() {
   }
 }
 
+async function muatSemester() {
+  try {
+    const respons = await fetch("data/semester.json");
+    if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
+
+    semesterMatkul = await respons.json();
+    for (let i = 1; i <= 8; i++) {
+      pilihSemester.add(new Option(`Semester ${i}`, i));
+    }
+  } catch (error) {
+    console.error(error);
+    pilihSemester.disabled = true;
+  }
+}
+
 function simpanPilihan() {
   try {
     sessionStorage.setItem("cari", inputCari.value);
     sessionStorage.setItem("prodi", pilihProdi.value);
+    sessionStorage.setItem("semester", pilihSemester.value);
   } catch (error) {
     console.warn(error);
   }
@@ -105,6 +127,7 @@ function pulihkanPilihan() {
   try {
     inputCari.value = sessionStorage.getItem("cari") ?? "";
     pilihProdi.value = sessionStorage.getItem("prodi") ?? "";
+    pilihSemester.value = sessionStorage.getItem("semester") ?? "";
   } catch (error) {
     console.warn(error);
   }
@@ -116,7 +139,7 @@ function ubahPilihan() {
 }
 
 async function mulai() {
-  await Promise.all([muatData(), muatProdi()]);
+  await Promise.all([muatData(), muatProdi(), muatSemester()]);
   if (semuaMatkul.length === 0) return;
 
   pulihkanPilihan();
@@ -125,4 +148,5 @@ async function mulai() {
 
 inputCari.addEventListener("input", ubahPilihan);
 pilihProdi.addEventListener("change", ubahPilihan);
+pilihSemester.addEventListener("change", ubahPilihan);
 mulai();
