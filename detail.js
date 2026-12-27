@@ -47,20 +47,36 @@ function tambahTombolUsul(mk) {
   wadah.append(p);
 }
 
-function formatIndeks(indeks) {
+function tambahTabelIndeks(indeks) {
   const daftar = Object.entries(indeks ?? {});
-  if (daftar.length === 0) return [];
+  if (daftar.length === 0) return;
 
-  const baris = daftar.map(([huruf, batas], i) => {
-    if (i === 0) return `${huruf}: NA ≥ ${batas}`;
-    const batasAtas = daftar[i - 1][1];
-    return `${huruf}: ${batas} ≤ NA < ${batasAtas}`;
-  });
+  const baris = daftar.map(([huruf, batas], i) =>
+    i === 0
+      ? [huruf, `NA ≥ ${batas}`]
+      : [huruf, `${batas} ≤ NA < ${daftar[i - 1][1]}`]
+  );
+  baris.push(["E", `NA < ${daftar[daftar.length - 1][1]}`]);
 
-  const [, batasBawah] = daftar[daftar.length - 1];
-  baris.push(`E: NA < ${batasBawah}`);
+  const h2 = document.createElement("h2");
+  h2.textContent = "Batas Indeks";
 
-  return baris;
+  const tabel = document.createElement("table");
+  const kepala = tabel.createTHead().insertRow();
+  for (const teks of ["Indeks", "Rentang Nilai"]) {
+    const th = document.createElement("th");
+    th.textContent = teks;
+    kepala.append(th);
+  }
+
+  const badan = tabel.createTBody();
+  for (const [huruf, rentang] of baris) {
+    const tr = badan.insertRow();
+    tr.insertCell().textContent = huruf;
+    tr.insertCell().textContent = rentang;
+  }
+
+  wadah.append(h2, tabel);
 }
 
 function tampilkanDetail(mk, kelompok) {
@@ -78,7 +94,7 @@ function tampilkanDetail(mk, kelompok) {
     "Bobot Penilaian",
     Object.entries(mk.bobot).map(([komponen, persen]) => `${komponen}: ${persen}%`)
   );
-  tambahBagian("Batas Indeks", formatIndeks(mk.indeks));
+  tambahTabelIndeks(mk.indeks);
   tambahBagian("Tips Belajar", mk.tips);
   tambahBagian("Referensi", mk.referensi);
   tambahTombolUsul(mk);

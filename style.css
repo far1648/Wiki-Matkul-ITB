@@ -86,3 +86,20 @@ footer {
   color: #6b7280;
   border-top: 1px solid #d1d5db;
 }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 8px 12px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+}
+
+th {
+  background: #e5e7eb;
+}
