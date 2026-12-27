@@ -53,8 +53,6 @@ async function muatData() {
   }
 }
 
-muatData();
-
 const inputCari = document.getElementById("cari");
 const pilihProdi = document.getElementById("prodi");
 
@@ -89,6 +87,37 @@ async function muatProdi() {
   }
 }
 
-inputCari.addEventListener("input", saringDaftar);
-pilihProdi.addEventListener("change", saringDaftar);
-muatProdi();
+function simpanPilihan() {
+  try {
+    sessionStorage.setItem("cari", inputCari.value);
+    sessionStorage.setItem("prodi", pilihProdi.value);
+  } catch (error) {
+    console.warn(error);
+  }
+}
+
+function pulihkanPilihan() {
+  try {
+    inputCari.value = sessionStorage.getItem("cari") ?? "";
+    pilihProdi.value = sessionStorage.getItem("prodi") ?? "";
+  } catch (error) {
+    console.warn(error);
+  }
+}
+
+function ubahPilihan() {
+  simpanPilihan();
+  saringDaftar();
+}
+
+async function mulai() {
+  await Promise.all([muatData(), muatProdi()]);
+  if (semuaMatkul.length === 0) return;
+
+  pulihkanPilihan();
+  saringDaftar();
+}
+
+inputCari.addEventListener("input", ubahPilihan);
+pilihProdi.addEventListener("change", ubahPilihan);
+mulai();
