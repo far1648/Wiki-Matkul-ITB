@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  line-height: 1.25;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+input[type="search"] {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+#daftar-matkul {
+  padding: 0;
+  list-style: none;
+}
+
+#daftar-matkul li {
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+#daftar-matkul h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+#daftar-matkul p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+#pesan {
+  text-align: center;
+  color: #6b7280;
+}
+
+#detail h2 {
+  margin-top: 24px;
+  font-size: 1.15rem;
+  border-bottom: 1px solid #d1d5db;
+}
