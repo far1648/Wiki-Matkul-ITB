@@ -52,7 +52,7 @@ function tampilkanDetail(mk, kelompok) {
   judul.textContent = mk.nama;
 
   const info = [`${mk.sks} SKS`, `Kelompok: ${kelompok}`];
-    if (mk.kode) info.push(`Kode: ${mk.kode}`);
+  if (mk.kode) info.push(`Kode: ${mk.kode}`);
   if (mk.semester) info.push(`Semester: ${mk.semester}`);
 
   tambahBagian("Informasi", info);
