@@ -21940,8 +21940,11 @@
     "sks": 4,
     "semester": 1,
     "prodi": "Lintas prodi (43)",
-    "deskripsi": [],
-    "prasyarat": [],
+    "deskripsi": [
+      "Matematika I adalah bagian pertama dari rangkaian kalkulus untuk bidang sains dan rekayasa.",
+      "Materinya meliputi sistem bilangan real dan pertaksamaan, fungsi dan limit, turunan beserta penggunaannya, integral beserta penggunaannya, serta fungsi transenden."
+    ],
+    "prasyarat": ["Tidak ada prasyarat mata kuliah (diambil di semester 1)"],
     "bobot": {
       "UTS": 35,
       "UAS": 35,
@@ -21949,8 +21952,15 @@
       "Kuis": 10,
       "Proyek": 10
     },
-    "tips": [],
-    "referensi": [],
+    "tips": [
+      "Kuatkan dulu aljabar, pertaksamaan, dan trigonometri SMA.",
+      "Pahami arti limit, turunan, dan integral, jangan hanya menghafal rumus.",
+      "Kerjakan latihan secara rutin, lalu ulangi soal yang salah tanpa melihat pembahasan.",
+      "UTS dan UAS bernilai 70%, jadi berlatihlah soal ujian dengan batas waktu."
+    ],
+    "referensi": [
+      "Varberg, Purcell, dan Rigdon, Calculus, edisi ke-9 (buku teks pada Kurikulum 2013; cek buku acuan terbaru ke dosen)"
+    ],
     "indeks": {
       "A": 80,
       "AB": 73,
