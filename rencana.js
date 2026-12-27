@@ -115,6 +115,7 @@ async function mulai() {
     if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
 
     semuaMatkul = await respons.json();
+    await muatPaket();
     tampilkanRencana();
   } catch (error) {
     console.error(error);
