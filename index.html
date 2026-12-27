@@ -8,38 +8,45 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="utama">
   <main>
     <h1>Wiki Mata Kuliah ITB</h1>
-    <p><a href="https://far1648.github.io/Kalkulator-Nilai-Indeks-ITB">Buka Kalkulator Nilai →</a></p>
-    <p><a href="rencana.html">Lihat Rencanaku →</a></p>
-    <label for="cari">Cari mata kuliah</label>
-    <input type="search" id="cari" placeholder="Contoh: Matematika Diskrit">
+    <p class="menu">
+      <a href="rencana.html">Rencanaku →</a>
+      <a href="https://far1648.github.io/Kalkulator-Nilai-Indeks-ITB">Kalkulator Nilai →</a>
+    </p>
 
-    <label for="prodiku">Prodi saya</label>
-    <select id="prodiku">
-      <option value="">Belum dipilih (tampilkan semua)</option>
-    </select>
-    <label for="paket">Spesialisasi / Minor</label>
-    <select id="paket">
-      <option value="">Semua matkul</option>
-    </select>
-    <label for="prodi">Kelompok Matkul</label>
-    <select id="prodi">
-      <option value="">Semua Kelompok</option>
-    </select>
-     <label for="semester">Semester</label>
-    <select id="semester">
-      <option value="">Semua semester</option>
-    </select>
-      <label for="jenis">Jenis</label>
-    <select id="jenis">
-      <option value="">Semua jenis</option>
-      <option value="wajib">Kurikulum wajib</option>
-      <option value="luar">Di luar kurikulum wajib</option>
-    </select>
+    <input type="search" id="cari" aria-label="Cari mata kuliah" placeholder="Cari nama atau kode matkul">
 
-    <p id="pesan" hidden></p>
+    <div class="filter">
+      <label>Prodi saya
+        <select id="prodiku">
+          <option value="">Belum dipilih</option>
+        </select>
+      </label>
+      <label>Spesialisasi / Minor
+        <select id="paket">
+          <option value="">Semua matkul</option>
+        </select>
+      </label>
+      <label>Kelompok
+        <select id="prodi">
+          <option value="">Semua</option>
+        </select>
+      </label>
+      <label>Semester
+        <select id="semester">
+          <option value="">Semua</option>
+        </select>
+      </label>
+      <label>Jenis
+        <select id="jenis">
+          <option value="">Semua</option>
+          <option value="wajib">Kurikulum wajib</option>
+          <option value="luar">Di luar kurikulum wajib</option>
+        </select>
+      </label>
+    </div>
     <ul id="daftar-matkul"></ul>
     <footer>
       Wiki ini buatan mahasiswa dan bukan situs resmi ITB. Cek bobot penilaian

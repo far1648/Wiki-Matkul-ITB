@@ -172,3 +172,52 @@ button {
 progress {
   width: 100%;
 }
+
+.utama main {
+  padding-top: 12px;
+}
+
+.utama h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 4px 0 12px;
+}
+
+.filter {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.filter label {
+  min-width: 0;
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.utama select,
+.utama input[type="search"] {
+  padding: 6px 8px;
+  font-size: 0.9rem;
+}
+
+.utama #daftar-matkul li {
+  margin-bottom: 6px;
+  padding: 8px 12px;
+}
+
+.utama #daftar-matkul h2 {
+  font-size: 1rem;
+}
+
+.utama #daftar-matkul p {
+  margin: 0;
+  font-size: 0.8rem;
+}
