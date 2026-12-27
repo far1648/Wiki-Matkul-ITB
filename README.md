@@ -1,17 +1,31 @@
 # Wiki Mata Kuliah ITB
 
-Wiki mata kuliah ITB buatan mahasiswa. **Bukan situs resmi ITB.**
+Wiki mata kuliah ITB buatan mahasiswa, untuk membantu memilih
+matkul yang akan diambil. **Bukan situs resmi ITB.**
 
 Buka di: https://far1648.github.io/Wiki-Matkul-ITB/
 
 ## Fitur
 
 - Cari mata kuliah berdasarkan nama atau kode
-- Filter per kelompok kode dan semester
+- Filter per kelompok kode, semester, dan jenis (wajib atau di luar
+  kurikulum wajib)
+- Filter spesialisasi dan minor sesuai prodi
 - Halaman detail berisi penjelasan, bobot penilaian, dan batas indeks
+- **Rencanaku**: simpan matkul incaran, lihat total SKS dan progres
+  paket
+- Mode gelap mengikuti pengaturan perangkat
 
-Bobot dan batas indeks tidak tersedia untuk semua matkul.
-Cek kembali ke dosen pengampu. Silabus resmi ada di
+Rencanaku dan pilihan prodi disimpan di browser masing-masing.
+
+## Keterbatasan data
+
+- Bobot dan batas indeks tidak tersedia untuk semua matkul.
+- Daftar spesialisasi dan minor belum tentu lengkap, dan sebagian
+  kode matkulnya belum ada di database.
+- Progres SKS yang penuh belum tentu memenuhi syarat paket.
+
+Cek kembali ke dosen pengampu dan
 [SIX](https://six.itb.ac.id/pub/kur2024).
 
 ## Ikut menambah penjelasan
@@ -27,8 +41,9 @@ Perlu akun GitHub.
 
 ## Isi folder `data`
 
-| File            | Isi                                  |
-| --------------- | ------------------------------------ |
-| `matkul.json`   | Data dan penjelasan tiap mata kuliah |
-| `kode.json`     | Nama kelompok untuk tiap awalan kode |
-| `semester.json` | Semester tiap mata kuliah            |
+| File              | Isi                                  |
+| ----------------- | ------------------------------------ |
+| `matkul.json`     | Data dan penjelasan tiap mata kuliah |
+| `kode.json`       | Nama kelompok untuk tiap awalan kode |
+| `semester.json`   | Semester tiap mata kuliah            |
+| `peminatan.json`  | Daftar spesialisasi dan minor        |
