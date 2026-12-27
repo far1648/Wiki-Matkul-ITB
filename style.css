@@ -110,3 +110,51 @@ nav {
   justify-content: space-between;
   gap: 8px;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    color: #e5e7eb;
+    background: #111827;
+  }
+
+  a {
+    color: #93c5fd;
+  }
+
+  select,
+  input[type="search"] {
+    color: #e5e7eb;
+    background: #1f2937;
+    border-color: #4b5563;
+  }
+
+  #daftar-matkul li,
+  table {
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  th,
+  td {
+    border-color: #374151;
+  }
+
+  th {
+    background: #374151;
+  }
+
+  #daftar-matkul p,
+  #pesan,
+  footer {
+    color: #9ca3af;
+  }
+
+  #detail h2,
+  footer {
+    border-color: #374151;
+  }
+}
