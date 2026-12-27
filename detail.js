@@ -47,6 +47,31 @@ function tambahTombolUsul(mk) {
   wadah.append(p);
 }
 
+function tambahTabel(judulBagian, judulKolom, baris) {
+  if (baris.length === 0) return;
+
+  const h2 = document.createElement("h2");
+  h2.textContent = judulBagian;
+
+  const tabel = document.createElement("table");
+  const kepala = tabel.createTHead().insertRow();
+  for (const teks of judulKolom) {
+    const th = document.createElement("th");
+    th.textContent = teks;
+    kepala.append(th);
+  }
+
+  const badan = tabel.createTBody();
+  for (const isi of baris) {
+    const tr = badan.insertRow();
+    for (const teks of isi) {
+      tr.insertCell().textContent = teks;
+    }
+  }
+
+  wadah.append(h2, tabel);
+}
+
 function tambahTabelIndeks(indeks) {
   const daftar = Object.entries(indeks ?? {});
   if (daftar.length === 0) return;
@@ -58,25 +83,7 @@ function tambahTabelIndeks(indeks) {
   );
   baris.push(["E", `NA < ${daftar[daftar.length - 1][1]}`]);
 
-  const h2 = document.createElement("h2");
-  h2.textContent = "Batas Indeks";
-
-  const tabel = document.createElement("table");
-  const kepala = tabel.createTHead().insertRow();
-  for (const teks of ["Indeks", "Rentang Nilai"]) {
-    const th = document.createElement("th");
-    th.textContent = teks;
-    kepala.append(th);
-  }
-
-  const badan = tabel.createTBody();
-  for (const [huruf, rentang] of baris) {
-    const tr = badan.insertRow();
-    tr.insertCell().textContent = huruf;
-    tr.insertCell().textContent = rentang;
-  }
-
-  wadah.append(h2, tabel);
+  tambahTabel("Batas Indeks", ["Indeks", "Rentang Nilai"], baris);
 }
 
 function tampilkanDetail(mk, kelompok) {
@@ -90,9 +97,10 @@ function tampilkanDetail(mk, kelompok) {
   tambahBagian("Informasi", info);
   tambahPenjelasan(mk.deskripsi);
   tambahBagian("Prasyarat", mk.prasyarat);
-  tambahBagian(
+  tambahTabel(
     "Bobot Penilaian",
-    Object.entries(mk.bobot).map(([komponen, persen]) => `${komponen}: ${persen}%`)
+    ["Komponen", "Bobot"],
+    Object.entries(mk.bobot).map(([komponen, persen]) => [komponen, `${persen}%`])
   );
   tambahTabelIndeks(mk.indeks);
   tambahBagian("Tips Belajar", mk.tips);
