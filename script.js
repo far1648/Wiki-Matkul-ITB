@@ -134,8 +134,21 @@ async function muatPaket() {
   }
 }
 
+function teksCari(mk) {
+  return [
+    mk.nama,
+    mk.kode,
+    ...(mk.deskripsi ?? []),
+    ...(mk.tips ?? []),
+    ...(mk.referensi ?? []),
+    ...(mk.prasyarat ?? []),
+  ]
+    .join(" ")
+    .toLowerCase();
+}
+
 function saringDaftar() {
-  const kata = inputCari.value.trim().toLowerCase();
+ const kataKunci = inputCari.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const paket = daftarPaket.find((p) => p.id === pilihPaket.value);
   const kodePaket = paket ? new Set(paket.matkul) : null;
 
@@ -149,7 +162,8 @@ function saringDaftar() {
 
   const hasil = semuaMatkul.filter((mk) => {
     const wajib = mk.kode in semesterMatkul;
-    const cocokKata = `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata);
+    const teks = teksCari(mk);
+    const cocokKata = kataKunci.every((kata) => teks.includes(kata));
     const cocokPaket = !kodePaket || kodePaket.has(mk.kode);
     const cocokProdi = !prodi || awalanKode(mk.kode) === prodi;
     const cocokSemester = !semester || (semesterMatkul[mk.kode] ?? []).includes(semester);
