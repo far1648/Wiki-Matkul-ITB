@@ -47,6 +47,22 @@ function tambahTombolUsul(mk) {
   wadah.append(p);
 }
 
+function formatIndeks(indeks) {
+  const daftar = Object.entries(indeks ?? {});
+  if (daftar.length === 0) return [];
+
+  const baris = daftar.map(([huruf, batas], i) => {
+    if (i === 0) return `${huruf}: NA ≥ ${batas}`;
+    const batasAtas = daftar[i - 1][1];
+    return `${huruf}: ${batas} ≤ NA < ${batasAtas}`;
+  });
+
+  const [, batasBawah] = daftar[daftar.length - 1];
+  baris.push(`E: NA < ${batasBawah}`);
+
+  return baris;
+}
+
 function tampilkanDetail(mk, kelompok) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
@@ -62,10 +78,7 @@ function tampilkanDetail(mk, kelompok) {
     "Bobot Penilaian",
     Object.entries(mk.bobot).map(([komponen, persen]) => `${komponen}: ${persen}%`)
   );
-   tambahBagian(
-    "Batas Indeks",
-    Object.entries(mk.indeks ?? {}).map(([indeks, batas]) => `${indeks}: nilai ≥ ${batas}`)
-  );
+  tambahBagian("Batas Indeks", formatIndeks(mk.indeks));
   tambahBagian("Tips Belajar", mk.tips);
   tambahBagian("Referensi", mk.referensi);
   tambahTombolUsul(mk);
