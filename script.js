@@ -69,24 +69,71 @@ const pilihSemester = document.getElementById("semester");
 let semesterMatkul = {};
 const pilihJenis = document.getElementById("jenis");
 
+const pilihPaket = document.getElementById("paket");
+
+let daftarPaket = [];
+
+async function muatPaket() {
+  try {
+    const respons = await fetch("data/peminatan.json");
+    if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
+
+    daftarPaket = await respons.json();
+    for (const jenis of ["Spesialisasi", "Minor"]) {
+      const grup = document.createElement("optgroup");
+      grup.label = jenis;
+
+      const isi = daftarPaket
+        .filter((paket) => paket.jenis === jenis)
+        .map((paket) => {
+          const prodi = daftarKode[paket.prodi] ?? paket.prodi;
+          return { id: paket.id, teks: `${prodi}: ${paket.nama} (${paket.sks} SKS)` };
+        })
+        .sort((a, b) => a.teks.localeCompare(b.teks));
+
+      for (const { id, teks } of isi) {
+        grup.append(new Option(teks, id));
+      }
+      pilihPaket.append(grup);
+    }
+  } catch (error) {
+    console.error(error);
+    pilihPaket.disabled = true;
+  }
+}
+
 function saringDaftar() {
   const kata = inputCari.value.trim().toLowerCase();
-  const prodi = pilihProdi.value;
-  const jenis = pilihJenis.value;
+  const paket = daftarPaket.find((p) => p.id === pilihPaket.value);
+  const kodePaket = paket ? new Set(paket.matkul) : null;
 
-  pilihSemester.disabled = jenis === "luar";
-  const semester = jenis === "luar" ? 0 : Number(pilihSemester.value);
+  const prodi = paket ? "" : pilihProdi.value;
+  const jenis = paket ? "" : pilihJenis.value;
+  const semester = paket || jenis === "luar" ? 0 : Number(pilihSemester.value);
+
+  pilihProdi.disabled = Boolean(paket);
+  pilihJenis.disabled = Boolean(paket);
+  pilihSemester.disabled = Boolean(paket) || jenis === "luar";
 
   const hasil = semuaMatkul.filter((mk) => {
     const wajib = mk.kode in semesterMatkul;
     const cocokKata = `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata);
+    const cocokPaket = !kodePaket || kodePaket.has(mk.kode);
     const cocokProdi = !prodi || awalanKode(mk.kode) === prodi;
     const cocokSemester = !semester || (semesterMatkul[mk.kode] ?? []).includes(semester);
     const cocokJenis = !jenis || (jenis === "wajib") === wajib;
-    return cocokKata && cocokProdi && cocokSemester && cocokJenis;
+    return cocokKata && cocokPaket && cocokProdi && cocokSemester && cocokJenis;
   });
 
   tampilkanDaftar(hasil);
+
+  if (paket) {
+    const ada = new Set(semuaMatkul.map((mk) => mk.kode));
+    const hilang = paket.matkul.filter((kode) => !ada.has(kode));
+    if (hilang.length > 0) {
+      tampilkanPesan(`Belum ada di database: ${hilang.join(", ")}`);
+    }
+  }
 }
 
 async function muatProdi() {
@@ -126,6 +173,7 @@ function simpanPilihan() {
     sessionStorage.setItem("prodi", pilihProdi.value);
     sessionStorage.setItem("semester", pilihSemester.value);
     sessionStorage.setItem("jenis", pilihJenis.value);
+    sessionStorage.setItem("paket", pilihPaket.value);
   } catch (error) {
     console.warn(error);
   }
@@ -137,6 +185,7 @@ function pulihkanPilihan() {
     pilihProdi.value = sessionStorage.getItem("prodi") ?? "";
     pilihSemester.value = sessionStorage.getItem("semester") ?? "";
     pilihJenis.value = sessionStorage.getItem("jenis") ?? "";
+    pilihPaket.value = sessionStorage.getItem("paket") ?? "";
   } catch (error) {
     console.warn(error);
   }
@@ -159,4 +208,5 @@ inputCari.addEventListener("input", ubahPilihan);
 pilihProdi.addEventListener("change", ubahPilihan);
 pilihSemester.addEventListener("change", ubahPilihan);
 pilihJenis.addEventListener("change", ubahPilihan);
+pilihPaket.addEventListener("change", ubahPilihan);
 mulai();
