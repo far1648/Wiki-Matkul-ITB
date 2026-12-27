@@ -38,3 +38,16 @@ async function muatData() {
 }
 
 muatData();
+
+const inputCari = document.getElementById("cari");
+
+inputCari.addEventListener("input", () => {
+  const kata = inputCari.value.trim().toLowerCase();
+
+  const hasil = semuaMatkul.filter((mk) =>
+    `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata)
+  );
+
+  tampilkanDaftar(hasil);
+  tampilkanPesan(hasil.length === 0 ? "Mata kuliah tidak ditemukan." : "");
+});
