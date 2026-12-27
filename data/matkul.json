@@ -12479,32 +12479,22 @@
     "tips": [],
     "referensi": []
   },
-  {
+ {
     "id": "FI1101",
     "kode": "FI1101",
     "nama": "Fisika Dasar I",
     "sks": 3,
     "semester": 1,
     "prodi": "Lintas prodi (43)",
-    "deskripsi": [],
+    "deskripsi": [
+      "Dasar-dasar fisika, terutama mekanika.",
+      "Materinya meliputi pengukuran dan satuan, kinematika, hukum Newton, usaha dan energi, impuls dan momentum, gerak rotasi, serta elastisitas dan osilasi."
+    ],
     "prasyarat": [],
-    "bobot": {
-      "UTS": 30,
-      "UAS": 30,
-      "Tugas": 15,
-      "Kuis": 15,
-      "Proyek": 10
-    },
+    "bobot": { "UTS": 30, "UAS": 30, "Tugas": 15, "Kuis": 15, "Proyek": 10 },
     "tips": [],
     "referensi": [],
-    "indeks": {
-      "A": 75,
-      "AB": 68,
-      "B": 60,
-      "BC": 55,
-      "C": 50,
-      "D": 45
-    }
+    "indeks": { "A": 75, "AB": 68, "B": 60, "BC": 55, "C": 50, "D": 45 }
   },
   {
     "id": "FI1201",
@@ -16596,7 +16586,7 @@
     "tips": [],
     "referensi": []
   },
-  {
+    {
     "id": "IF1220",
     "kode": "IF1220",
     "nama": "Matematika Diskrit",
@@ -16604,17 +16594,11 @@
     "semester": 2,
     "prodi": "Teknik Informatika",
     "deskripsi": [
-      "Matematika Diskrit mempelajari objek yang terpisah dan bisa dicacah, bukan yang kontinu.",
-      "Topik yang umum dibahas antara lain logika, himpunan, kombinatorika, dan graf."
+      "Mempelajari objek yang terpisah dan bisa dicacah, sebagai dasar matematika untuk informatika.",
+      "Di antara topiknya ada logika, himpunan, relasi dan fungsi, induksi matematika, serta aljabar Boolean."
     ],
     "prasyarat": [],
-    "bobot": {
-      "UTS": 30,
-      "UAS": 30,
-      "Kuis": 30,
-      "Makalah": 7.5,
-      "Kehadiran": 2.5
-    },
+    "bobot": { "UTS": 30, "UAS": 30, "Kuis": 30, "Makalah": 7.5, "Kehadiran": 2.5 },
     "tips": [],
     "referensi": []
   },
@@ -16898,7 +16882,10 @@
     "sks": 4,
     "semester": 5,
     "prodi": "Teknik Informatika",
-    "deskripsi": [],
+    "deskripsi": [
+      "Pengantar inteligensi artifisial melalui konsep agen cerdas, mulai dari agen yang hanya melakukan pencarian sampai agen yang membangun pengetahuannya sendiri.",
+      "Topiknya meliputi strategi pencarian, representasi pengetahuan dan penalaran, penalaran dalam ketidakpastian, serta pembelajaran mesin."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16976,7 +16963,10 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Membahas teknik mengamankan pesan dengan kriptografi.",
+      "Materinya meliputi serangan pada kriptografi, cipher klasik dan kriptanalisis, stream cipher dan block cipher, kriptografi kunci publik seperti RSA, serta fungsi hash."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -22057,25 +22047,15 @@
     "sks": 4,
     "semester": 2,
     "prodi": "Lintas prodi (18)",
-    "deskripsi": [],
+    "deskripsi": [
+      "Lanjutan Matematika I dalam rangkaian kalkulus untuk sains dan rekayasa.",
+      "Materinya meliputi teknik pengintegralan, bentuk tak tentu dan integral tak wajar, deret tak hingga, geometri di bidang dan ruang, turunan fungsi peubah banyak, integral lipat dua, serta persamaan diferensial biasa."
+    ],
     "prasyarat": [],
-    "bobot": {
-      "UTS": 35,
-      "UAS": 35,
-      "KBF": 10,
-      "Proyek": 10,
-      "PR/Keaktifan": 10
-    },
+    "bobot": { "UTS": 35, "UAS": 35, "KBF": 10, "Proyek": 10, "PR/Keaktifan": 10 },
     "tips": [],
     "referensi": [],
-    "indeks": {
-      "A": 80,
-      "AB": 73,
-      "B": 65,
-      "BC": 57,
-      "C": 50,
-      "D": 35
-    }
+    "indeks": { "A": 80, "AB": 73, "B": 65, "BC": 57, "C": 50, "D": 35 }
   },
   {
     "id": "MA1202",
@@ -42232,7 +42212,7 @@
     "deskripsi": [],
     "prasyarat": [],
     "bobot": {},
-    "tips": [ ],
+    "tips": [],
     "referensi": []
   }
 ]
