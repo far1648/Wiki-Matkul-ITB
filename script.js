@@ -24,7 +24,8 @@ function tampilkanDaftar(matkul) {
     nama.append(link);
 
     const kelompok = daftarKode[awalanKode(mk.kode)] ?? "";
-    info.textContent = `${mk.kode} · ${mk.sks} SKS · ${kelompok}`;
+    const label = mk.kode in semesterMatkul ? "Wajib" : "Di luar kurikulum wajib";
+    info.textContent = `${mk.kode} · ${mk.sks} SKS · ${kelompok} · ${label}`;
 
     item.append(nama, info);
     daftar.append(item);
@@ -66,17 +67,23 @@ function awalanKode(kode) {
 const pilihSemester = document.getElementById("semester");
 
 let semesterMatkul = {};
+const pilihJenis = document.getElementById("jenis");
 
 function saringDaftar() {
   const kata = inputCari.value.trim().toLowerCase();
   const prodi = pilihProdi.value;
-  const semester = Number(pilihSemester.value);
+  const jenis = pilihJenis.value;
+
+  pilihSemester.disabled = jenis === "luar";
+  const semester = jenis === "luar" ? 0 : Number(pilihSemester.value);
 
   const hasil = semuaMatkul.filter((mk) => {
+    const wajib = mk.kode in semesterMatkul;
     const cocokKata = `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata);
     const cocokProdi = !prodi || awalanKode(mk.kode) === prodi;
     const cocokSemester = !semester || (semesterMatkul[mk.kode] ?? []).includes(semester);
-    return cocokKata && cocokProdi && cocokSemester;
+    const cocokJenis = !jenis || (jenis === "wajib") === wajib;
+    return cocokKata && cocokProdi && cocokSemester && cocokJenis;
   });
 
   tampilkanDaftar(hasil);
@@ -118,6 +125,7 @@ function simpanPilihan() {
     sessionStorage.setItem("cari", inputCari.value);
     sessionStorage.setItem("prodi", pilihProdi.value);
     sessionStorage.setItem("semester", pilihSemester.value);
+    sessionStorage.setItem("jenis", pilihJenis.value);
   } catch (error) {
     console.warn(error);
   }
@@ -128,6 +136,7 @@ function pulihkanPilihan() {
     inputCari.value = sessionStorage.getItem("cari") ?? "";
     pilihProdi.value = sessionStorage.getItem("prodi") ?? "";
     pilihSemester.value = sessionStorage.getItem("semester") ?? "";
+    pilihJenis.value = sessionStorage.getItem("jenis") ?? "";
   } catch (error) {
     console.warn(error);
   }
@@ -149,4 +158,5 @@ async function mulai() {
 inputCari.addEventListener("input", ubahPilihan);
 pilihProdi.addEventListener("change", ubahPilihan);
 pilihSemester.addEventListener("change", ubahPilihan);
+pilihJenis.addEventListener("change", ubahPilihan);
 mulai();
