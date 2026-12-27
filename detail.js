@@ -62,6 +62,10 @@ function tampilkanDetail(mk, kelompok) {
     "Bobot Penilaian",
     Object.entries(mk.bobot).map(([komponen, persen]) => `${komponen}: ${persen}%`)
   );
+   tambahBagian(
+    "Batas Indeks",
+    Object.entries(mk.indeks ?? {}).map(([indeks, batas]) => `${indeks}: nilai ≥ ${batas}`)
+  );
   tambahBagian("Tips Belajar", mk.tips);
   tambahBagian("Referensi", mk.referensi);
   tambahTombolUsul(mk);

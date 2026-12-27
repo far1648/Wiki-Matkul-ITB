@@ -12496,7 +12496,15 @@
       "Proyek": 10
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 55,
+      "C": 50,
+      "D": 45
+    }
   },
   {
     "id": "FI1201",
@@ -12515,7 +12523,15 @@
       "LCE": 10
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 55,
+      "C": 50,
+      "D": 45
+    }
   },
   {
     "id": "FI1202",
@@ -12560,7 +12576,15 @@
       "Research Based Learning": 20
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 55,
+      "C": 50,
+      "D": 45
+    }
   },
   {
     "id": "FI2101",
@@ -17389,7 +17413,15 @@
       "UAS": 40
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 85,
+      "AB": 77,
+      "B": 70,
+      "BC": 63,
+      "C": 55,
+      "D": 45
+    }
   },
   {
     "id": "II2100",
@@ -19617,7 +19649,15 @@
       "Kuis": 25
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 53,
+      "C": 45,
+      "D": 38
+    }
   },
   {
     "id": "KI1201",
@@ -19635,7 +19675,15 @@
       "UAS": 30
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 53,
+      "C": 45,
+      "D": 38
+    }
   },
   {
     "id": "KI1202",
@@ -19678,7 +19726,15 @@
       "Kuis": 30
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 53,
+      "C": 45,
+      "D": 38
+    }
   },
   {
     "id": "KI2042",
@@ -21894,7 +21950,15 @@
       "Proyek": 10
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 80,
+      "AB": 73,
+      "B": 65,
+      "BC": 57,
+      "C": 50,
+      "D": 35
+    }
   },
   {
     "id": "MA1102",
@@ -21939,7 +22003,15 @@
       "PR/Keaktifan": 10
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 80,
+      "AB": 73,
+      "B": 65,
+      "BC": 57,
+      "C": 50,
+      "D": 35
+    }
   },
   {
     "id": "MA1202",
@@ -21970,7 +22042,15 @@
       "PR/Kuis": 10
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 80,
+      "AB": 73,
+      "B": 65,
+      "BC": 57,
+      "C": 50,
+      "D": 35
+    }
   },
   {
     "id": "MA1204",
@@ -21989,7 +22069,15 @@
       "PKA": 10
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 80,
+      "AB": 73,
+      "B": 65,
+      "BC": 57,
+      "C": 50,
+      "D": 35
+    }
   },
   {
     "id": "MA1205",
@@ -22046,7 +22134,15 @@
       "PKH": 10
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 80,
+      "AB": 73,
+      "B": 65,
+      "BC": 57,
+      "C": 50,
+      "D": 35
+    }
   },
   {
     "id": "MA2022",
@@ -41746,7 +41842,15 @@
       "Proyek": 50
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 85,
+      "AB": 80,
+      "B": 75,
+      "BC": 70,
+      "C": 60,
+      "D": 55
+    }
   },
   {
     "id": "WI1102",
@@ -41804,7 +41908,15 @@
       "PBL": 20
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 55,
+      "C": 50,
+      "D": 45
+    }
   },
   {
     "id": "WI1112",
@@ -41888,7 +42000,15 @@
       "Presentasi/Keaktifan": 15
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 80,
+      "AB": 75,
+      "B": 70,
+      "BC": 65,
+      "C": 60,
+      "D": 55
+    }
   },
   {
     "id": "WI2002",
@@ -41906,7 +42026,15 @@
       "Tugas Besar": 40
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 80,
+      "AB": 73,
+      "B": 65,
+      "BC": 57,
+      "C": 50,
+      "D": 35
+    }
   },
   {
     "id": "WI2003",
@@ -41968,7 +42096,15 @@
       "Proyek": 50
     },
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "indeks": {
+      "A": 85,
+      "AB": 80,
+      "B": 75,
+      "BC": 70,
+      "C": 60,
+      "D": 55
+    }
   },
   {
     "id": "WI201X",
