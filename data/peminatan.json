@@ -2975,5 +2975,1181 @@
       "GD4210",
       "GD4211"
     ]
+  },
+  {
+    "id": "BE-pengembangan-produk-hayati",
+    "nama": "Pengembangan Produk Hayati",
+    "jenis": "Spesialisasi",
+    "prodi": "BE",
+    "sks": 18,
+    "matkul": [
+      "BE3104",
+      "BE3204",
+      "BE3206",
+      "BE4101",
+      "BE4103",
+      "BE4201"
+    ]
+  },
+  {
+    "id": "BE-pengembangan-proses-sistem-hayati",
+    "nama": "Pengembangan Proses Sistem Hayati",
+    "jenis": "Spesialisasi",
+    "prodi": "BE",
+    "sks": 18,
+    "matkul": [
+      "BE3105",
+      "BE3205",
+      "BE3207",
+      "BE4102",
+      "BE4104",
+      "BE4202"
+    ]
+  },
+  {
+    "id": "BA-pertanian-berkelanjutan",
+    "nama": "Pertanian Berkelanjutan",
+    "jenis": "Spesialisasi",
+    "prodi": "BA",
+    "sks": 10,
+    "matkul": [
+      "BA3111",
+      "BA3212",
+      "BA4111",
+      "BA4112",
+      "BA4211"
+    ]
+  },
+  {
+    "id": "BA-teknologi-pertanian",
+    "nama": "Teknologi Pertanian",
+    "jenis": "Spesialisasi",
+    "prodi": "BA",
+    "sks": 13,
+    "matkul": [
+      "BA3121",
+      "BA4221",
+      "BA4222",
+      "BA3221",
+      "BA3222",
+      "BA4121"
+    ]
+  },
+  {
+    "id": "BW-konservasi-ekosistem-hutan",
+    "nama": "Konservasi Ekosistem Hutan",
+    "jenis": "Spesialisasi",
+    "prodi": "BW",
+    "sks": 12,
+    "matkul": [
+      "BW3121",
+      "BW3122",
+      "BW4103",
+      "BW4101",
+      "BW4121"
+    ]
+  },
+  {
+    "id": "BW-manajemen-hutan-dan-masyarakat",
+    "nama": "Manajemen Hutan dan Masyarakat",
+    "jenis": "Spesialisasi",
+    "prodi": "BW",
+    "sks": 13,
+    "matkul": [
+      "BW3131",
+      "BW3231",
+      "BW4103",
+      "BW4101",
+      "BW4131",
+      "BW4102"
+    ]
+  },
+  {
+    "id": "BW-teknologi-reforestasi",
+    "nama": "Teknologi Reforestasi",
+    "jenis": "Spesialisasi",
+    "prodi": "BW",
+    "sks": 12,
+    "matkul": [
+      "BW4141",
+      "BW3241",
+      "BW4142",
+      "BW3242",
+      "BW3243",
+      "BW4143"
+    ]
+  },
+  {
+    "id": "PP-pasca-panen-produk-hasil-akuakultur",
+    "nama": "Pasca Panen Produk Hasil Akuakultur",
+    "jenis": "Spesialisasi",
+    "prodi": "PP",
+    "sks": 10,
+    "matkul": [
+      "PP2210",
+      "PP3109",
+      "PP3208",
+      "PP4104",
+      "PP4203"
+    ]
+  },
+  {
+    "id": "PP-pasca-panen-produk-hasil-hutan",
+    "nama": "Pasca Panen Produk Hasil Hutan",
+    "jenis": "Spesialisasi",
+    "prodi": "PP",
+    "sks": 12,
+    "matkul": [
+      "PP2209",
+      "PP3108",
+      "PP3207",
+      "PP4102",
+      "PP4103",
+      "PP4202"
+    ]
+  },
+  {
+    "id": "PP-pasca-panen-produk-hasil-pertanian",
+    "nama": "Pasca Panen Produk Hasil Pertanian",
+    "jenis": "Spesialisasi",
+    "prodi": "PP",
+    "sks": 12,
+    "matkul": [
+      "PP2208",
+      "PP3106",
+      "PP3107",
+      "PP3206",
+      "PP4101",
+      "PP4201"
+    ]
+  },
+  {
+    "id": "FK-bioteknologi",
+    "nama": "Bioteknologi",
+    "jenis": "Spesialisasi",
+    "prodi": "FK",
+    "sks": 11,
+    "matkul": [
+      "FA3022",
+      "FA4031",
+      "FA4032",
+      "FK4043",
+      "FK4044"
+    ]
+  },
+  {
+    "id": "FK-farmakologi-eksperimental",
+    "nama": "Farmakologi Eksperimental",
+    "jenis": "Spesialisasi",
+    "prodi": "FK",
+    "sks": 10,
+    "matkul": [
+      "FK2042",
+      "FK3041",
+      "FK3042",
+      "FK4041",
+      "FK4043"
+    ]
+  },
+  {
+    "id": "FK-peminatan-pendidikan-apoteker",
+    "nama": "Peminatan Pendidikan Apoteker",
+    "jenis": "Spesialisasi",
+    "prodi": "FK",
+    "sks": 13,
+    "matkul": [
+      "FA3031",
+      "FK3044",
+      "FK3031",
+      "FA3002",
+      "FA4003",
+      "FA4131"
+    ]
+  },
+  {
+    "id": "ME-energi-terbarukan",
+    "nama": "Energi Terbarukan",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME2053",
+      "ME3053",
+      "ME3056",
+      "ME4051",
+      "ME4057"
+    ]
+  },
+  {
+    "id": "ME-kebencanaan-hidrometeorologi-dan-lingkungan",
+    "nama": "Kebencanaan Hidrometeorologi dan Lingkungan",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME3055",
+      "ME4063",
+      "ME3051",
+      "ME3053",
+      "ME3059",
+      "ME3063",
+      "ME4052",
+      "ME4053",
+      "ME4054",
+      "ME4056",
+      "ME4057",
+      "ME4058",
+      "ME4060",
+      "ME4061",
+      "ME4062",
+      "ME4065"
+    ]
+  },
+  {
+    "id": "ME-merdeka-belajar-kampus-merdeka-mbkm",
+    "nama": "Merdeka Belajar Kampus Merdeka (MBKM)",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME4091",
+      "ME4092",
+      "ME4093"
+    ]
+  },
+  {
+    "id": "ME-operasional-meteorologi",
+    "nama": "Operasional Meteorologi",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME2052",
+      "ME4058",
+      "ME3051",
+      "ME3052",
+      "ME3054",
+      "ME3060",
+      "ME3063",
+      "ME4052",
+      "ME4055",
+      "ME4062"
+    ]
+  },
+  {
+    "id": "ME-perubahan-iklim",
+    "nama": "Perubahan Iklim",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME4056",
+      "ME4059",
+      "ME2051",
+      "ME2053",
+      "ME3055",
+      "ME3056",
+      "ME3057",
+      "ME3058",
+      "ME3060",
+      "ME3061",
+      "ME4053",
+      "ME4062",
+      "ME4063",
+      "ME4065"
+    ]
+  },
+  {
+    "id": "ME-prediksi-cuaca-dan-iklim",
+    "nama": "Prediksi Cuaca dan Iklim",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME3063",
+      "ME4060",
+      "ME3062",
+      "ME4057",
+      "ME4059",
+      "ME4064"
+    ]
+  },
+  {
+    "id": "ME-sains-atmosfer",
+    "nama": "Sains Atmosfer",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME3058",
+      "ME3059",
+      "ME2051",
+      "ME3054",
+      "ME3055",
+      "ME3057",
+      "ME3060",
+      "ME3061",
+      "ME4051",
+      "ME4053",
+      "ME4054",
+      "ME4059",
+      "ME4060",
+      "ME4063"
+    ]
+  },
+  {
+    "id": "ME-sains-data-meteorologi",
+    "nama": "Sains Data Meteorologi",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME3060",
+      "ME4064",
+      "ME3057",
+      "ME4054",
+      "ME4060"
+    ]
+  },
+  {
+    "id": "ME-teknologi-dan-instrumentasi-meteorologi",
+    "nama": "Teknologi dan Instrumentasi Meteorologi",
+    "jenis": "Spesialisasi",
+    "prodi": "ME",
+    "sks": 12,
+    "matkul": [
+      "ME3052",
+      "ME3062",
+      "ME3051",
+      "ME4055",
+      "ME4064"
+    ]
+  },
+  {
+    "id": "OS-oseanografi-lingkungan",
+    "nama": "Oseanografi Lingkungan",
+    "jenis": "Spesialisasi",
+    "prodi": "OS",
+    "sks": 20,
+    "matkul": [
+      "OS3015",
+      "OS2006",
+      "OS2001",
+      "OS3004",
+      "OS3013",
+      "OS3014",
+      "OS2004",
+      "OS2003",
+      "OS2007"
+    ]
+  },
+  {
+    "id": "OS-oseanografi-terapan",
+    "nama": "Oseanografi Terapan",
+    "jenis": "Spesialisasi",
+    "prodi": "OS",
+    "sks": 19,
+    "matkul": [
+      "OS3011",
+      "OS3002",
+      "OS3010",
+      "OS3016",
+      "OS4001",
+      "OS3005",
+      "OS2003",
+      "OS2007"
+    ]
+  },
+  {
+    "id": "KL-akustik-teknologi-kelautan-dan-robotik",
+    "nama": "Akustik, Teknologi Kelautan dan Robotik",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL4180",
+      "KL4280",
+      "KL3208",
+      "KL4181",
+      "KL4281"
+    ]
+  },
+  {
+    "id": "KL-energi-kelautan-terbarukan",
+    "nama": "Energi Kelautan Terbarukan",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL4160",
+      "KL4260",
+      "KL3106",
+      "KL3206",
+      "KL3207",
+      "KL4111",
+      "KL4161",
+      "KL5029",
+      "KL5031",
+      "KL5032",
+      "KL5033",
+      "KL5034",
+      "KL5035"
+    ]
+  },
+  {
+    "id": "KL-lingkungan-laut-reklamasi-dan-pengerukan",
+    "nama": "Lingkungan Laut, Reklamasi dan Pengerukan",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL4140",
+      "KL4240",
+      "KL4100",
+      "KL3206",
+      "KL3207",
+      "KL4111",
+      "KL3107"
+    ]
+  },
+  {
+    "id": "KL-manajemen-rekayasa-konstruksi-dan-infrastruktur-kelautan",
+    "nama": "Manajemen Rekayasa Konstruksi dan Infrastruktur Kelautan",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL3106",
+      "KL3206",
+      "KL4150",
+      "KL4112",
+      "KL4151",
+      "KL4231",
+      "KL5021",
+      "KL5022",
+      "KL5023",
+      "KL5026",
+      "KL5028"
+    ]
+  },
+  {
+    "id": "KL-pelabuhan-transportasi-laut-dan-logistik",
+    "nama": "Pelabuhan, Transportasi Laut dan Logistik",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL3130",
+      "KL4230",
+      "KL3230",
+      "KL4231",
+      "KL5024",
+      "KL5025",
+      "KL5026",
+      "KL5027",
+      "KL5028",
+      "KL5030",
+      "KL3105",
+      "KL3106"
+    ]
+  },
+  {
+    "id": "KL-struktur-lepas-pantai",
+    "nama": "Struktur Lepas Pantai",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL4120",
+      "KL4220",
+      "KL3204",
+      "KL3205",
+      "KL3207",
+      "KL5023",
+      "KL5036",
+      "KL5038",
+      "KL5039",
+      "KL3106"
+    ]
+  },
+  {
+    "id": "KL-struktur-terapung-dan-perkapalan",
+    "nama": "Struktur Terapung dan Perkapalan",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL3205",
+      "KL4270",
+      "KL3208",
+      "KL4170",
+      "KL4171",
+      "KL4271",
+      "KL5023",
+      "KL5037",
+      "KL5039"
+    ]
+  },
+  {
+    "id": "KL-teknik-pantai-dan-manajemen-kawasan-pesisir",
+    "nama": "Teknik Pantai dan Manajemen Kawasan Pesisir",
+    "jenis": "Spesialisasi",
+    "prodi": "KL",
+    "sks": 9,
+    "matkul": [
+      "KL4111",
+      "KL4110",
+      "KL3106",
+      "KL3206",
+      "KL4112",
+      "KL3105",
+      "KL3107",
+      "KL3110",
+      "KL4100"
+    ]
+  },
+  {
+    "id": "IL-rekayasa-infrastruktur-air-limbah",
+    "nama": "Rekayasa Infrastruktur Air Limbah",
+    "jenis": "Spesialisasi",
+    "prodi": "IL",
+    "sks": 14,
+    "matkul": [
+      "IL4121",
+      "IL4221",
+      "IL4122",
+      "IL4222",
+      "IL4123",
+      "IL4223",
+      "IL4124",
+      "IL4224",
+      "IL4125",
+      "IL4225",
+      "IL4126",
+      "IL4226",
+      "IL4127",
+      "IL4227",
+      "IL4128",
+      "IL4228",
+      "IL4129"
+    ]
+  },
+  {
+    "id": "IL-rekayasa-infrastruktur-air-minum",
+    "nama": "Rekayasa Infrastruktur Air Minum",
+    "jenis": "Spesialisasi",
+    "prodi": "IL",
+    "sks": 14,
+    "matkul": [
+      "IL4111",
+      "IL4211",
+      "IL4112",
+      "IL4212",
+      "IL4113",
+      "IL4213",
+      "IL4114",
+      "IL4214",
+      "IL4115",
+      "IL4215",
+      "IL4116",
+      "IL4117",
+      "IL4217",
+      "IL4118",
+      "IL4216"
+    ]
+  },
+  {
+    "id": "IL-rekayasa-infrastruktur-drainase",
+    "nama": "Rekayasa Infrastruktur Drainase",
+    "jenis": "Spesialisasi",
+    "prodi": "IL",
+    "sks": 14,
+    "matkul": [
+      "IL4141",
+      "IL4241",
+      "IL4142",
+      "IL4242",
+      "IL4143",
+      "IL4243",
+      "IL4144",
+      "IL4244",
+      "IL4145",
+      "IL4245",
+      "IL4146",
+      "IL4246",
+      "IL4147",
+      "IL4247",
+      "IL4148",
+      "IL4248",
+      "IL4149"
+    ]
+  },
+  {
+    "id": "IL-rekayasa-infrastruktur-persampahan",
+    "nama": "Rekayasa Infrastruktur Persampahan",
+    "jenis": "Spesialisasi",
+    "prodi": "IL",
+    "sks": 14,
+    "matkul": [
+      "IL4131",
+      "IL4231",
+      "IL4132",
+      "IL4232",
+      "IL4133",
+      "IL4233",
+      "IL4134",
+      "IL4234",
+      "IL4135",
+      "IL4235",
+      "IL4136",
+      "IL4236",
+      "IL4137",
+      "IL4237",
+      "IL4138",
+      "IL4238",
+      "IL4139",
+      "IL4239",
+      "IL4331",
+      "IL4431",
+      "IL4332",
+      "IL4432"
+    ]
+  },
+  {
+    "id": "SA-pengelolaan-sumber-daya-air",
+    "nama": "Pengelolaan Sumber Daya Air",
+    "jenis": "Spesialisasi",
+    "prodi": "SA",
+    "sks": 17,
+    "matkul": [
+      "SA3112",
+      "SA3213",
+      "SA4111",
+      "SA4112",
+      "SA4211",
+      "SA4212",
+      "SA4214"
+    ]
+  },
+  {
+    "id": "SA-teknik-sumber-daya-air",
+    "nama": "Teknik Sumber Daya Air",
+    "jenis": "Spesialisasi",
+    "prodi": "SA",
+    "sks": 18,
+    "matkul": [
+      "SA3111",
+      "SA3213",
+      "SA4111",
+      "SA4113",
+      "SA4114",
+      "SA4116",
+      "SA4211",
+      "SA4212"
+    ]
+  },
+  {
+    "id": "AR-manajemen-proyek-berkelanjutan",
+    "nama": "Manajemen Proyek Berkelanjutan",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR3121",
+      "AR3221",
+      "AR4121"
+    ]
+  },
+  {
+    "id": "AR-perancangan-berpusat-pada-manusia",
+    "nama": "Perancangan Berpusat pada Manusia",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR2211",
+      "AR3114",
+      "AR4111"
+    ]
+  },
+  {
+    "id": "AR-perancangan-dan-rekayasa-tapak-arsitektur",
+    "nama": "Perancangan dan Rekayasa Tapak Arsitektur",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR3113",
+      "AR3215",
+      "AR4112"
+    ]
+  },
+  {
+    "id": "AR-perancangan-komputasional",
+    "nama": "Perancangan Komputasional",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR3213",
+      "AR3216",
+      "AR4113"
+    ]
+  },
+  {
+    "id": "AR-perumahan-bertumpu-pada-masyarakat",
+    "nama": "Perumahan Bertumpu pada Masyarakat",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR4142",
+      "AR4222",
+      "AR4242"
+    ]
+  },
+  {
+    "id": "AR-perumahan-komersial",
+    "nama": "Perumahan Komersial",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR3142",
+      "AR3221",
+      "AR4143"
+    ]
+  },
+  {
+    "id": "AR-perumahan-terjangkau",
+    "nama": "Perumahan Terjangkau",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR3142",
+      "AR4141",
+      "AR4241"
+    ]
+  },
+  {
+    "id": "AR-sejarah-arsitektur-indonesia",
+    "nama": "Sejarah Arsitektur Indonesia",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR3131",
+      "AR3232",
+      "AR4131"
+    ]
+  },
+  {
+    "id": "AR-teknologi-bangunan-berkelanjutan",
+    "nama": "Teknologi Bangunan Berkelanjutan",
+    "jenis": "Spesialisasi",
+    "prodi": "AR",
+    "sks": 9,
+    "matkul": [
+      "AR3222",
+      "AR3216",
+      "AR4222"
+    ]
+  },
+  {
+    "id": "PL-inovasi-dan-pemodelan-dalam-perencanaan-wilayah-dan-kota",
+    "nama": "Inovasi dan Pemodelan dalam Perencanaan Wilayah dan Kota",
+    "jenis": "Spesialisasi",
+    "prodi": "PL",
+    "sks": 12,
+    "matkul": [
+      "PL3022",
+      "PL4021",
+      "PL4011",
+      "PL4016"
+    ]
+  },
+  {
+    "id": "PL-kebencanaan-dalam-perencanaan-wilayah-dan-kota",
+    "nama": "Kebencanaan dalam Perencanaan Wilayah dan Kota",
+    "jenis": "Spesialisasi",
+    "prodi": "PL",
+    "sks": 12,
+    "matkul": [
+      "PL3051",
+      "PL3021",
+      "PL4022",
+      "PL4045"
+    ]
+  },
+  {
+    "id": "PL-pengembangan-ekonomi-wilayah-dan-kota",
+    "nama": "Pengembangan Ekonomi Wilayah dan Kota",
+    "jenis": "Spesialisasi",
+    "prodi": "PL",
+    "sks": 12,
+    "matkul": [
+      "PL3002",
+      "PL3051",
+      "PL3032",
+      "PL4051"
+    ]
+  },
+  {
+    "id": "PL-pengembangan-kawasan-khusus",
+    "nama": "Pengembangan Kawasan Khusus",
+    "jenis": "Spesialisasi",
+    "prodi": "PL",
+    "sks": 12,
+    "matkul": [
+      "PL3012",
+      "PL3043",
+      "PL4018",
+      "PL4045"
+    ]
+  },
+  {
+    "id": "PL-pengembangan-kota-baru-perumahan-skala-besar",
+    "nama": "Pengembangan Kota Baru/Perumahan Skala Besar",
+    "jenis": "Spesialisasi",
+    "prodi": "PL",
+    "sks": 12,
+    "matkul": [
+      "PL3013",
+      "PL4015",
+      "PL4013",
+      "PL4017"
+    ]
+  },
+  {
+    "id": "PL-perencanaan-infrastruktur-wilayah-dan-kota",
+    "nama": "Perencanaan Infrastruktur Wilayah dan Kota",
+    "jenis": "Spesialisasi",
+    "prodi": "PL",
+    "sks": 12,
+    "matkul": [
+      "PL3032",
+      "PL4034",
+      "PL4037",
+      "PL4035"
+    ]
+  },
+  {
+    "id": "SR-gambar-anatomi-artistik",
+    "nama": "Gambar Anatomi Artistik",
+    "jenis": "Spesialisasi",
+    "prodi": "SR",
+    "sks": 9,
+    "matkul": [
+      "SR2126",
+      "SR3127",
+      "SR2225"
+    ]
+  },
+  {
+    "id": "SR-intermedia",
+    "nama": "Intermedia",
+    "jenis": "Spesialisasi",
+    "prodi": "SR",
+    "sks": 15,
+    "matkul": [
+      "SR2125",
+      "SR3126",
+      "SR2224",
+      "SR3225",
+      "SR3027"
+    ]
+  },
+  {
+    "id": "SR-kajian-seni",
+    "nama": "Kajian Seni",
+    "jenis": "Spesialisasi",
+    "prodi": "SR",
+    "sks": 13,
+    "matkul": [
+      "SR2226",
+      "SR3207",
+      "SR2128",
+      "SR3107",
+      "SR3228"
+    ]
+  },
+  {
+    "id": "SR-patung-ruang",
+    "nama": "Patung & Ruang",
+    "jenis": "Spesialisasi",
+    "prodi": "SR",
+    "sks": 9,
+    "matkul": [
+      "SR2219",
+      "SR2121",
+      "SR3220"
+    ]
+  },
+  {
+    "id": "SR-seni-grafis",
+    "nama": "Seni Grafis",
+    "jenis": "Spesialisasi",
+    "prodi": "SR",
+    "sks": 12,
+    "matkul": [
+      "SR2124",
+      "SR2222",
+      "SR3125",
+      "SR3223"
+    ]
+  },
+  {
+    "id": "SR-seni-keramik",
+    "nama": "Seni Keramik",
+    "jenis": "Spesialisasi",
+    "prodi": "SR",
+    "sks": 9,
+    "matkul": [
+      "SR2122",
+      "SR2221",
+      "SR3023",
+      "KR3204",
+      "KR3104"
+    ]
+  },
+  {
+    "id": "SR-seni-lukis",
+    "nama": "Seni Lukis",
+    "jenis": "Spesialisasi",
+    "prodi": "SR",
+    "sks": 9,
+    "matkul": [
+      "SR2119",
+      "SR2218",
+      "SR3120"
+    ]
+  },
+  {
+    "id": "KR-kriya-dan-gaya-hidup",
+    "nama": "Kriya dan Gaya Hidup",
+    "jenis": "Spesialisasi",
+    "prodi": "KR",
+    "sks": 9,
+    "matkul": [
+      "KR3101",
+      "KR3105",
+      "DK3072"
+    ]
+  },
+  {
+    "id": "KR-kriya-dan-riset-material",
+    "nama": "Kriya dan Riset Material",
+    "jenis": "Spesialisasi",
+    "prodi": "KR",
+    "sks": 9,
+    "matkul": [
+      "KR3003",
+      "KR3004",
+      "KR4103",
+      "KR3204",
+      "KR3104",
+      "KR4004",
+      "KR3103"
+    ]
+  },
+  {
+    "id": "DI-budaya-dan-tradisi",
+    "nama": "Budaya dan Tradisi",
+    "jenis": "Spesialisasi",
+    "prodi": "DI",
+    "sks": 15,
+    "matkul": [
+      "DI3004",
+      "DI3007",
+      "DI4006",
+      "DI4008",
+      "DI4010"
+    ]
+  },
+  {
+    "id": "DI-isu-kontemporer-desain-interior",
+    "nama": "Isu Kontemporer Desain Interior",
+    "jenis": "Spesialisasi",
+    "prodi": "DI",
+    "sks": 15,
+    "matkul": [
+      "DI3005",
+      "DI4004",
+      "DI4005",
+      "DI4009",
+      "DI4011"
+    ]
+  },
+  {
+    "id": "DK-branding-dan-kampanye",
+    "nama": "Branding dan Kampanye",
+    "jenis": "Spesialisasi",
+    "prodi": "DK",
+    "sks": 16,
+    "matkul": [
+      "DK3001",
+      "DK3002",
+      "DK3232",
+      "DK3234"
+    ]
+  },
+  {
+    "id": "DK-desain-grafis",
+    "nama": "Desain Grafis",
+    "jenis": "Spesialisasi",
+    "prodi": "DK",
+    "sks": 16,
+    "matkul": [
+      "DK3001",
+      "DK3002",
+      "DK3012",
+      "DK3013"
+    ]
+  },
+  {
+    "id": "DK-desain-media-interaktif-dan-game-kampus-ganesa",
+    "nama": "Desain Media Interaktif dan Game (Kampus Ganesa)",
+    "jenis": "Spesialisasi",
+    "prodi": "DK",
+    "sks": 16,
+    "matkul": [
+      "DK3001",
+      "DK3002",
+      "DK3062",
+      "DK3064"
+    ]
+  },
+  {
+    "id": "DK-desain-media-interaktif-dan-game-kampus-jatinangor",
+    "nama": "Desain Media Interaktif dan Game (Kampus Jatinangor)",
+    "jenis": "Spesialisasi",
+    "prodi": "DK",
+    "sks": 19,
+    "matkul": [
+      "DK3001",
+      "DK3002",
+      "DK3062",
+      "DK3064",
+      "DK3044"
+    ]
+  },
+  {
+    "id": "DK-ilustrasi-seni-sekuensial-dan-animasi",
+    "nama": "Ilustrasi, Seni Sekuensial, dan Animasi",
+    "jenis": "Spesialisasi",
+    "prodi": "DK",
+    "sks": 16,
+    "matkul": [
+      "DK3001",
+      "DK3002",
+      "DK3022",
+      "DK3024"
+    ]
+  },
+  {
+    "id": "DK-imajinaratif-dan-citraan-komputer-grafis",
+    "nama": "Imajinaratif dan Citraan Komputer Grafis",
+    "jenis": "Spesialisasi",
+    "prodi": "DK",
+    "sks": 19,
+    "matkul": [
+      "DK3001",
+      "DK3002",
+      "DK3042",
+      "DK3044",
+      "DK3046"
+    ]
+  },
+  {
+    "id": "DK-sinematografi-digital",
+    "nama": "Sinematografi Digital",
+    "jenis": "Spesialisasi",
+    "prodi": "DK",
+    "sks": 16,
+    "matkul": [
+      "DK3001",
+      "DK3002",
+      "DK3052",
+      "DK3054"
+    ]
+  },
+  {
+    "id": "DP-desain-dan-mobilitas-manusia",
+    "nama": "Desain dan Mobilitas Manusia",
+    "jenis": "Spesialisasi",
+    "prodi": "DP",
+    "sks": 12,
+    "matkul": [
+      "DP3111",
+      "DP3112",
+      "DP3113",
+      "DP3114"
+    ]
+  },
+  {
+    "id": "DP-desain-produk-pintar",
+    "nama": "Desain Produk Pintar",
+    "jenis": "Spesialisasi",
+    "prodi": "DP",
+    "sks": 12,
+    "matkul": [
+      "DP3221",
+      "DP3222",
+      "DP3223",
+      "DP3224"
+    ]
+  },
+  {
+    "id": "DP-desain-dan-konteks-budaya",
+    "nama": "Desain dan Konteks Budaya",
+    "jenis": "Spesialisasi",
+    "prodi": "DP",
+    "sks": 12,
+    "matkul": [
+      "DP3131",
+      "DP3132",
+      "DP3133",
+      "DP3134"
+    ]
+  },
+  {
+    "id": "DP-desain-produk-konseptual",
+    "nama": "Desain Produk Konseptual",
+    "jenis": "Spesialisasi",
+    "prodi": "DP",
+    "sks": 12,
+    "matkul": [
+      "DP3241",
+      "DP3242",
+      "DP3243",
+      "DP3244"
+    ]
+  },
+  {
+    "id": "MK-pembangun-ekosistem",
+    "nama": "Pembangun Ekosistem",
+    "jenis": "Spesialisasi",
+    "prodi": "MK",
+    "sks": 20,
+    "matkul": [
+      "MK3004",
+      "MK3005",
+      "MK4003",
+      "MK4004"
+    ]
+  },
+  {
+    "id": "MK-pewirausaha-teknologi",
+    "nama": "Pewirausaha Teknologi",
+    "jenis": "Spesialisasi",
+    "prodi": "MK",
+    "sks": 20,
+    "matkul": [
+      "MK3002",
+      "MK3003",
+      "MK4001",
+      "MK4002"
+    ]
   }
 ]
