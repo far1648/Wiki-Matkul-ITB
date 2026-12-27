@@ -31,6 +31,22 @@ function tambahPenjelasan(paragraf) {
   }
 }
 
+function tambahTombolUsul(mk) {
+  const url = new URL("https://github.com/far1648/Wiki-Matkul-ITB/issues/new");
+  url.searchParams.set("title", `Penjelasan: ${mk.kode} ${mk.nama}`);
+  url.searchParams.set("body", "Tulis penjelasan, tips, atau referensi di sini:\n\n");
+
+  const link = document.createElement("a");
+  link.href = url.href;
+  link.textContent = "Usulkan penjelasan";
+  link.target = "_blank";
+  link.rel = "noopener";
+
+  const p = document.createElement("p");
+  p.append(link);
+  wadah.append(p);
+}
+
 function tampilkanDetail(mk) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
@@ -48,6 +64,7 @@ function tampilkanDetail(mk) {
   );
   tambahBagian("Tips Belajar", mk.tips);
   tambahBagian("Referensi", mk.referensi);
+  tambahTombolUsul(mk);
 }
 
 async function muatDetail() {
