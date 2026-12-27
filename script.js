@@ -56,13 +56,39 @@ async function muatData() {
 muatData();
 
 const inputCari = document.getElementById("cari");
+const pilihProdi = document.getElementById("prodi");
 
-inputCari.addEventListener("input", () => {
+let matkulPerProdi = {};
+
+function saringDaftar() {
   const kata = inputCari.value.trim().toLowerCase();
+  const prodi = pilihProdi.value;
+  const kodeProdi = prodi ? new Set(matkulPerProdi[prodi]) : null;
 
-  const hasil = semuaMatkul.filter((mk) =>
-    `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata)
-  );
+  const hasil = semuaMatkul.filter((mk) => {
+    const cocokKata = `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata);
+    const cocokProdi = !kodeProdi || kodeProdi.has(mk.kode);
+    return cocokKata && cocokProdi;
+  });
 
   tampilkanDaftar(hasil);
-});
+}
+
+async function muatProdi() {
+  try {
+    const respons = await fetch("data/prodi.json");
+    if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
+
+    matkulPerProdi = await respons.json();
+    for (const nama of Object.keys(matkulPerProdi)) {
+      pilihProdi.add(new Option(nama, nama));
+    }
+  } catch (error) {
+    console.error(error);
+    pilihProdi.disabled = true;
+  }
+}
+
+inputCari.addEventListener("input", saringDaftar);
+pilihProdi.addEventListener("change", saringDaftar);
+muatProdi();
