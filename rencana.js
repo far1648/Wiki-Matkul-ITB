@@ -3,6 +3,59 @@ const total = document.getElementById("total");
 
 let semuaMatkul = [];
 
+const progres = document.getElementById("progres");
+
+let daftarPaket = [];
+
+function tampilkanProgres(matkul) {
+  progres.replaceChildren();
+
+  let prodiku = "";
+  try {
+    prodiku = localStorage.getItem("prodiku") ?? "";
+  } catch (error) {
+    console.warn(error);
+  }
+
+  const hasil = daftarPaket
+    .filter((p) => !prodiku || (p.jenis === "Spesialisasi") === (p.prodi === prodiku))
+    .map((p) => {
+      const sks = matkul
+        .filter((mk) => p.matkul.includes(mk.kode))
+        .reduce((jumlah, mk) => jumlah + mk.sks, 0);
+      return { ...p, terisi: sks };
+    })
+    .filter((p) => p.terisi > 0)
+    .sort((a, b) => b.terisi / b.sks - a.terisi / a.sks);
+
+  if (hasil.length === 0) return;
+
+  const judul = document.createElement("h2");
+  judul.textContent = "Progres paket";
+  progres.append(judul);
+
+  for (const p of hasil) {
+    const label = document.createElement("p");
+    label.textContent = `${p.jenis} ${p.prodi}: ${p.nama} (${p.terisi} / ${p.sks} SKS)`;
+
+    const bar = document.createElement("progress");
+    bar.max = p.sks;
+    bar.value = Math.min(p.terisi, p.sks);
+
+    progres.append(label, bar);
+  }
+}
+
+async function muatPaket() {
+  try {
+    const respons = await fetch("data/peminatan.json");
+    if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
+    daftarPaket = await respons.json();
+  } catch (error) {
+    console.error(error);
+  }
+}
+
 function bacaRencana() {
   try {
     const data = JSON.parse(localStorage.getItem("rencana"));
@@ -52,6 +105,8 @@ function tampilkanRencana() {
   total.textContent = matkul.length === 0
     ? "Belum ada matkul. Simpan dari halaman detail."
     : `${matkul.length} matkul, total ${sks} SKS`;
+
+    tampilkanProgres(matkul);
 }
 
 async function mulai() {
