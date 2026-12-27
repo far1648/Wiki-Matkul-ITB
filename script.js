@@ -23,7 +23,8 @@ function tampilkanDaftar(matkul) {
     link.textContent = mk.nama;
     nama.append(link);
 
-    info.textContent = `${mk.kode} · ${mk.sks} SKS · ${mk.prodi}`;
+    const kelompok = daftarKode[awalanKode(mk.kode)] ?? "";
+    info.textContent = `${mk.kode} · ${mk.sks} SKS · ${kelompok}`;
 
     item.append(nama, info);
     daftar.append(item);
@@ -56,16 +57,19 @@ async function muatData() {
 const inputCari = document.getElementById("cari");
 const pilihProdi = document.getElementById("prodi");
 
-let matkulPerProdi = {};
+let daftarKode = {};
+
+function awalanKode(kode) {
+  return kode.match(/^[A-Z]+/)?.[0] ?? "";
+}
 
 function saringDaftar() {
   const kata = inputCari.value.trim().toLowerCase();
   const prodi = pilihProdi.value;
-  const kodeProdi = prodi ? new Set(matkulPerProdi[prodi]) : null;
 
   const hasil = semuaMatkul.filter((mk) => {
     const cocokKata = `${mk.nama} ${mk.kode}`.toLowerCase().includes(kata);
-    const cocokProdi = !kodeProdi || kodeProdi.has(mk.kode);
+    const cocokProdi = !prodi || awalanKode(mk.kode) === prodi;
     return cocokKata && cocokProdi;
   });
 
@@ -74,12 +78,13 @@ function saringDaftar() {
 
 async function muatProdi() {
   try {
-    const respons = await fetch("data/prodi.json");
+    const respons = await fetch("data/kode.json");
     if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
 
-    matkulPerProdi = await respons.json();
-    for (const nama of Object.keys(matkulPerProdi)) {
-      pilihProdi.add(new Option(nama, nama));
+    daftarKode = await respons.json();
+    const urut = Object.entries(daftarKode).sort((a, b) => a[1].localeCompare(b[1]));
+    for (const [awalan, nama] of urut) {
+      pilihProdi.add(new Option(`${nama} (${awalan})`, awalan));
     }
   } catch (error) {
     console.error(error);

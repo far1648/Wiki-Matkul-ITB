@@ -47,12 +47,12 @@ function tambahTombolUsul(mk) {
   wadah.append(p);
 }
 
-function tampilkanDetail(mk) {
+function tampilkanDetail(mk, kelompok) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
 
-  const info = [`${mk.sks} SKS`, `Prodi: ${mk.prodi}`];
-  if (mk.kode) info.push(`Kode: ${mk.kode}`);
+  const info = [`${mk.sks} SKS`, `Kelompok: ${kelompok}`];
+    if (mk.kode) info.push(`Kode: ${mk.kode}`);
   if (mk.semester) info.push(`Semester: ${mk.semester}`);
 
   tambahBagian("Informasi", info);
@@ -82,7 +82,10 @@ async function muatDetail() {
       return;
     }
 
-    tampilkanDetail(mk);
+    const daftarKode = await (await fetch("data/kode.json")).json();
+    const awalan = mk.kode.match(/^[A-Z]+/)?.[0];
+    tampilkanDetail(mk, daftarKode[awalan] ?? "Lainnya");
+
   } catch (error) {
     console.error(error);
     judul.textContent = "Data gagal dimuat";
