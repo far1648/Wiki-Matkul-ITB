@@ -103,3 +103,10 @@ td {
 th {
   background: #e5e7eb;
 }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
