@@ -17,6 +17,20 @@ function tambahBagian(judulBagian, isi) {
   wadah.append(h2, ul);
 }
 
+function tambahPenjelasan(paragraf) {
+  if (!paragraf || paragraf.length === 0) return;
+
+  const h2 = document.createElement("h2");
+  h2.textContent = "Penjelasan";
+  wadah.append(h2);
+
+  for (const teks of paragraf) {
+    const p = document.createElement("p");
+    p.textContent = teks;
+    wadah.append(p);
+  }
+}
+
 function tampilkanDetail(mk) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
@@ -26,7 +40,7 @@ function tampilkanDetail(mk) {
   if (mk.semester) info.push(`Semester: ${mk.semester}`);
 
   tambahBagian("Informasi", info);
-  tambahBagian("Deskripsi", mk.deskripsi ? [mk.deskripsi] : []);
+  tambahPenjelasan(mk.deskripsi);
   tambahBagian("Prasyarat", mk.prasyarat);
   tambahBagian(
     "Bobot Penilaian",
