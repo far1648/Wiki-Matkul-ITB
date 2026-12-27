@@ -93,6 +93,44 @@ function tambahTabelIndeks(indeks) {
   tambahTabel("Batas Indeks", ["Indeks", "Rentang Nilai"], baris);
 }
 
+function bacaRencana() {
+  try {
+    const data = JSON.parse(localStorage.getItem("rencana"));
+    return Array.isArray(data) ? data : [];
+  } catch (error) {
+    console.warn(error);
+    return [];
+  }
+}
+
+function tambahTombolSimpan(mk) {
+  const tombol = document.createElement("button");
+  tombol.type = "button";
+
+  function perbaruiTeks() {
+    tombol.textContent = bacaRencana().includes(mk.kode)
+      ? "✓ Ada di rencanaku (klik untuk hapus)"
+      : "+ Simpan ke rencanaku";
+  }
+
+  tombol.addEventListener("click", () => {
+    const rencana = bacaRencana();
+    const baru = rencana.includes(mk.kode)
+      ? rencana.filter((kode) => kode !== mk.kode)
+      : [...rencana, mk.kode];
+
+    try {
+      localStorage.setItem("rencana", JSON.stringify(baru));
+    } catch (error) {
+      console.warn(error);
+    }
+    perbaruiTeks();
+  });
+
+  perbaruiTeks();
+  wadah.append(tombol);
+}
+
 function tampilkanDetail(mk, kelompok) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
@@ -101,6 +139,7 @@ function tampilkanDetail(mk, kelompok) {
   if (mk.kode) info.push(`Kode: ${mk.kode}`);
   if (mk.semester) info.push(`Semester: ${mk.semester}`);
 
+  tambahTombolSimpan(mk);
   tambahBagian("Informasi", info);
   tambahPenjelasan(mk.deskripsi);
   tambahBagian("Prasyarat", mk.prasyarat);

@@ -158,3 +158,13 @@ nav {
     border-color: #374151;
   }
 }
+
+button {
+  padding: 8px 14px;
+  font: inherit;
+  color: white;
+  background: #1d4ed8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
