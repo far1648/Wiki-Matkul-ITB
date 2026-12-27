@@ -16,7 +16,10 @@ function tampilkanDaftar(matkul) {
     const nama = document.createElement("h2");
     const info = document.createElement("p");
 
-    nama.textContent = mk.nama;
+    const link = document.createElement("a");
+    link.href = `detail.html?id=${encodeURIComponent(mk.id)}`;
+    link.textContent = mk.nama;
+    nama.append(link);
     info.textContent = `${mk.sks} SKS · ${mk.prodi}`;
 
     item.append(nama, info);
