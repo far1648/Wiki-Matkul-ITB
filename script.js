@@ -8,10 +8,12 @@ function tampilkanPesan(teks) {
   pesan.hidden = teks === "";
 }
 
+const BATAS_TAMPIL = 50;
+
 function tampilkanDaftar(matkul) {
   daftar.replaceChildren();
 
-  for (const mk of matkul) {
+  for (const mk of matkul.slice(0, BATAS_TAMPIL)) {
     const item = document.createElement("li");
     const nama = document.createElement("h2");
     const info = document.createElement("p");
@@ -20,10 +22,21 @@ function tampilkanDaftar(matkul) {
     link.href = `detail.html?id=${encodeURIComponent(mk.id)}`;
     link.textContent = mk.nama;
     nama.append(link);
-    info.textContent = `${mk.sks} SKS · ${mk.prodi}`;
+
+    info.textContent = `${mk.kode} · ${mk.sks} SKS · ${mk.prodi}`;
 
     item.append(nama, info);
     daftar.append(item);
+  }
+
+  if (matkul.length === 0) {
+    tampilkanPesan("Mata kuliah tidak ditemukan.");
+  } else if (matkul.length > BATAS_TAMPIL) {
+    tampilkanPesan(
+      `Menampilkan ${BATAS_TAMPIL} dari ${matkul.length} matkul. Ketik nama atau kode untuk mempersempit.`
+    );
+  } else {
+    tampilkanPesan("");
   }
 }
 
@@ -52,5 +65,4 @@ inputCari.addEventListener("input", () => {
   );
 
   tampilkanDaftar(hasil);
-  tampilkanPesan(hasil.length === 0 ? "Mata kuliah tidak ditemukan." : "");
 });
