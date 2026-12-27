@@ -17399,6 +17399,58 @@
     "referensi": []
   },
   {
+    "id": "IF5112",
+    "kode": "IF5112",
+    "nama": "Sistem Terdistribusi Lanjut",
+    "sks": 3,
+    "semester": null,
+    "prodi": "Teknik Informatika",
+    "deskripsi": [],
+    "prasyarat": [],
+    "bobot": {},
+    "tips": [],
+    "referensi": []
+  },
+  {
+    "id": "IF5152",
+    "kode": "IF5152",
+    "nama": "Visi Komputer",
+    "sks": 3,
+    "semester": null,
+    "prodi": "Teknik Informatika",
+    "deskripsi": [],
+    "prasyarat": [],
+    "bobot": {},
+    "tips": [],
+    "referensi": []
+  },
+  {
+    "id": "IF5153",
+    "kode": "IF5153",
+    "nama": "Pemrosesan Bahasa Alami",
+    "sks": 3,
+    "semester": null,
+    "prodi": "Teknik Informatika",
+    "deskripsi": [],
+    "prasyarat": [],
+    "bobot": {},
+    "tips": [],
+    "referensi": []
+  },
+  {
+    "id": "IF5260",
+    "kode": "IF5260",
+    "nama": "Forensik Digital",
+    "sks": 3,
+    "semester": null,
+    "prodi": "Teknik Informatika",
+    "deskripsi": [],
+    "prasyarat": [],
+    "bobot": {},
+    "tips": [],
+    "referensi": []
+  },
+  {
     "id": "II1200",
     "kode": "II1200",
     "nama": "Pengantar Sistem dan Teknologi Informasi",
@@ -21944,7 +21996,9 @@
       "Matematika I adalah bagian pertama dari rangkaian kalkulus untuk bidang sains dan rekayasa.",
       "Materinya meliputi sistem bilangan real dan pertaksamaan, fungsi dan limit, turunan beserta penggunaannya, integral beserta penggunaannya, serta fungsi transenden."
     ],
-    "prasyarat": ["Tidak ada prasyarat mata kuliah (diambil di semester 1)"],
+    "prasyarat": [
+      "Tidak ada prasyarat mata kuliah (diambil di semester 1)"
+    ],
     "bobot": {
       "UTS": 35,
       "UAS": 35,

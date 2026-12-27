@@ -1,0 +1,2979 @@
+[
+  {
+    "id": "IF-ilmu-dan-rekayasa-data",
+    "nama": "Ilmu dan Rekayasa Data",
+    "jenis": "Spesialisasi",
+    "prodi": "IF",
+    "sks": 12,
+    "matkul": [
+      "IF4040",
+      "IF4044",
+      "IF4041",
+      "IF4042",
+      "IF4061"
+    ]
+  },
+  {
+    "id": "IF-ilmu-komputer",
+    "nama": "Ilmu Komputer",
+    "jenis": "Spesialisasi",
+    "prodi": "IF",
+    "sks": 12,
+    "matkul": [
+      "IF4021",
+      "IF4042",
+      "IF4010",
+      "IF4020",
+      "IF4062",
+      "IF4073"
+    ]
+  },
+  {
+    "id": "IF-inteligensi-artifisial",
+    "nama": "Inteligensi Artifisial",
+    "jenis": "Spesialisasi",
+    "prodi": "IF",
+    "sks": 12,
+    "matkul": [
+      "IF4070",
+      "IF4041",
+      "IF4042",
+      "IF4061",
+      "IF4071",
+      "IF5152",
+      "IF5153"
+    ]
+  },
+  {
+    "id": "IF-keamanan-siber",
+    "nama": "Keamanan Siber",
+    "jenis": "Spesialisasi",
+    "prodi": "IF",
+    "sks": 12,
+    "matkul": [
+      "IF4033",
+      "IF4053",
+      "IF4020",
+      "IF4035",
+      "IF5260"
+    ]
+  },
+  {
+    "id": "IF-rekayasa-perangkat-lunak",
+    "nama": "Rekayasa Perangkat Lunak",
+    "jenis": "Spesialisasi",
+    "prodi": "IF",
+    "sks": 12,
+    "matkul": [
+      "IF4052",
+      "IF4054",
+      "IF4031",
+      "IF4050",
+      "IF4053",
+      "IF4060",
+      "IF4063"
+    ]
+  },
+  {
+    "id": "IF-rekayasa-sistem-perangkat-lunak",
+    "nama": "Rekayasa Sistem Perangkat Lunak",
+    "jenis": "Spesialisasi",
+    "prodi": "IF",
+    "sks": 12,
+    "matkul": [
+      "IF4031",
+      "IF4033",
+      "IF4010",
+      "IF4020",
+      "IF4051",
+      "IF4054",
+      "IF5112"
+    ]
+  },
+  {
+    "id": "minor-MA-matematika",
+    "nama": "Matematika",
+    "jenis": "Minor",
+    "prodi": "MA",
+    "sks": 16,
+    "matkul": [
+      "MA2121",
+      "MA2181",
+      "MA2231",
+      "MA3131"
+    ]
+  },
+  {
+    "id": "minor-FI-fisika",
+    "nama": "Fisika",
+    "jenis": "Minor",
+    "prodi": "FI",
+    "sks": 17,
+    "matkul": [
+      "FI1201",
+      "FI1204",
+      "FI2102",
+      "FI2103",
+      "FI2202",
+      "FI2203"
+    ]
+  },
+  {
+    "id": "minor-AS-astronomi-observasional",
+    "nama": "Astronomi Observasional",
+    "jenis": "Minor",
+    "prodi": "AS",
+    "sks": 12,
+    "matkul": [
+      "AS2101",
+      "AS2103",
+      "AS2203",
+      "AS3103"
+    ]
+  },
+  {
+    "id": "minor-AS-komputasi-astronomi",
+    "nama": "Komputasi Astronomi",
+    "jenis": "Minor",
+    "prodi": "AS",
+    "sks": 12,
+    "matkul": [
+      "AS3102",
+      "AS3109",
+      "AS3204",
+      "AS4202"
+    ]
+  },
+  {
+    "id": "minor-AS-sains-keplanetan",
+    "nama": "Sains Keplanetan",
+    "jenis": "Minor",
+    "prodi": "AS",
+    "sks": 12,
+    "matkul": [
+      "AS2101",
+      "AS2205",
+      "AS3205",
+      "AS4205"
+    ]
+  },
+  {
+    "id": "minor-KI-kimia",
+    "nama": "Kimia",
+    "jenis": "Minor",
+    "prodi": "KI",
+    "sks": 17,
+    "matkul": [
+      "KI1201",
+      "KI2051",
+      "KI2121",
+      "KI2162",
+      "KI2231"
+    ]
+  },
+  {
+    "id": "minor-AK-asuransi-jiwa",
+    "nama": "Asuransi Jiwa",
+    "jenis": "Minor",
+    "prodi": "AK",
+    "sks": 18,
+    "matkul": [
+      "AK2281",
+      "AK3081",
+      "AK3183",
+      "AK3185",
+      "AK3283",
+      "AK3285",
+      "MA2181"
+    ]
+  },
+  {
+    "id": "minor-AK-matematika-keuangan",
+    "nama": "Matematika Keuangan",
+    "jenis": "Minor",
+    "prodi": "AK",
+    "sks": 18,
+    "matkul": [
+      "AK2161",
+      "AK2171",
+      "AK2261",
+      "AK3161",
+      "AK3261",
+      "AK4062"
+    ]
+  },
+  {
+    "id": "minor-BM-mikrobiologi",
+    "nama": "Mikrobiologi",
+    "jenis": "Minor",
+    "prodi": "BM",
+    "sks": 18,
+    "matkul": [
+      "BM2101",
+      "BM2202",
+      "BM2204",
+      "BM3101",
+      "BM3102",
+      "BM3201"
+    ]
+  },
+  {
+    "id": "minor-BI-biologi-hewan",
+    "nama": "Biologi Hewan",
+    "jenis": "Minor",
+    "prodi": "BI",
+    "sks": 18,
+    "matkul": [
+      "BI1201",
+      "BI2101",
+      "BI2203",
+      "BI2207",
+      "BI3101",
+      "BI3102",
+      "BI3106",
+      "BI3116",
+      "BI3206",
+      "BI3207",
+      "BI4103",
+      "BI4104",
+      "BI4105",
+      "BI4106",
+      "BI4201",
+      "BI4202",
+      "BI4221"
+    ]
+  },
+  {
+    "id": "minor-BI-biologi-sel-dan-molekuler",
+    "nama": "Biologi Sel dan Molekuler",
+    "jenis": "Minor",
+    "prodi": "BI",
+    "sks": 18,
+    "matkul": [
+      "BI1201",
+      "BI2101",
+      "BI2102",
+      "BI2103",
+      "BI2104",
+      "BI2105",
+      "BI2106",
+      "BI2207",
+      "BI3210",
+      "BI4109",
+      "BI4110",
+      "BI4111",
+      "BI4113",
+      "BI4117",
+      "BI4118",
+      "BI4208",
+      "BI4209",
+      "BI4210",
+      "BI4215",
+      "BI4216"
+    ]
+  },
+  {
+    "id": "minor-BI-biologi-tumbuhan",
+    "nama": "Biologi Tumbuhan",
+    "jenis": "Minor",
+    "prodi": "BI",
+    "sks": 18,
+    "matkul": [
+      "BI1201",
+      "BI2101",
+      "BI2107",
+      "BI2202",
+      "BI2207",
+      "BI3107",
+      "BI3108",
+      "BI4112",
+      "BI4113",
+      "BI4114",
+      "BI4211",
+      "BI4212",
+      "BI4213"
+    ]
+  },
+  {
+    "id": "minor-BI-ekologi",
+    "nama": "Ekologi",
+    "jenis": "Minor",
+    "prodi": "BI",
+    "sks": 18,
+    "matkul": [
+      "BI1201",
+      "BI2205",
+      "BI2207",
+      "BI3103",
+      "BI3109",
+      "BI3201",
+      "BI3202",
+      "BI3203",
+      "BI3208",
+      "BI3209",
+      "BI4107",
+      "BI4108",
+      "BI4109",
+      "BI4112",
+      "BI4115",
+      "BI4116",
+      "BI4203",
+      "BI4204",
+      "BI4205",
+      "BI4206",
+      "BI4207",
+      "BI4214",
+      "BI4217"
+    ]
+  },
+  {
+    "id": "minor-BE-rekayasa-hayati",
+    "nama": "Rekayasa Hayati",
+    "jenis": "Minor",
+    "prodi": "BE",
+    "sks": 15,
+    "matkul": [
+      "BE2102",
+      "BE2103",
+      "BE2203",
+      "BE3102",
+      "BE3202"
+    ]
+  },
+  {
+    "id": "minor-BA-sistem-pertanian-presisi",
+    "nama": "Sistem Pertanian Presisi",
+    "jenis": "Minor",
+    "prodi": "BA",
+    "sks": 12,
+    "matkul": [
+      "BA2204",
+      "BA3102",
+      "BA3104",
+      "BA3221",
+      "BA4121"
+    ]
+  },
+  {
+    "id": "minor-BA-sistem-pertanian-terpadu",
+    "nama": "Sistem Pertanian Terpadu",
+    "jenis": "Minor",
+    "prodi": "BA",
+    "sks": 13,
+    "matkul": [
+      "BA2201",
+      "BA2202",
+      "BA3103",
+      "BA4111",
+      "BA4121"
+    ]
+  },
+  {
+    "id": "minor-BW-teknologi-reforestasi",
+    "nama": "Teknologi Reforestasi",
+    "jenis": "Minor",
+    "prodi": "BW",
+    "sks": 14,
+    "matkul": [
+      "BW2204",
+      "BW2206",
+      "BW3242",
+      "BW4103",
+      "BW4104",
+      "BW4141",
+      "BW4143"
+    ]
+  },
+  {
+    "id": "minor-PP-teknologi-pasca-panen",
+    "nama": "Teknologi Pasca Panen",
+    "jenis": "Minor",
+    "prodi": "PP",
+    "sks": 15,
+    "matkul": [
+      "PP2105",
+      "PP2202",
+      "PP2203",
+      "PP3101",
+      "PP3102",
+      "PP3103"
+    ]
+  },
+  {
+    "id": "minor-FA-pengembangan-obat",
+    "nama": "Pengembangan Obat",
+    "jenis": "Minor",
+    "prodi": "FA",
+    "sks": 17,
+    "matkul": [
+      "FA2113",
+      "FA3012",
+      "FA3132",
+      "FA3211",
+      "FA3221",
+      "FA4011",
+      "FA4014",
+      "FK3041"
+    ]
+  },
+  {
+    "id": "minor-FA-pengembangan-sediaan-farmasi",
+    "nama": "Pengembangan Sediaan Farmasi",
+    "jenis": "Minor",
+    "prodi": "FA",
+    "sks": 17,
+    "matkul": [
+      "FA2113",
+      "FA2114",
+      "FA2131",
+      "FA3211",
+      "FA4032",
+      "FA4035",
+      "FA4121",
+      "FK4143"
+    ]
+  },
+  {
+    "id": "minor-FK-kesehatan-olahraga",
+    "nama": "Kesehatan Olahraga",
+    "jenis": "Minor",
+    "prodi": "FK",
+    "sks": 18,
+    "matkul": [
+      "FK2041",
+      "FK3051",
+      "FK3052",
+      "FK3053",
+      "FK3054",
+      "FK3055",
+      "FK3056",
+      "FK3057",
+      "FK3058"
+    ]
+  },
+  {
+    "id": "minor-TM-teknik-pengeboran",
+    "nama": "Teknik Pengeboran",
+    "jenis": "Minor",
+    "prodi": "TM",
+    "sks": 16,
+    "matkul": [
+      "TM2201",
+      "TM2202",
+      "TM3101",
+      "TM4021",
+      "TM4103"
+    ]
+  },
+  {
+    "id": "minor-TM-teknik-produksi",
+    "nama": "Teknik Produksi",
+    "jenis": "Minor",
+    "prodi": "TM",
+    "sks": 16,
+    "matkul": [
+      "TM2201",
+      "TM2202",
+      "TM3104",
+      "TM3205",
+      "TM4037"
+    ]
+  },
+  {
+    "id": "minor-TM-teknik-reservoir",
+    "nama": "Teknik Reservoir",
+    "jenis": "Minor",
+    "prodi": "TM",
+    "sks": 18,
+    "matkul": [
+      "TM2201",
+      "TM2202",
+      "TM3102",
+      "TM3103",
+      "TM3105",
+      "TM3201"
+    ]
+  },
+  {
+    "id": "minor-TG-teknik-geofisika",
+    "nama": "Teknik Geofisika",
+    "jenis": "Minor",
+    "prodi": "TG",
+    "sks": 18,
+    "matkul": [
+      "TG1201",
+      "TG3110",
+      "TG3218",
+      "TG4032",
+      "TG4120",
+      "TG4122",
+      "TG4123"
+    ]
+  },
+  {
+    "id": "minor-MG-teknik-metalurgi",
+    "nama": "Teknik Metalurgi",
+    "jenis": "Minor",
+    "prodi": "MG",
+    "sks": 16,
+    "matkul": [
+      "MG2112",
+      "MG2216",
+      "MG3011",
+      "MG3021",
+      "MG4010"
+    ]
+  },
+  {
+    "id": "minor-GL-geologi-dasar",
+    "nama": "Geologi Dasar",
+    "jenis": "Minor",
+    "prodi": "GL",
+    "sks": 18,
+    "matkul": [
+      "GL1201",
+      "GL2104",
+      "GL2105",
+      "GL2106",
+      "GL2107",
+      "GL3105"
+    ]
+  },
+  {
+    "id": "minor-ME-meteorologi-dasar",
+    "nama": "Meteorologi Dasar",
+    "jenis": "Minor",
+    "prodi": "ME",
+    "sks": 18,
+    "matkul": [
+      "ME1201",
+      "ME1202",
+      "ME2104",
+      "ME2205",
+      "ME2206",
+      "ME3204",
+      "ME4101"
+    ]
+  },
+  {
+    "id": "minor-OS-kebencanaan-pesisir-dan-laut",
+    "nama": "Kebencanaan Pesisir dan Laut",
+    "jenis": "Minor",
+    "prodi": "OS",
+    "sks": 13,
+    "matkul": [
+      "OS1201",
+      "OS2004",
+      "OS3016",
+      "OS3101",
+      "OS3106",
+      "OS3203"
+    ]
+  },
+  {
+    "id": "minor-OS-oseanografi-fisika",
+    "nama": "Oseanografi Fisika",
+    "jenis": "Minor",
+    "prodi": "OS",
+    "sks": 15,
+    "matkul": [
+      "OS1201",
+      "OS2207",
+      "OS3002",
+      "OS3101",
+      "OS3102",
+      "OS3202",
+      "OS4001"
+    ]
+  },
+  {
+    "id": "minor-OS-pemodelan-oseanografi",
+    "nama": "Pemodelan Oseanografi",
+    "jenis": "Minor",
+    "prodi": "OS",
+    "sks": 14,
+    "matkul": [
+      "OS1201",
+      "OS2103",
+      "OS2201",
+      "OS3013",
+      "OS3014",
+      "OS3103"
+    ]
+  },
+  {
+    "id": "minor-GD-analisis-spasial-untuk-ketahanan-pangan",
+    "nama": "Analisis Spasial untuk Ketahanan Pangan",
+    "jenis": "Minor",
+    "prodi": "GD",
+    "sks": 15,
+    "matkul": [
+      "GD3202",
+      "GD3203",
+      "GD4103",
+      "GD4104",
+      "GD4202"
+    ]
+  },
+  {
+    "id": "minor-TK-core-chemical-engineering",
+    "nama": "Core Chemical Engineering",
+    "jenis": "Minor",
+    "prodi": "TK",
+    "sks": 18,
+    "matkul": [
+      "TK2102",
+      "TK2103",
+      "TK2202",
+      "TK2203",
+      "TK3101",
+      "TK3202"
+    ]
+  },
+  {
+    "id": "minor-TK-sustainable-chemical-engineering",
+    "nama": "Sustainable Chemical Engineering",
+    "jenis": "Minor",
+    "prodi": "TK",
+    "sks": 17,
+    "matkul": [
+      "TK2102",
+      "TK3102",
+      "TK3104",
+      "TK3112",
+      "TK3221",
+      "TK4102"
+    ]
+  },
+  {
+    "id": "minor-TF-rekayasa-bangunan-dan-lingkungan-berkelanjutan",
+    "nama": "Rekayasa Bangunan dan Lingkungan Berkelanjutan",
+    "jenis": "Minor",
+    "prodi": "TF",
+    "sks": 14,
+    "matkul": [
+      "TF3004",
+      "TF3202",
+      "TF3210",
+      "TF4103",
+      "TF4104",
+      "TF4105"
+    ]
+  },
+  {
+    "id": "minor-TF-rekayasa-instrumentasi-dan-kontrol",
+    "nama": "Rekayasa Instrumentasi dan Kontrol",
+    "jenis": "Minor",
+    "prodi": "TF",
+    "sks": 12,
+    "matkul": [
+      "TF3004",
+      "TF3204",
+      "TF3215",
+      "TF4107"
+    ]
+  },
+  {
+    "id": "minor-TF-rekayasa-sistem-energi",
+    "nama": "Rekayasa Sistem Energi",
+    "jenis": "Minor",
+    "prodi": "TF",
+    "sks": 12,
+    "matkul": [
+      "TF3004",
+      "TF3203",
+      "TF3212",
+      "TF4106"
+    ]
+  },
+  {
+    "id": "minor-TF-rekayasa-sistem-instrumen-bio-dan-medis",
+    "nama": "Rekayasa Sistem Instrumen Bio dan Medis",
+    "jenis": "Minor",
+    "prodi": "TF",
+    "sks": 12,
+    "matkul": [
+      "TF3004",
+      "TF3205",
+      "TF3216",
+      "TF3217"
+    ]
+  },
+  {
+    "id": "minor-TF-teknologi-nano-dan-rekayasa-material",
+    "nama": "Teknologi Nano dan Rekayasa Material",
+    "jenis": "Minor",
+    "prodi": "TF",
+    "sks": 13,
+    "matkul": [
+      "TF3004",
+      "TF3201",
+      "TF3206",
+      "TF3207",
+      "TF4102"
+    ]
+  },
+  {
+    "id": "minor-TI-teknik-industri",
+    "nama": "Teknik Industri",
+    "jenis": "Minor",
+    "prodi": "TI",
+    "sks": 13,
+    "matkul": [
+      "TI2202",
+      "TI2204",
+      "TI2205",
+      "TI3004",
+      "TI3202",
+      "TI4001"
+    ]
+  },
+  {
+    "id": "minor-PG-teknik-pangan",
+    "nama": "Teknik Pangan",
+    "jenis": "Minor",
+    "prodi": "PG",
+    "sks": 16,
+    "matkul": [
+      "PG2102",
+      "PG2104",
+      "PG2202",
+      "PG2204",
+      "PG2205",
+      "PG3103",
+      "PG3204"
+    ]
+  },
+  {
+    "id": "minor-MR-manajemen-rekayasa",
+    "nama": "Manajemen Rekayasa",
+    "jenis": "Minor",
+    "prodi": "MR",
+    "sks": 15,
+    "matkul": [
+      "MR2201",
+      "MR2205",
+      "MR2206",
+      "MR3202",
+      "MR4061"
+    ]
+  },
+  {
+    "id": "minor-TB-teknologi-pengolahan-bahan-nabati",
+    "nama": "Teknologi Pengolahan Bahan Nabati",
+    "jenis": "Minor",
+    "prodi": "TB",
+    "sks": 13,
+    "matkul": [
+      "TB1201",
+      "TB2101",
+      "TB3103",
+      "TB3201",
+      "TB4013"
+    ]
+  },
+  {
+    "id": "minor-EL-teknik-elektro-analog",
+    "nama": "Teknik Elektro Analog",
+    "jenis": "Minor",
+    "prodi": "EL",
+    "sks": 14,
+    "matkul": [
+      "EL1200",
+      "EL2001",
+      "EL2005",
+      "EL2101",
+      "EL2205",
+      "EL3012"
+    ]
+  },
+  {
+    "id": "minor-EL-teknik-elektro-digital",
+    "nama": "Teknik Elektro Digital",
+    "jenis": "Minor",
+    "prodi": "EL",
+    "sks": 15,
+    "matkul": [
+      "EL1200",
+      "EL2002",
+      "EL2008",
+      "EL3012",
+      "IF1210"
+    ]
+  },
+  {
+    "id": "minor-EP-konversi-energi-listrik",
+    "nama": "Konversi Energi Listrik",
+    "jenis": "Minor",
+    "prodi": "EP",
+    "sks": 18,
+    "matkul": [
+      "EL1200",
+      "EL2001",
+      "EP2003",
+      "EP3001",
+      "EP3004",
+      "EP3007"
+    ]
+  },
+  {
+    "id": "minor-EP-sistem-tenaga-listrik",
+    "nama": "Sistem Tenaga Listrik",
+    "jenis": "Minor",
+    "prodi": "EP",
+    "sks": 18,
+    "matkul": [
+      "EL1200",
+      "EL2001",
+      "EP2003",
+      "EP3002",
+      "EP3006",
+      "EP3007"
+    ]
+  },
+  {
+    "id": "minor-EP-teknologi-tegangan-tinggi",
+    "nama": "Teknologi Tegangan Tinggi",
+    "jenis": "Minor",
+    "prodi": "EP",
+    "sks": 17,
+    "matkul": [
+      "EL1200",
+      "EL2001",
+      "EP2003",
+      "EP3003",
+      "EP3005",
+      "EP4021",
+      "EP4022",
+      "EP4023"
+    ]
+  },
+  {
+    "id": "minor-ET-sistem-komunikasi",
+    "nama": "Sistem Komunikasi",
+    "jenis": "Minor",
+    "prodi": "ET",
+    "sks": 18,
+    "matkul": [
+      "ET2101",
+      "ET2103",
+      "ET2202",
+      "ET3101",
+      "ET3201",
+      "ET3202"
+    ]
+  },
+  {
+    "id": "minor-ET-jaringan-komunikasi-dan-keamanan",
+    "nama": "Jaringan Komunikasi dan Keamanan",
+    "jenis": "Minor",
+    "prodi": "ET",
+    "sks": 17,
+    "matkul": [
+      "ET2101",
+      "ET2104",
+      "ET3104",
+      "ET3203",
+      "ET3204",
+      "ET4135"
+    ]
+  },
+  {
+    "id": "minor-II-sistem-informasi",
+    "nama": "Sistem Informasi",
+    "jenis": "Minor",
+    "prodi": "II",
+    "sks": 12,
+    "matkul": [
+      "II1200",
+      "II2221",
+      "II3220",
+      "II4011"
+    ]
+  },
+  {
+    "id": "minor-II-teknologi-informasi",
+    "nama": "Teknologi Informasi",
+    "jenis": "Minor",
+    "prodi": "II",
+    "sks": 12,
+    "matkul": [
+      "II1200",
+      "II2120",
+      "II2210",
+      "II2260"
+    ]
+  },
+  {
+    "id": "minor-EB-teknik-biomedis",
+    "nama": "Teknik Biomedis",
+    "jenis": "Minor",
+    "prodi": "EB",
+    "sks": 16,
+    "matkul": [
+      "EB2101",
+      "EB2201",
+      "EB3031",
+      "EB3032",
+      "EB3204",
+      "EB4006"
+    ]
+  },
+  {
+    "id": "minor-IF-ilmu-data-inteligensi-artifisial",
+    "nama": "Ilmu Data & Inteligensi Artifisial",
+    "jenis": "Minor",
+    "prodi": "IF",
+    "sks": 13,
+    "matkul": [
+      "IF2211",
+      "IF3170",
+      "IF3270",
+      "IF4041"
+    ]
+  },
+  {
+    "id": "minor-IF-rekayasa-perangkat-lunak",
+    "nama": "Rekayasa Perangkat Lunak",
+    "jenis": "Minor",
+    "prodi": "IF",
+    "sks": 13,
+    "matkul": [
+      "IF2010",
+      "IF2150",
+      "IF2240",
+      "IF3110"
+    ]
+  },
+  {
+    "id": "minor-TL-teknik-lingkungan",
+    "nama": "Teknik Lingkungan",
+    "jenis": "Minor",
+    "prodi": "TL",
+    "sks": 15,
+    "matkul": [
+      "TL2105",
+      "TL2202",
+      "TL3101",
+      "TL3102",
+      "TL3103",
+      "TL3106"
+    ]
+  },
+  {
+    "id": "minor-KL-teknik-kelautan",
+    "nama": "Teknik Kelautan",
+    "jenis": "Minor",
+    "prodi": "KL",
+    "sks": 16,
+    "matkul": [
+      "KL2101",
+      "KL2201",
+      "KL3101",
+      "KL3103",
+      "KL3200",
+      "KL4112"
+    ]
+  },
+  {
+    "id": "minor-IL-rekayasa-infrastruktur-lingkungan",
+    "nama": "Rekayasa Infrastruktur Lingkungan",
+    "jenis": "Minor",
+    "prodi": "IL",
+    "sks": 16,
+    "matkul": [
+      "IL2104",
+      "IL2105",
+      "IL2202",
+      "IL2204",
+      "IL2205",
+      "IL3203"
+    ]
+  },
+  {
+    "id": "minor-SA-sumber-daya-air",
+    "nama": "Sumber Daya Air",
+    "jenis": "Minor",
+    "prodi": "SA",
+    "sks": 15,
+    "matkul": [
+      "SA3112",
+      "SA3201",
+      "SA4111",
+      "SA4112",
+      "SA4211",
+      "SA4214"
+    ]
+  },
+  {
+    "id": "minor-AR-manajemen-proyek-berkelanjutan",
+    "nama": "Manajemen Proyek Berkelanjutan",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR3121",
+      "AR3221",
+      "AR3242",
+      "AR4121"
+    ]
+  },
+  {
+    "id": "minor-AR-perancangan-berpusat-pada-manusia",
+    "nama": "Perancangan Berpusat pada Manusia",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR2211",
+      "AR3114",
+      "AR4111",
+      "AR4242"
+    ]
+  },
+  {
+    "id": "minor-AR-perancangan-dan-rekayasa-tapak",
+    "nama": "Perancangan dan Rekayasa Tapak",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR3111",
+      "AR3113",
+      "AR3215",
+      "AR4112"
+    ]
+  },
+  {
+    "id": "minor-AR-perumahan-bertumpu-pada-masyarakat",
+    "nama": "Perumahan Bertumpu pada Masyarakat",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR3141",
+      "AR3241",
+      "AR4142",
+      "AR4242"
+    ]
+  },
+  {
+    "id": "minor-AR-perumahan-komersial",
+    "nama": "Perumahan Komersial",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR3221",
+      "AR3241",
+      "AR3242",
+      "AR4143"
+    ]
+  },
+  {
+    "id": "minor-AR-perumahan-terjangkau",
+    "nama": "Perumahan Terjangkau",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR3142",
+      "AR3241",
+      "AR4141",
+      "AR4241"
+    ]
+  },
+  {
+    "id": "minor-AR-ruang-publik",
+    "nama": "Ruang Publik",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR3112",
+      "AR3211",
+      "AR3212",
+      "AR4111"
+    ]
+  },
+  {
+    "id": "minor-AR-sejarah-arsitektur-indonesia",
+    "nama": "Sejarah Arsitektur Indonesia",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR2131",
+      "AR3131",
+      "AR3232",
+      "AR4131"
+    ]
+  },
+  {
+    "id": "minor-AR-teknologi-bangunan-berkelanjutan",
+    "nama": "Teknologi Bangunan Berkelanjutan",
+    "jenis": "Minor",
+    "prodi": "AR",
+    "sks": 12,
+    "matkul": [
+      "AR3216",
+      "AR3222",
+      "AR4121",
+      "AR4222"
+    ]
+  },
+  {
+    "id": "minor-PL-infrastruktur-wilayah-dan-kota",
+    "nama": "Infrastruktur Wilayah dan Kota",
+    "jenis": "Minor",
+    "prodi": "PL",
+    "sks": 16,
+    "matkul": [
+      "PL2212",
+      "PL2232",
+      "PL3032",
+      "PL4034",
+      "PL4037"
+    ]
+  },
+  {
+    "id": "minor-PL-manajemen-pembangunan-kota",
+    "nama": "Manajemen Pembangunan Kota",
+    "jenis": "Minor",
+    "prodi": "PL",
+    "sks": 18,
+    "matkul": [
+      "PL2212",
+      "PL2232",
+      "PL3042",
+      "PL3142",
+      "PL3144",
+      "PL3205",
+      "PL4111"
+    ]
+  },
+  {
+    "id": "minor-PL-perencanaan-kota",
+    "nama": "Perencanaan Kota",
+    "jenis": "Minor",
+    "prodi": "PL",
+    "sks": 18,
+    "matkul": [
+      "PL2106",
+      "PL2153",
+      "PL2212",
+      "PL3013",
+      "PL3114",
+      "PL4013"
+    ]
+  },
+  {
+    "id": "minor-PL-perencanaan-wilayah-dan-kota",
+    "nama": "Perencanaan Wilayah dan Kota",
+    "jenis": "Minor",
+    "prodi": "PL",
+    "sks": 18,
+    "matkul": [
+      "PL2106",
+      "PL2153",
+      "PL2212",
+      "PL2232",
+      "PL3121"
+    ]
+  },
+  {
+    "id": "minor-PL-perencanaan-wilayah-dan-perdesaan",
+    "nama": "Perencanaan Wilayah dan Perdesaan",
+    "jenis": "Minor",
+    "prodi": "PL",
+    "sks": 18,
+    "matkul": [
+      "PL2106",
+      "PL2153",
+      "PL2222",
+      "PL2232",
+      "PL3121"
+    ]
+  },
+  {
+    "id": "minor-SR-tata-kelola-seni",
+    "nama": "Tata Kelola Seni",
+    "jenis": "Minor",
+    "prodi": "SR",
+    "sks": 13,
+    "matkul": [
+      "SR2128",
+      "SR2204",
+      "SR3207",
+      "SR3213",
+      "SR4115",
+      "SR4118"
+    ]
+  },
+  {
+    "id": "minor-KR-studi-kriya-ruang-dan-komunitas",
+    "nama": "Studi Kriya, Ruang, dan Komunitas",
+    "jenis": "Minor",
+    "prodi": "KR",
+    "sks": 16,
+    "matkul": [
+      "KR2002",
+      "KR2202",
+      "KR3004",
+      "KR3102",
+      "KR3202"
+    ]
+  },
+  {
+    "id": "minor-DI-desain-interior-pilihan-a",
+    "nama": "Desain Interior Pilihan A",
+    "jenis": "Minor",
+    "prodi": "DI",
+    "sks": 14,
+    "matkul": [
+      "DI2201",
+      "DI2207",
+      "DI3005",
+      "DI4006",
+      "DI4008"
+    ]
+  },
+  {
+    "id": "minor-DI-desain-interior-pilihan-b",
+    "nama": "Desain Interior Pilihan B",
+    "jenis": "Minor",
+    "prodi": "DI",
+    "sks": 14,
+    "matkul": [
+      "DI2207",
+      "DI3101",
+      "DI4005",
+      "DI4009",
+      "DI4011"
+    ]
+  },
+  {
+    "id": "minor-DK-branding-berbasis-digital",
+    "nama": "Branding Berbasis Digital",
+    "jenis": "Minor",
+    "prodi": "DK",
+    "sks": 12,
+    "matkul": [
+      "DK3072",
+      "DK3234",
+      "DK4073",
+      "DK4075"
+    ]
+  },
+  {
+    "id": "minor-DK-narasi-visual",
+    "nama": "Narasi Visual",
+    "jenis": "Minor",
+    "prodi": "DK",
+    "sks": 12,
+    "matkul": [
+      "DK2204",
+      "DK3022",
+      "DK3024",
+      "DK3080"
+    ]
+  },
+  {
+    "id": "minor-MB-manajemen-bisnis",
+    "nama": "Manajemen Bisnis",
+    "jenis": "Minor",
+    "prodi": "MB",
+    "sks": 18,
+    "matkul": [
+      "MB2105",
+      "MB2203",
+      "MB2204",
+      "MB2205",
+      "MB2207",
+      "MB2208"
+    ]
+  },
+  {
+    "id": "minor-MK-kewirausahaan-teknologi",
+    "nama": "Kewirausahaan Teknologi",
+    "jenis": "Minor",
+    "prodi": "MK",
+    "sks": 15,
+    "matkul": [
+      "MK2002",
+      "MK2003",
+      "MK2004",
+      "MK3201"
+    ]
+  },
+  {
+    "id": "EL-kendali-dan-robotika",
+    "nama": "Kendali dan Robotika",
+    "jenis": "Spesialisasi",
+    "prodi": "EL",
+    "sks": 9,
+    "matkul": [
+      "EL4031",
+      "EL4032",
+      "EL4033",
+      "EL4034"
+    ]
+  },
+  {
+    "id": "EL-perancangan-rangkaian-terintegrasi",
+    "nama": "Perancangan Rangkaian Terintegrasi",
+    "jenis": "Spesialisasi",
+    "prodi": "EL",
+    "sks": 9,
+    "matkul": [
+      "EL4011",
+      "EL4012",
+      "EL4013"
+    ]
+  },
+  {
+    "id": "EL-teknik-komputer",
+    "nama": "Teknik Komputer",
+    "jenis": "Spesialisasi",
+    "prodi": "EL",
+    "sks": 9,
+    "matkul": [
+      "EL4041",
+      "EL4042",
+      "EL4043",
+      "EL4044",
+      "EL4045"
+    ]
+  },
+  {
+    "id": "EL-teknologi-semikonduktor",
+    "nama": "Teknologi Semikonduktor",
+    "jenis": "Spesialisasi",
+    "prodi": "EL",
+    "sks": 9,
+    "matkul": [
+      "EL4021",
+      "EL4022",
+      "EL4023",
+      "EL5130"
+    ]
+  },
+  {
+    "id": "EP-energi-terbarukan",
+    "nama": "Energi Terbarukan",
+    "jenis": "Spesialisasi",
+    "prodi": "EP",
+    "sks": 9,
+    "matkul": [
+      "EP4041",
+      "EP4042",
+      "EL5075"
+    ]
+  },
+  {
+    "id": "EP-kendaraan-listrik",
+    "nama": "Kendaraan Listrik",
+    "jenis": "Spesialisasi",
+    "prodi": "EP",
+    "sks": 9,
+    "matkul": [
+      "EP4011",
+      "EP4012",
+      "EL5074"
+    ]
+  },
+  {
+    "id": "EP-peralatan-tegangan-tinggi",
+    "nama": "Peralatan Tegangan Tinggi",
+    "jenis": "Spesialisasi",
+    "prodi": "EP",
+    "sks": 9,
+    "matkul": [
+      "EP4021",
+      "EP4022",
+      "EP4023",
+      "EL5076"
+    ]
+  },
+  {
+    "id": "EP-sistem-tenaga-listrik",
+    "nama": "Sistem Tenaga Listrik",
+    "jenis": "Spesialisasi",
+    "prodi": "EP",
+    "sks": 9,
+    "matkul": [
+      "EP4031",
+      "EP4032",
+      "EP4033",
+      "EP4034",
+      "EL5078"
+    ]
+  },
+  {
+    "id": "ET-infrastruktur-digital",
+    "nama": "Infrastruktur Digital",
+    "jenis": "Spesialisasi",
+    "prodi": "ET",
+    "sks": 9,
+    "matkul": [
+      "ET4131",
+      "ET4132",
+      "ET4133",
+      "ET4134",
+      "ET4135"
+    ]
+  },
+  {
+    "id": "ET-otomasi-jaringan-telekomunikasi",
+    "nama": "Otomasi Jaringan Telekomunikasi",
+    "jenis": "Spesialisasi",
+    "prodi": "ET",
+    "sks": 9,
+    "matkul": [
+      "ET4241",
+      "ET4242",
+      "ET4243",
+      "ET4244"
+    ]
+  },
+  {
+    "id": "ET-rekayasa-frekuensi-radio-dan-elektromagnetik",
+    "nama": "Rekayasa Frekuensi Radio dan Elektromagnetik",
+    "jenis": "Spesialisasi",
+    "prodi": "ET",
+    "sks": 12,
+    "matkul": [
+      "ET4111",
+      "ET4112",
+      "ET4113",
+      "ET4114",
+      "ET4115",
+      "ET4116"
+    ]
+  },
+  {
+    "id": "ET-sistem-komunikasi-modern",
+    "nama": "Sistem Komunikasi Modern",
+    "jenis": "Spesialisasi",
+    "prodi": "ET",
+    "sks": 9,
+    "matkul": [
+      "ET4221",
+      "ET4222",
+      "ET4223",
+      "ET4224",
+      "ET4225"
+    ]
+  },
+  {
+    "id": "II-keamanan-dan-privasi-siber",
+    "nama": "Keamanan dan Privasi Siber",
+    "jenis": "Spesialisasi",
+    "prodi": "II",
+    "sks": 12,
+    "matkul": [
+      "II4021",
+      "II4022",
+      "II4023",
+      "II4024"
+    ]
+  },
+  {
+    "id": "II-sistem-informasi-cerdas",
+    "nama": "Sistem Informasi Cerdas",
+    "jenis": "Spesialisasi",
+    "prodi": "II",
+    "sks": 12,
+    "matkul": [
+      "II4010",
+      "II4011",
+      "II4012",
+      "II4013"
+    ]
+  },
+  {
+    "id": "EB-analisis-data-biomedis",
+    "nama": "Analisis Data Biomedis",
+    "jenis": "Spesialisasi",
+    "prodi": "EB",
+    "sks": 12,
+    "matkul": [
+      "EB4005",
+      "EB4006",
+      "EB4008",
+      "EB4010",
+      "EB4011"
+    ]
+  },
+  {
+    "id": "EB-teknologi-perangkat-biomedis",
+    "nama": "Teknologi Perangkat Biomedis",
+    "jenis": "Spesialisasi",
+    "prodi": "EB",
+    "sks": 12,
+    "matkul": [
+      "EB4004",
+      "EB4006",
+      "EB4009",
+      "EB4012",
+      "EB4013"
+    ]
+  },
+  {
+    "id": "MT-pengoperasian-dan-pemrosesan-material-di-industri",
+    "nama": "Pengoperasian dan Pemrosesan Material di Industri",
+    "jenis": "Spesialisasi",
+    "prodi": "MT",
+    "sks": 15,
+    "matkul": [
+      "MT4011",
+      "MT4012",
+      "MT4211",
+      "MT4212",
+      "MT4111",
+      "MT4112",
+      "MT4113",
+      "MT4114",
+      "MT4115",
+      "MT4116",
+      "MT4117",
+      "MT4118",
+      "MT4119",
+      "MT4213",
+      "MT4217",
+      "MT4214",
+      "MT4218",
+      "MT4219"
+    ]
+  },
+  {
+    "id": "MT-teknologi-material-maju",
+    "nama": "Teknologi Material Maju",
+    "jenis": "Spesialisasi",
+    "prodi": "MT",
+    "sks": 15,
+    "matkul": [
+      "MT4011",
+      "MT4012",
+      "MT4121",
+      "MT4221",
+      "MT4122",
+      "MT4123",
+      "MT4124",
+      "MT4125",
+      "MT4224",
+      "MT4127",
+      "MT4222",
+      "MT4223",
+      "MT4126",
+      "MT4225",
+      "MT4226",
+      "MT4227",
+      "MT4228"
+    ]
+  },
+  {
+    "id": "TK-teknologi-bioproses",
+    "nama": "Teknologi Bioproses",
+    "jenis": "Spesialisasi",
+    "prodi": "TK",
+    "sks": 18,
+    "matkul": [
+      "TK2221",
+      "TK3121",
+      "TK3122",
+      "TK3221",
+      "TK3222",
+      "TK3223"
+    ]
+  },
+  {
+    "id": "TK-teknologi-kimia",
+    "nama": "Teknologi Kimia",
+    "jenis": "Spesialisasi",
+    "prodi": "TK",
+    "sks": 18,
+    "matkul": [
+      "TK3111",
+      "TK3112",
+      "TK2211",
+      "TK4001",
+      "TK4002",
+      "TK4003",
+      "TK4004",
+      "TK4005",
+      "TK4006",
+      "TK4007",
+      "TK4008",
+      "TK4009",
+      "TK4010",
+      "TK4011",
+      "TK4012",
+      "TK4013",
+      "TK4014",
+      "TK4015",
+      "TK4016",
+      "TK4017",
+      "TK4018",
+      "TK4019",
+      "TK4029",
+      "TK4030",
+      "TK4031",
+      "TK4032",
+      "TK4033",
+      "TK4034",
+      "TK4035",
+      "TK4036",
+      "TK4037",
+      "TK4038",
+      "TK4039"
+    ]
+  },
+  {
+    "id": "TF-rekayasa-bangunan-dan-lingkungan-berkelanjutan",
+    "nama": "Rekayasa Bangunan dan Lingkungan Berkelanjutan",
+    "jenis": "Spesialisasi",
+    "prodi": "TF",
+    "sks": 16,
+    "matkul": [
+      "TF3202",
+      "TF3209",
+      "TF3210",
+      "TF3211",
+      "TF4103",
+      "TF4104",
+      "TF4105"
+    ]
+  },
+  {
+    "id": "TF-rekayasa-instrumentasi-dan-kontrol",
+    "nama": "Rekayasa Instrumentasi dan Kontrol",
+    "jenis": "Spesialisasi",
+    "prodi": "TF",
+    "sks": 16,
+    "matkul": [
+      "TF3204",
+      "TF3214",
+      "TF3215",
+      "TF4107",
+      "TF4108"
+    ]
+  },
+  {
+    "id": "TF-rekayasa-sistem-energi",
+    "nama": "Rekayasa Sistem Energi",
+    "jenis": "Spesialisasi",
+    "prodi": "TF",
+    "sks": 16,
+    "matkul": [
+      "TF3203",
+      "TF3208",
+      "TF3210",
+      "TF3212",
+      "TF3213",
+      "TF4106"
+    ]
+  },
+  {
+    "id": "TF-rekayasa-sistem-instrumen-bio-dan-medis",
+    "nama": "Rekayasa Sistem Instrumen Bio dan Medis",
+    "jenis": "Spesialisasi",
+    "prodi": "TF",
+    "sks": 16,
+    "matkul": [
+      "TF3205",
+      "TF3216",
+      "TF3217",
+      "TF4109",
+      "TF4110"
+    ]
+  },
+  {
+    "id": "TF-teknologi-nano-dan-rekayasa-material",
+    "nama": "Teknologi Nano dan Rekayasa Material",
+    "jenis": "Spesialisasi",
+    "prodi": "TF",
+    "sks": 16,
+    "matkul": [
+      "TF3201",
+      "TF3206",
+      "TF3207",
+      "TF3208",
+      "TF4101",
+      "TF4102"
+    ]
+  },
+  {
+    "id": "TA-teknologi-pertambangan",
+    "nama": "Teknologi Pertambangan",
+    "jenis": "Spesialisasi",
+    "prodi": "TA",
+    "sks": 16,
+    "matkul": [
+      "TA3104",
+      "TA3105",
+      "TA3106",
+      "TA3206",
+      "TA3207",
+      "TA3208"
+    ]
+  },
+  {
+    "id": "TM-penilaian-formasi",
+    "nama": "Penilaian Formasi",
+    "jenis": "Spesialisasi",
+    "prodi": "TM",
+    "sks": 21,
+    "matkul": [
+      "TM4041",
+      "TM4042",
+      "TM4043",
+      "TM4011",
+      "TM4012",
+      "TM4015",
+      "TM4034",
+      "TM4035",
+      "TM4038"
+    ]
+  },
+  {
+    "id": "TM-sistem-energi-berkelanjutan",
+    "nama": "Sistem Energi Berkelanjutan",
+    "jenis": "Spesialisasi",
+    "prodi": "TM",
+    "sks": 14,
+    "matkul": [
+      "TM5051",
+      "TM5052",
+      "TM4053",
+      "TF3212",
+      "TF3210",
+      "EP4034",
+      "ME4056",
+      "ME4051",
+      "OS3005",
+      "TL4106",
+      "TL4205"
+    ]
+  },
+  {
+    "id": "TM-teknik-pengeboran",
+    "nama": "Teknik Pengeboran",
+    "jenis": "Spesialisasi",
+    "prodi": "TM",
+    "sks": 21,
+    "matkul": [
+      "TM4021",
+      "TM4022",
+      "TM4023",
+      "TM4024",
+      "TM4025",
+      "TM4026",
+      "TM4027",
+      "TM4038"
+    ]
+  },
+  {
+    "id": "TM-teknik-produksi",
+    "nama": "Teknik Produksi",
+    "jenis": "Spesialisasi",
+    "prodi": "TM",
+    "sks": 21,
+    "matkul": [
+      "TM4031",
+      "TM4032",
+      "TM4033",
+      "TM4034",
+      "TM4035",
+      "TM4036",
+      "TM4037",
+      "TM4038",
+      "TM4017"
+    ]
+  },
+  {
+    "id": "TM-teknik-reservoir",
+    "nama": "Teknik Reservoir",
+    "jenis": "Spesialisasi",
+    "prodi": "TM",
+    "sks": 21,
+    "matkul": [
+      "TM4011",
+      "TM4012",
+      "TM4013",
+      "TM4014",
+      "TM4015",
+      "TM4016",
+      "TM4017",
+      "TM4034",
+      "TM4038"
+    ]
+  },
+  {
+    "id": "MS-rekayasa-energi-berkelanjutan",
+    "nama": "Rekayasa Energi Berkelanjutan",
+    "jenis": "Spesialisasi",
+    "prodi": "MS",
+    "sks": 21,
+    "matkul": [
+      "MS4021",
+      "MS4022",
+      "MS4001",
+      "MS4004",
+      "MS4023",
+      "MS4027",
+      "MS4025",
+      "MS4026",
+      "MS4024",
+      "MS4003",
+      "MS4005",
+      "MS4007",
+      "MS4008",
+      "MS4009",
+      "MS4028",
+      "MS4081",
+      "MS4082",
+      "MS4083",
+      "MS4093",
+      "MS4094",
+      "MS4095",
+      "MS4096",
+      "MS4097"
+    ]
+  },
+  {
+    "id": "MS-pengembangan-produk-rekayasa",
+    "nama": "Pengembangan Produk Rekayasa",
+    "jenis": "Spesialisasi",
+    "prodi": "MS",
+    "sks": 21,
+    "matkul": [
+      "MS4001",
+      "MS4009",
+      "MS4037",
+      "MS5051",
+      "MS4038",
+      "MS4032",
+      "MS4033",
+      "MS4039",
+      "MS4002",
+      "MS4017",
+      "MS4034",
+      "MS4003",
+      "MS4004",
+      "MS4008",
+      "MS4031",
+      "MS4035",
+      "MS4036",
+      "MS4081",
+      "MS4082",
+      "MS4083",
+      "MS4093",
+      "MS4094",
+      "MS4095",
+      "MS4096",
+      "MS4097",
+      "MS4061",
+      "MS4062"
+    ]
+  },
+  {
+    "id": "MS-rekayasa-sistem-mekanikal",
+    "nama": "Rekayasa Sistem Mekanikal",
+    "jenis": "Spesialisasi",
+    "prodi": "MS",
+    "sks": 21,
+    "matkul": [
+      "MS4011",
+      "MS4002",
+      "MS4001",
+      "MS5051",
+      "MS4013",
+      "MT4121",
+      "MT5010",
+      "MS4015",
+      "MS4014",
+      "MS4016",
+      "MS4028",
+      "MS4003",
+      "MS4004",
+      "MS4005",
+      "MS4007",
+      "MS4008",
+      "MS4009",
+      "MS4017",
+      "MS4032",
+      "MS4081",
+      "MS4082",
+      "MS4083",
+      "MS4093",
+      "MS4094",
+      "MS4095",
+      "MS4096",
+      "MS4097",
+      "MS5077"
+    ]
+  },
+  {
+    "id": "AE-rekayasa-sistem-dirgantara",
+    "nama": "Rekayasa Sistem Dirgantara",
+    "jenis": "Spesialisasi",
+    "prodi": "AE",
+    "sks": 16,
+    "matkul": [
+      "AE4001",
+      "AE4002",
+      "AE40X0",
+      "AE5086",
+      "AE4010",
+      "AE4011",
+      "AE4012",
+      "AE4013",
+      "AE5011",
+      "AE5012",
+      "AE4020",
+      "AE4021",
+      "AE4022",
+      "AE5021",
+      "AE4030",
+      "AE4031",
+      "AE4032",
+      "AE4033",
+      "AE4034",
+      "AE4052",
+      "AE5030",
+      "AE5031",
+      "AE5032",
+      "AE5035",
+      "AE4081",
+      "AE4082"
+    ]
+  },
+  {
+    "id": "AE-aviasi",
+    "nama": "Aviasi",
+    "jenis": "Spesialisasi",
+    "prodi": "AE",
+    "sks": 16,
+    "matkul": [
+      "AE4001",
+      "AE4002",
+      "AE4050",
+      "AE4051",
+      "AE4052",
+      "AE4053",
+      "AE4030",
+      "AE5056",
+      "AE4033",
+      "AE4054",
+      "AE5053",
+      "AE5057",
+      "AE5055",
+      "AE4083",
+      "AE4084"
+    ]
+  },
+  {
+    "id": "PG-mutu-pangan",
+    "nama": "Mutu Pangan",
+    "jenis": "Spesialisasi",
+    "prodi": "PG",
+    "sks": 15,
+    "matkul": [
+      "PG4011",
+      "PG4012",
+      "PG4013",
+      "PG4014",
+      "PG4044"
+    ]
+  },
+  {
+    "id": "PG-pemrosesan-pangan",
+    "nama": "Pemrosesan Pangan",
+    "jenis": "Spesialisasi",
+    "prodi": "PG",
+    "sks": 15,
+    "matkul": [
+      "PG4041",
+      "PG4042",
+      "PG4043",
+      "PG4044",
+      "PG4012"
+    ]
+  },
+  {
+    "id": "PG-pengembangan-produk-kewirausahaan-pangan",
+    "nama": "Pengembangan Produk & Kewirausahaan Pangan",
+    "jenis": "Spesialisasi",
+    "prodi": "PG",
+    "sks": 15,
+    "matkul": [
+      "PG4023",
+      "PG4024",
+      "PG4014",
+      "PG4033",
+      "PG4021",
+      "PG4022"
+    ]
+  },
+  {
+    "id": "PG-pengolahan-bahan-eksotik-indonesia",
+    "nama": "Pengolahan Bahan Eksotik Indonesia",
+    "jenis": "Spesialisasi",
+    "prodi": "PG",
+    "sks": 15,
+    "matkul": [
+      "PG4031",
+      "PG4032",
+      "PG4033",
+      "PG4034",
+      "PG4041"
+    ]
+  },
+  {
+    "id": "MR-pengembangan-aplikasi-digital-dan-jasa",
+    "nama": "Pengembangan Aplikasi Digital dan Jasa",
+    "jenis": "Spesialisasi",
+    "prodi": "MR",
+    "sks": 15,
+    "matkul": [
+      "MR4011",
+      "MR4031",
+      "MR4041",
+      "MR4051",
+      "IF2050"
+    ]
+  },
+  {
+    "id": "MR-pengembangan-produk-manufaktur",
+    "nama": "Pengembangan Produk Manufaktur",
+    "jenis": "Spesialisasi",
+    "prodi": "MR",
+    "sks": 15,
+    "matkul": [
+      "MR4022",
+      "MR4023",
+      "MR4051",
+      "MR4021",
+      "MS3080"
+    ]
+  },
+  {
+    "id": "TB-bahan-bakar-nabati",
+    "nama": "Bahan Bakar Nabati",
+    "jenis": "Spesialisasi",
+    "prodi": "TB",
+    "sks": 9,
+    "matkul": [
+      "TB4004",
+      "TB4005",
+      "TB4006",
+      "TB4001",
+      "TB4002",
+      "TB4003",
+      "TB4007",
+      "TB4008",
+      "TB4009",
+      "TB4010",
+      "TB4011",
+      "TB4012",
+      "TB4013",
+      "TB4014",
+      "TB4015",
+      "TB4021",
+      "TB4022",
+      "TB4023",
+      "TB4024",
+      "TB4025",
+      "TB4026",
+      "TB4027",
+      "TB4028",
+      "TB4029",
+      "TB4030",
+      "TB4031",
+      "TB4032"
+    ]
+  },
+  {
+    "id": "TB-bahan-kimia-basis-nabati",
+    "nama": "Bahan Kimia Basis Nabati",
+    "jenis": "Spesialisasi",
+    "prodi": "TB",
+    "sks": 9,
+    "matkul": [
+      "TB4001",
+      "TB4002",
+      "TB4003",
+      "TB4004",
+      "TB4005",
+      "TB4006",
+      "TB4007",
+      "TB4008",
+      "TB4009",
+      "TB4010",
+      "TB4011",
+      "TB4012",
+      "TB4013",
+      "TB4014",
+      "TB4015",
+      "TB4021",
+      "TB4022",
+      "TB4023",
+      "TB4024",
+      "TB4025",
+      "TB4026",
+      "TB4027",
+      "TB4028",
+      "TB4029",
+      "TB4030",
+      "TB4031",
+      "TB4032"
+    ]
+  },
+  {
+    "id": "TG-geofisika-gempabumi",
+    "nama": "Geofisika Gempabumi",
+    "jenis": "Spesialisasi",
+    "prodi": "TG",
+    "sks": 12,
+    "matkul": [
+      "TG4037",
+      "TG4040",
+      "TG4038",
+      "TG4035",
+      "TG4039",
+      "TG5049",
+      "TG5035"
+    ]
+  },
+  {
+    "id": "TG-geofisika-gunungapi-dan-geotermal",
+    "nama": "Geofisika Gunungapi dan Geotermal",
+    "jenis": "Spesialisasi",
+    "prodi": "TG",
+    "sks": 12,
+    "matkul": [
+      "TG4035",
+      "TG4039",
+      "TG5033",
+      "TG5035",
+      "GL3207",
+      "TG5049"
+    ]
+  },
+  {
+    "id": "TG-geofisika-perminyakan-dan-dekarbonisasi",
+    "nama": "Geofisika Perminyakan dan Dekarbonisasi",
+    "jenis": "Spesialisasi",
+    "prodi": "TG",
+    "sks": 12,
+    "matkul": [
+      "TG4036",
+      "TG4044",
+      "TG4041",
+      "TG4042",
+      "GL4052",
+      "GL3205",
+      "TG5054"
+    ]
+  },
+  {
+    "id": "TG-geofisika-pertambangan",
+    "nama": "Geofisika Pertambangan",
+    "jenis": "Spesialisasi",
+    "prodi": "TG",
+    "sks": 12,
+    "matkul": [
+      "TG4045",
+      "TG5033",
+      "TG5030",
+      "TG5049",
+      "TG5037",
+      "TG4036"
+    ]
+  },
+  {
+    "id": "TG-geofisika-rekayasa-dan-lingkungan",
+    "nama": "Geofisika Rekayasa dan Lingkungan",
+    "jenis": "Spesialisasi",
+    "prodi": "TG",
+    "sks": 12,
+    "matkul": [
+      "TG4032",
+      "TG4034",
+      "TG4038",
+      "TG5035",
+      "TG5030",
+      "TG5036",
+      "TG4035"
+    ]
+  },
+  {
+    "id": "MG-metalurgi-ekstraksi",
+    "nama": "Metalurgi Ekstraksi",
+    "jenis": "Spesialisasi",
+    "prodi": "MG",
+    "sks": 13,
+    "matkul": [
+      "MG4010",
+      "EP2051",
+      "MG4021",
+      "MG4022",
+      "MG4023",
+      "MG4024",
+      "MG4025",
+      "MG4026",
+      "MG4027",
+      "MG5048"
+    ]
+  },
+  {
+    "id": "MG-metalurgi-fisik",
+    "nama": "Metalurgi Fisik",
+    "jenis": "Spesialisasi",
+    "prodi": "MG",
+    "sks": 13,
+    "matkul": [
+      "MG4010",
+      "EP2051",
+      "MG4021",
+      "MG4031",
+      "MG4032",
+      "MG4033",
+      "MG4034",
+      "MG4035",
+      "MG4036",
+      "MG4037",
+      "MG4038"
+    ]
+  },
+  {
+    "id": "MG-pengolahan-bahan-galian",
+    "nama": "Pengolahan Bahan Galian",
+    "jenis": "Spesialisasi",
+    "prodi": "MG",
+    "sks": 13,
+    "matkul": [
+      "MG4010",
+      "EP2051",
+      "MG4015",
+      "MG4011",
+      "MG4012",
+      "MG4013",
+      "MG4014",
+      "MG4023",
+      "MG4027"
+    ]
+  },
+  {
+    "id": "FI-fisika-energi",
+    "nama": "Fisika Energi",
+    "jenis": "Spesialisasi",
+    "prodi": "FI",
+    "sks": 12,
+    "matkul": [
+      "FI2291",
+      "FI3121",
+      "FI3191",
+      "FI3291",
+      "FI4191"
+    ]
+  },
+  {
+    "id": "FI-fisika-medis",
+    "nama": "Fisika Medis",
+    "jenis": "Spesialisasi",
+    "prodi": "FI",
+    "sks": 15,
+    "matkul": [
+      "FI3151",
+      "FI3251",
+      "FI3252",
+      "FI4151",
+      "FI4152",
+      "FI4251",
+      "FI4252",
+      "FI4253"
+    ]
+  },
+  {
+    "id": "FI-fisika-sains-data",
+    "nama": "Fisika Sains Data",
+    "jenis": "Spesialisasi",
+    "prodi": "FI",
+    "sks": 14,
+    "matkul": [
+      "FI2151",
+      "FI2272",
+      "FI3172",
+      "FI3261",
+      "FI3271",
+      "FI4172"
+    ]
+  },
+  {
+    "id": "FI-fisika-sumberdaya-alam-dan-mitigasi-bencana",
+    "nama": "Fisika Sumberdaya Alam dan Mitigasi Bencana",
+    "jenis": "Spesialisasi",
+    "prodi": "FI",
+    "sks": 17,
+    "matkul": [
+      "FI3161",
+      "FI3162",
+      "FI3163",
+      "FI3262",
+      "FI3264",
+      "FI4161",
+      "FI4263",
+      "FI4262"
+    ]
+  },
+  {
+    "id": "BM-mikrobiologi-akuakultur",
+    "nama": "Mikrobiologi Akuakultur",
+    "jenis": "Spesialisasi",
+    "prodi": "BM",
+    "sks": 9,
+    "matkul": [
+      "BM4105",
+      "BM3111",
+      "BM3208",
+      "BM3110",
+      "BM4004",
+      "BI4115",
+      "BI4116",
+      "BI4215",
+      "BA4201",
+      "BM4102",
+      "PP2210",
+      "BM3113"
+    ]
+  },
+  {
+    "id": "BM-mikrobiologi-energi",
+    "nama": "Mikrobiologi Energi",
+    "jenis": "Spesialisasi",
+    "prodi": "BM",
+    "sks": 9,
+    "matkul": [
+      "BM4205",
+      "BM4201",
+      "BM3211",
+      "BM4203",
+      "BM4006",
+      "BE4101",
+      "BI4110",
+      "BM4102"
+    ]
+  },
+  {
+    "id": "BM-mikrobiologi-industri",
+    "nama": "Mikrobiologi Industri",
+    "jenis": "Spesialisasi",
+    "prodi": "BM",
+    "sks": 9,
+    "matkul": [
+      "BM3109",
+      "BM3111",
+      "BM3112",
+      "BM3208",
+      "BM3209",
+      "BM3210",
+      "BM4101",
+      "BM4102",
+      "BM4103",
+      "BM4104",
+      "BM4105",
+      "BM4201",
+      "BM4202",
+      "BM4203",
+      "BM4204",
+      "BM4205",
+      "BM4207",
+      "BM4208",
+      "BM3211",
+      "BM3212",
+      "BM4005",
+      "BM4206",
+      "BM4210",
+      "PP2210",
+      "PG2204",
+      "BI4203",
+      "BA4201",
+      "BI4209",
+      "BI4110",
+      "BE4101"
+    ]
+  },
+  {
+    "id": "BM-mikrobiologi-kesehatan",
+    "nama": "Mikrobiologi Kesehatan",
+    "jenis": "Spesialisasi",
+    "prodi": "BM",
+    "sks": 9,
+    "matkul": [
+      "BM3114",
+      "BM4106",
+      "BM4206",
+      "BM4202",
+      "BM4203",
+      "BM3211",
+      "BM4003",
+      "BI4110",
+      "BI4106",
+      "BM3110",
+      "BM4102"
+    ]
+  },
+  {
+    "id": "BM-mikrobiologi-lingkungan",
+    "nama": "Mikrobiologi Lingkungan",
+    "jenis": "Spesialisasi",
+    "prodi": "BM",
+    "sks": 9,
+    "matkul": [
+      "BM4209",
+      "BM4204",
+      "BM3211",
+      "BM4203",
+      "BM4002",
+      "BI4203",
+      "BM4102",
+      "BI4110",
+      "BM4104"
+    ]
+  },
+  {
+    "id": "BM-mikrobiologi-pangan",
+    "nama": "Mikrobiologi Pangan",
+    "jenis": "Spesialisasi",
+    "prodi": "BM",
+    "sks": 9,
+    "matkul": [
+      "BM4208",
+      "BM3211",
+      "BM4001",
+      "PP2210",
+      "PG2204",
+      "PG4051",
+      "BM4102",
+      "BM4210",
+      "BI4110",
+      "BM4103"
+    ]
+  },
+  {
+    "id": "BI-biologi-pesisir-dan-laut",
+    "nama": "Biologi Pesisir dan Laut",
+    "jenis": "Spesialisasi",
+    "prodi": "BI",
+    "sks": 9,
+    "matkul": [
+      "BI4115",
+      "BI4215",
+      "BI4214",
+      "BI4116",
+      "BI4216",
+      "BI4217",
+      "BI4117"
+    ]
+  },
+  {
+    "id": "BI-ekologi-dan-biodiversitas",
+    "nama": "Ekologi dan Biodiversitas",
+    "jenis": "Spesialisasi",
+    "prodi": "BI",
+    "sks": 9,
+    "matkul": [
+      "BI4107",
+      "BI4206",
+      "BI4108",
+      "BI4203",
+      "BI4205",
+      "BI3109",
+      "BI4204",
+      "BI4109",
+      "BI3209",
+      "BI3208",
+      "BI4207"
+    ]
+  },
+  {
+    "id": "BI-molekuler-dan-rekayasa-genetik",
+    "nama": "Molekuler dan Rekayasa Genetik",
+    "jenis": "Spesialisasi",
+    "prodi": "BI",
+    "sks": 9,
+    "matkul": [
+      "BI4209",
+      "BI4111",
+      "BI4210",
+      "BI4110",
+      "BI3210",
+      "BI4118",
+      "BI4208"
+    ]
+  },
+  {
+    "id": "BI-sains-biomedik",
+    "nama": "Sains Biomedik",
+    "jenis": "Spesialisasi",
+    "prodi": "BI",
+    "sks": 9,
+    "matkul": [
+      "BI3106",
+      "BI3206",
+      "BI3207",
+      "BI4201",
+      "BI4103",
+      "BI4105",
+      "BI4104",
+      "BI4202",
+      "BI4106",
+      "BI4111"
+    ]
+  },
+  {
+    "id": "BI-sains-tumbuhan",
+    "nama": "Sains Tumbuhan",
+    "jenis": "Spesialisasi",
+    "prodi": "BI",
+    "sks": 9,
+    "matkul": [
+      "BI4211",
+      "BI4213",
+      "BI4113",
+      "BI3107",
+      "BI4212",
+      "BI4114",
+      "BI4112",
+      "BI3108"
+    ]
+  },
+  {
+    "id": "FA-analisis",
+    "nama": "Analisis",
+    "jenis": "Spesialisasi",
+    "prodi": "FA",
+    "sks": 10,
+    "matkul": [
+      "FA2011",
+      "FA3011",
+      "FA3013",
+      "FA3014",
+      "FA4013",
+      "FK2011"
+    ]
+  },
+  {
+    "id": "FA-bahan-alam",
+    "nama": "Bahan Alam",
+    "jenis": "Spesialisasi",
+    "prodi": "FA",
+    "sks": 9,
+    "matkul": [
+      "FA3021",
+      "FA3022",
+      "FA3023",
+      "FA4021"
+    ]
+  },
+  {
+    "id": "FA-bioteknologi",
+    "nama": "Bioteknologi",
+    "jenis": "Spesialisasi",
+    "prodi": "FA",
+    "sks": 11,
+    "matkul": [
+      "FA3022",
+      "FA4031",
+      "FA4032",
+      "FK4043",
+      "FK4044"
+    ]
+  },
+  {
+    "id": "FA-farmasetika",
+    "nama": "Farmasetika",
+    "jenis": "Spesialisasi",
+    "prodi": "FA",
+    "sks": 10,
+    "matkul": [
+      "FA3034",
+      "FA3032",
+      "FA3033",
+      "FA4035",
+      "FA4036"
+    ]
+  },
+  {
+    "id": "FA-peminatan-pendidikan-apoteker",
+    "nama": "Peminatan Pendidikan Apoteker",
+    "jenis": "Spesialisasi",
+    "prodi": "FA",
+    "sks": 14,
+    "matkul": [
+      "FA3002",
+      "FA3031",
+      "FA3041",
+      "FA3042",
+      "FA4003",
+      "FA4037",
+      "FK3044"
+    ]
+  },
+  {
+    "id": "SI-rekayasa-geoteknik",
+    "nama": "Rekayasa Geoteknik",
+    "jenis": "Spesialisasi",
+    "prodi": "SI",
+    "sks": 9,
+    "matkul": [
+      "SI4121",
+      "SI4221",
+      "SI4222"
+    ]
+  },
+  {
+    "id": "SI-rekayasa-struktur",
+    "nama": "Rekayasa Struktur",
+    "jenis": "Spesialisasi",
+    "prodi": "SI",
+    "sks": 12,
+    "matkul": [
+      "SI4112",
+      "SI4113",
+      "SI4211",
+      "SI4212"
+    ]
+  },
+  {
+    "id": "SI-rekayasa-transportasi",
+    "nama": "Rekayasa Transportasi",
+    "jenis": "Spesialisasi",
+    "prodi": "SI",
+    "sks": 9,
+    "matkul": [
+      "SI3142",
+      "SI3241",
+      "SI4142"
+    ]
+  },
+  {
+    "id": "SI-teknik-sumber-daya-air",
+    "nama": "Teknik Sumber Daya Air",
+    "jenis": "Spesialisasi",
+    "prodi": "SI",
+    "sks": 9,
+    "matkul": [
+      "SA3101",
+      "SA3102",
+      "SA4101"
+    ]
+  },
+  {
+    "id": "TL-pengelolaan-udara-dan-limbah",
+    "nama": "Pengelolaan Udara dan Limbah",
+    "jenis": "Spesialisasi",
+    "prodi": "TL",
+    "sks": 14,
+    "matkul": [
+      "TL4214",
+      "IL4137",
+      "TL4215",
+      "TL4104",
+      "TL4206",
+      "TL4105",
+      "TL4207",
+      "TL4208",
+      "TL4216",
+      "IL4432",
+      "IL4135",
+      "IL4136"
+    ]
+  },
+  {
+    "id": "TL-rekayasa-air-dan-limbah-cair",
+    "nama": "Rekayasa Air dan Limbah Cair",
+    "jenis": "Spesialisasi",
+    "prodi": "TL",
+    "sks": 14,
+    "matkul": [
+      "TL4201",
+      "IL2107",
+      "TL4203",
+      "TL4109",
+      "TL4204",
+      "IL4103",
+      "TL4202",
+      "IL4214",
+      "TL4103",
+      "TL4205",
+      "IL4216"
+    ]
+  },
+  {
+    "id": "TL-teknologi-pengelolaan-lingkungan",
+    "nama": "Teknologi Pengelolaan Lingkungan",
+    "jenis": "Spesialisasi",
+    "prodi": "TL",
+    "sks": 14,
+    "matkul": [
+      "TL4109",
+      "TL4103",
+      "TL4106",
+      "TL4209",
+      "TL4211",
+      "TL4107",
+      "TL4108",
+      "TL4210",
+      "TL4221",
+      "TL4212",
+      "TL4223",
+      "TL4225"
+    ]
+  },
+  {
+    "id": "GL-geologi-ekonomi",
+    "nama": "Geologi Ekonomi",
+    "jenis": "Spesialisasi",
+    "prodi": "GL",
+    "sks": 9,
+    "matkul": [
+      "GL4002",
+      "GL4018",
+      "GL4020",
+      "GL4021"
+    ]
+  },
+  {
+    "id": "GL-geologi-geotermal",
+    "nama": "Geologi Geotermal",
+    "jenis": "Spesialisasi",
+    "prodi": "GL",
+    "sks": 10,
+    "matkul": [
+      "GL4002",
+      "GL4023",
+      "GL4025",
+      "GL4026"
+    ]
+  },
+  {
+    "id": "GL-geologi-minyak-dan-gas",
+    "nama": "Geologi Minyak dan Gas",
+    "jenis": "Spesialisasi",
+    "prodi": "GL",
+    "sks": 9,
+    "matkul": [
+      "GL4002",
+      "GL4011",
+      "GL4015",
+      "GL4016"
+    ]
+  },
+  {
+    "id": "GL-geosains",
+    "nama": "Geosains",
+    "jenis": "Spesialisasi",
+    "prodi": "GL",
+    "sks": 9,
+    "matkul": [
+      "GL4028",
+      "GL4029",
+      "GL4030",
+      "GL4032"
+    ]
+  },
+  {
+    "id": "GL-geoteknik",
+    "nama": "Geoteknik",
+    "jenis": "Spesialisasi",
+    "prodi": "GL",
+    "sks": 10,
+    "matkul": [
+      "GL4001",
+      "GL4003",
+      "GL4005",
+      "GL4006"
+    ]
+  },
+  {
+    "id": "GL-hidrogeologi",
+    "nama": "Hidrogeologi",
+    "jenis": "Spesialisasi",
+    "prodi": "GL",
+    "sks": 10,
+    "matkul": [
+      "GL4007",
+      "GL4008",
+      "GL4001",
+      "GL4010"
+    ]
+  },
+  {
+    "id": "MB-kewirausahaan-korporasi-dan-manajemen-teknologi",
+    "nama": "Kewirausahaan Korporasi dan Manajemen Teknologi",
+    "jenis": "Spesialisasi",
+    "prodi": "MB",
+    "sks": 9,
+    "matkul": [
+      "MB4040",
+      "MB4041",
+      "MB4042",
+      "MB4043",
+      "MB4044",
+      "MB4045"
+    ]
+  },
+  {
+    "id": "MB-manajemen-manusia-dan-pengetahuan",
+    "nama": "Manajemen Manusia dan Pengetahuan",
+    "jenis": "Spesialisasi",
+    "prodi": "MB",
+    "sks": 13,
+    "matkul": [
+      "MB4061",
+      "MB4063",
+      "MB4064",
+      "MB4065",
+      "MB4060",
+      "MB4062"
+    ]
+  },
+  {
+    "id": "MB-manajemen-operasi-dan-kinerja",
+    "nama": "Manajemen Operasi dan Kinerja",
+    "jenis": "Spesialisasi",
+    "prodi": "MB",
+    "sks": 12,
+    "matkul": [
+      "MB4050",
+      "MB4051",
+      "MB4052",
+      "MB4053",
+      "MB4054",
+      "MB4055",
+      "MB4056"
+    ]
+  },
+  {
+    "id": "MB-pengambilan-keputusan-dan-negosiasi-strategis",
+    "nama": "Pengambilan Keputusan dan Negosiasi Strategis",
+    "jenis": "Spesialisasi",
+    "prodi": "MB",
+    "sks": 9,
+    "matkul": [
+      "MB4030",
+      "MB4031",
+      "MB4032",
+      "MB4033",
+      "MB4034",
+      "MB4035"
+    ]
+  },
+  {
+    "id": "MB-risiko-bisnis-dan-keuangan",
+    "nama": "Risiko Bisnis dan Keuangan",
+    "jenis": "Spesialisasi",
+    "prodi": "MB",
+    "sks": 9,
+    "matkul": [
+      "MB4010",
+      "MB4011",
+      "MB4012",
+      "MB4013",
+      "MB4014",
+      "MB4015",
+      "MB4016",
+      "MB4017",
+      "MB4018",
+      "MB4019"
+    ]
+  },
+  {
+    "id": "MB-strategi-bisnis-dan-pemasaran",
+    "nama": "Strategi Bisnis dan Pemasaran",
+    "jenis": "Spesialisasi",
+    "prodi": "MB",
+    "sks": 21,
+    "matkul": [
+      "MB4020",
+      "MB4021",
+      "MB4022",
+      "MB4023",
+      "MB4024",
+      "MB4025",
+      "MB4026",
+      "MB4027",
+      "MB4028",
+      "MB4029"
+    ]
+  },
+  {
+    "id": "GD-hidrografi",
+    "nama": "Hidrografi",
+    "jenis": "Spesialisasi",
+    "prodi": "GD",
+    "sks": 12,
+    "matkul": [
+      "GD4110",
+      "GD4111",
+      "GD4207",
+      "GD4208"
+    ]
+  },
+  {
+    "id": "GD-sains-dan-teknologi-informasi-geografis",
+    "nama": "Sains dan Teknologi Informasi Geografis",
+    "jenis": "Spesialisasi",
+    "prodi": "GD",
+    "sks": 12,
+    "matkul": [
+      "GD4118",
+      "GD4119",
+      "GD4215",
+      "GD4120"
+    ]
+  },
+  {
+    "id": "GD-sains-rekayasa-dan-inovasi-geodesi",
+    "nama": "Sains, Rekayasa dan Inovasi Geodesi",
+    "jenis": "Spesialisasi",
+    "prodi": "GD",
+    "sks": 9,
+    "matkul": [
+      "GD4105",
+      "GD4106",
+      "GD4107",
+      "GD4108",
+      "GD4217",
+      "GD4109",
+      "GD4203",
+      "GD4204",
+      "GD4205",
+      "GD4206"
+    ]
+  },
+  {
+    "id": "GD-sistem-spasial-dan-kadaster",
+    "nama": "Sistem Spasial dan Kadaster",
+    "jenis": "Spesialisasi",
+    "prodi": "GD",
+    "sks": 9,
+    "matkul": [
+      "GD4112",
+      "GD4113",
+      "GD4114",
+      "GD4115",
+      "GD4116",
+      "GD4212",
+      "GD4213",
+      "GD4214",
+      "GD4117",
+      "GD4209",
+      "GD4210",
+      "GD4211"
+    ]
+  }
+]
