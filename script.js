@@ -198,6 +198,7 @@ function ubahPilihan() {
 
 async function mulai() {
   await Promise.all([muatData(), muatProdi(), muatSemester()]);
+  await muatPaket();
   if (semuaMatkul.length === 0) return;
 
   pulihkanPilihan();
