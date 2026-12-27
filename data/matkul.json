@@ -1,0 +1,21 @@
+[
+  {
+    "id": "matematika-diskrit",
+    "kode": "",
+    "nama": "Matematika Diskrit",
+    "sks": 3,
+    "semester": null,
+    "prodi": "Teknik Informatika",
+    "deskripsi": "",
+    "prasyarat": [],
+    "bobot": {
+      "UTS": 30,
+      "UAS": 30,
+      "Kuis": 30,
+      "Makalah": 7.5,
+      "Kehadiran": 2.5
+    },
+    "tips": [],
+    "referensi": []
+  }
+]
