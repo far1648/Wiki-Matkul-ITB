@@ -244,6 +244,22 @@ function ubahPilihan() {
   saringDaftar();
 }
 
+async function muatCpmk() {
+  try {
+    const respons = await fetch("data/cpmk.json");
+    if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
+
+    const semuaCpmk = await respons.json();
+    for (const mk of semuaMatkul) {
+      mk.cpmk = semuaCpmk[mk.kode] ?? [];
+      mk.teks = teksCari(mk);
+    }
+    if (inputCari.value.trim()) saringDaftar();
+  } catch (error) {
+    console.warn(error);
+  }
+}
+
 async function mulai() {
   await Promise.all([muatData(), muatProdi(), muatSemester()]);
   await muatPaket();
@@ -251,6 +267,7 @@ async function mulai() {
 
   pulihkanPilihan();
   saringDaftar();
+  muatCpmk();
 }
 
 inputCari.addEventListener("input", ubahPilihan);
