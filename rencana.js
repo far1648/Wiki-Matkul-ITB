@@ -77,6 +77,7 @@ function hapusDariRencana(kode) {
 }
 
 const MINIMUM_SKS = 144;
+const MINIMUM_LUAR_PRODI = 6;
 
 const ringkasan = document.createElement("div");
 total.after(ringkasan);
@@ -140,7 +141,21 @@ function tampilkanSisaSks(tersimpan) {
   bar.max = MINIMUM_SKS;
   bar.value = Math.min(terisi, MINIMUM_SKS);
 
-  ringkasan.append(teks, bar);
+  const sksLuar = jumlahSks(tersimpan.filter((mk) =>
+    !wajib.has(mk.kode) && mk.kode.match(/^[A-Z]+/)?.[0] !== prodiku
+  ));
+  const kurangLuar = Math.max(0, MINIMUM_LUAR_PRODI - sksLuar);
+
+  const teksLuar = document.createElement("p");
+  teksLuar.textContent =
+    `Pilihan luar prodi: ${sksLuar} dari minimum ${MINIMUM_LUAR_PRODI} SKS. ` +
+    (kurangLuar > 0 ? `Kurang ${kurangLuar} SKS.` : "Sudah terpenuhi.");
+
+  const catatan = document.createElement("small");
+  catatan.textContent =
+    "Batas luar prodi ini asumsi umum, termasuk KU dan WI. Cek aturan prodimu.";
+
+  ringkasan.append(teks, bar, teksLuar, catatan);
 }
 
 function tampilkanRencana() {
