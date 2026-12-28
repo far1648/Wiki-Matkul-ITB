@@ -221,3 +221,8 @@ progress {
   margin: 0;
   font-size: 0.8rem;
 }
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

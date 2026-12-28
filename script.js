@@ -10,10 +10,22 @@ function tampilkanPesan(teks) {
 
 const BATAS_TAMPIL = 50;
 
-function tampilkanDaftar(matkul) {
-  daftar.replaceChildren();
+const navigasi = document.createElement("div");
+const tombolSebelum = document.createElement("button");
+const tombolSesudah = document.createElement("button");
+const infoHalaman = document.createElement("span");
+tombolSebelum.type = "button";
+tombolSesudah.type = "button";
+tombolSebelum.textContent = "← Sebelumnya";
+tombolSesudah.textContent = "Selanjutnya →";
+navigasi.append(tombolSebelum, " ", infoHalaman, " ", tombolSesudah);
+daftar.after(navigasi);
 
-  for (const mk of matkul.slice(0, BATAS_TAMPIL)) {
+function tampilkanDaftar(matkul, halaman = 1) {
+  daftar.replaceChildren();
+  const awal = (halaman - 1) * BATAS_TAMPIL;
+
+  for (const mk of matkul.slice(awal, awal + BATAS_TAMPIL)) {
     const item = document.createElement("li");
     const nama = document.createElement("h2");
     const info = document.createElement("p");
@@ -31,15 +43,20 @@ function tampilkanDaftar(matkul) {
     daftar.append(item);
   }
 
-  if (matkul.length === 0) {
-    tampilkanPesan("Mata kuliah tidak ditemukan.");
-  } else if (matkul.length > BATAS_TAMPIL) {
-    tampilkanPesan(
-      `Menampilkan ${BATAS_TAMPIL} dari ${matkul.length} matkul. Ketik nama atau kode untuk mempersempit.`
-    );
-  } else {
-    tampilkanPesan("");
-  }
+  const jumlahHalaman = Math.ceil(matkul.length / BATAS_TAMPIL);
+  tampilkanPesan(matkul.length === 0 ? "Mata kuliah tidak ditemukan." : "");
+
+  navigasi.hidden = jumlahHalaman <= 1;
+  infoHalaman.textContent = `Halaman ${halaman} dari ${jumlahHalaman}`;
+  tombolSebelum.disabled = halaman === 1;
+  tombolSesudah.disabled = halaman === jumlahHalaman;
+
+  const pindah = (tujuan) => {
+    tampilkanDaftar(matkul, tujuan);
+    daftar.scrollIntoView();
+  };
+  tombolSebelum.onclick = () => pindah(halaman - 1);
+  tombolSesudah.onclick = () => pindah(halaman + 1);
 }
 
 async function muatData() {
