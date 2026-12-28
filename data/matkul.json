@@ -6,7 +6,10 @@
     "sks": 2,
     "semester": 3,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan bidang teknik dirgantara, sejarah penerbangan, serta berbagai aspek teknologi yang memungkinkan manusia melakukan penerbangan di atmosfer maupun antariksa.",
+      "Materinya mencakup lingkungan penerbangan, aerodinamika, struktur dan material ringan, propulsi, sistem pesawat udara, mekanika terbang, desain dan sertifikasi, transportasi udara, perawatan pesawat, serta penerbangan antariksa."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -19,7 +22,10 @@
     "sks": 4,
     "semester": 3,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip termodinamika dan perpindahan panas sebagai dasar analisis energi dalam sistem rekayasa.",
+      "Materinya mencakup properti termodinamika, Hukum I dan II Termodinamika, siklus daya gas Otto, Diesel, dan Brayton, serta perpindahan panas melalui konduksi, konveksi, dan radiasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -32,7 +38,10 @@
     "sks": 4,
     "semester": 3,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari gerak dan pengaruh gaya terhadap partikel serta benda tegar menggunakan prinsip mekanika klasik.",
+      "Materinya mencakup kinematika dan hukum Newton untuk partikel, kerja dan energi, impuls dan momentum, kinematika serta dinamika benda tegar dua dan tiga dimensi, momentum sudut, dan tensor inersia."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -45,7 +54,9 @@
     "sks": 4,
     "semester": 4,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari sifat dan perilaku fluida serta prinsip-prinsip mekanika yang digunakan untuk menganalisis fluida dalam keadaan diam maupun bergerak. Pembahasan diarahkan pada penerapan konsep fluida dalam persoalan rekayasa dirgantara."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -58,7 +69,9 @@
     "sks": 4,
     "semester": 4,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari karakteristik material yang digunakan pada wahana dirgantara serta proses manufaktur untuk menghasilkan komponennya. Fokusnya adalah hubungan antara sifat material, pemilihan proses produksi, kualitas, dan kebutuhan struktur pesawat atau wahana antariksa."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -71,7 +84,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pemodelan dan analisis sistem dinamik, yaitu sistem yang perilakunya berubah terhadap waktu. Materi berfokus pada penyusunan model matematis serta pemahaman respons sistem dalam konteks rekayasa."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -84,7 +99,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip instrumentasi dan teknik pengukuran besaran fisik dalam eksperimen rekayasa. Mahasiswa diperkenalkan pada penggunaan alat ukur, pengolahan data, evaluasi ketidakpastian, serta penyusunan dan pelaksanaan eksperimen."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -97,7 +114,9 @@
     "sks": 4,
     "semester": 5,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari aliran udara di sekitar benda dan gaya aerodinamika yang timbul akibat interaksi aliran dengan permukaan. Konsep ini digunakan untuk memahami karakteristik aerodinamika sayap, badan pesawat, dan konfigurasi wahana dirgantara."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -110,7 +129,9 @@
     "sks": 4,
     "semester": 5,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari perilaku struktur berdinding tipis dan struktur ringan yang banyak digunakan pada pesawat udara. Pembahasan mencakup analisis respons struktur terhadap beban serta pertimbangan perancangan agar struktur memenuhi kebutuhan kekuatan dan kekakuan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -123,7 +144,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari gerak osilasi dan getaran pada sistem mekanik beserta penyebab dan karakteristik responsnya. Konsep getaran digunakan untuk menganalisis perilaku komponen dan struktur dalam sistem dirgantara."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -136,7 +159,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip sistem kendali dan metode untuk mengatur perilaku sistem dinamik agar mengikuti respons yang diinginkan. Pembahasan mencakup pemodelan sistem, analisis respons, dan penerapan kendali pada sistem rekayasa."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -149,7 +174,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari parameter prestasi pesawat yang menjadi dasar dalam proses desain dan evaluasi kemampuan terbang. Pembahasan menghubungkan karakteristik pesawat dengan kebutuhan misi, kondisi operasi, serta batasan kinerja."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -162,7 +189,9 @@
     "sks": 4,
     "semester": 6,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip kerja dan karakteristik sistem propulsi pesawat terbang yang menghasilkan gaya dorong. Pembahasan mencakup dasar termodinamika dan mekanika fluida yang relevan untuk memahami mesin pesawat."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -175,7 +204,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari gerak pesawat sebagai benda terbang serta responsnya terhadap gaya dan momen aerodinamika, gravitasi, dan propulsi. Materi menjadi dasar untuk menganalisis kestabilan dan karakteristik pengendalian pesawat."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -188,7 +219,9 @@
     "sks": 4,
     "semester": 7,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari proses perancangan wahana dirgantara dengan mempertimbangkan kebutuhan misi, kinerja, struktur, propulsi, dan integrasi sistem. Mahasiswa mengembangkan pendekatan desain yang menghubungkan berbagai disiplin teknik dirgantara."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -201,7 +234,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Membahas tanggung jawab, etika, dan profesionalisme dalam praktik keinsinyuran. Topik diarahkan pada pengambilan keputusan yang mempertimbangkan keselamatan, kepentingan publik, integritas, dan dampak pekerjaan insinyur."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -214,7 +249,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip sertifikasi kelaikudaraan sebagai proses untuk memastikan pesawat memenuhi persyaratan keselamatan dan kelayakan operasi. Pembahasan berfokus pada kerangka persyaratan, pembuktian kepatuhan, dan dokumentasi sertifikasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -227,7 +264,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan metode komputasi untuk memodelkan dan menyelesaikan persoalan dinamika fluida. Pembahasan mencakup penggunaan pendekatan numerik dan simulasi untuk memperkirakan perilaku aliran dalam aplikasi rekayasa."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -240,7 +279,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pengamatan dan pengukuran fenomena aliran fluida melalui eksperimen. Fokusnya adalah perancangan pengujian, penggunaan instrumen, pengolahan hasil pengukuran, dan interpretasi data dinamika fluida."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -253,7 +294,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari karakteristik aliran aerodinamika pada kecepatan tinggi serta fenomena yang muncul ketika efek kompresibilitas menjadi penting. Materi diarahkan pada pemahaman perilaku aliran di sekitar wahana berkecepatan tinggi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -266,7 +309,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip aerodinamika pada rotor dan interaksi rotor dengan aliran udara. Pembahasan berkaitan dengan pembentukan gaya dan momen serta karakteristik aliran pada sistem bersayap putar."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -279,7 +324,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari metode elemen hingga sebagai pendekatan numerik untuk menganalisis respons struktur dan sistem kontinu. Materi mencakup konsep diskretisasi, penyusunan model, serta interpretasi hasil analisis."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -292,7 +339,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari jenis dan karakteristik beban yang bekerja pada pesawat udara selama berbagai kondisi operasi. Pembahasan diarahkan pada penentuan beban sebagai dasar analisis kekuatan dan perancangan struktur pesawat."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -305,7 +354,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari respons material dan struktur ketika mengalami pembebanan impak dalam waktu singkat. Topik mencakup karakteristik tumbukan, perpindahan energi, dan respons mekanik akibat beban dinamis."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -318,7 +369,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pemodelan dan simulasi untuk menganalisis perilaku wahana dirgantara. Pendekatan ini digunakan untuk mengintegrasikan model matematis, parameter sistem, dan komputasi dalam mengevaluasi karakteristik wahana."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -331,7 +384,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari aspek operasional pesawat udara nirawak atau UAV, termasuk karakteristik wahana dan pelaksanaan misinya. Pembahasan diarahkan pada pemahaman penggunaan UAV dalam konteks operasi dan kebutuhan sistem."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -344,7 +399,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari aspek operasi wahana antariksa dalam menjalankan misi di luar atmosfer. Topik berkaitan dengan lingkungan antariksa, karakteristik misi, dan pertimbangan operasional wahana."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -357,7 +414,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari sistem komunikasi, navigasi, dan pengamatan yang mendukung keselamatan serta kelancaran penerbangan. Pembahasan mencakup fungsi sistem dan keterkaitannya dalam pengelolaan operasi penerbangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -370,7 +429,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari gerak benda di ruang angkasa di bawah pengaruh gaya gravitasi. Konsep astrodinamika digunakan untuk memahami orbit, lintasan, dan perencanaan gerak wahana antariksa."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -383,7 +444,9 @@
     "sks": 4,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari perencanaan sistem aviasi dengan mempertimbangkan kebutuhan operasi, kapasitas, keselamatan, dan keterkaitan berbagai unsur dalam sistem penerbangan. Pembahasan berorientasi pada analisis sistem secara menyeluruh."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -396,7 +459,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari penggunaan model dan simulasi untuk menganalisis sistem transportasi udara. Pendekatan komputasional digunakan untuk memahami perilaku sistem, mengevaluasi skenario, dan mendukung perencanaan transportasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -409,7 +474,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari sistem transportasi udara, unsur-unsur pembentuknya, serta peran transportasi udara dalam mobilitas dan konektivitas. Pembahasan mencakup aspek operasi dan perencanaan layanan penerbangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -422,7 +489,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari berbagai sistem yang membentuk pesawat udara dan hubungan antarsistem dalam mendukung operasi penerbangan. Fokusnya adalah memahami fungsi, integrasi, dan kebutuhan kerja sistem pesawat."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -435,7 +504,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip rekayasa dalam perawatan pesawat udara untuk mempertahankan keselamatan dan keandalan operasi. Pembahasan berkaitan dengan perencanaan perawatan, pemeriksaan, dan pengelolaan kondisi teknis pesawat."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -448,7 +519,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari komponen dan fungsi sistem bandar udara dalam mendukung operasi penerbangan. Pembahasan mencakup keterkaitan fasilitas sisi udara dan sisi darat serta kebutuhan operasional bandar udara."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -461,7 +534,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah berbentuk kajian atau proyek khusus pada bidang rekayasa sistem dirgantara. Ruang lingkup dan permasalahan yang dipelajari mengikuti topik khusus yang ditetapkan dalam pelaksanaan mata kuliah."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -474,7 +549,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah berbentuk kajian atau proyek lanjutan pada bidang rekayasa sistem dirgantara. Kegiatan berfokus pada pendalaman suatu permasalahan teknik melalui studi, analisis, atau pengerjaan proyek."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -487,7 +564,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah berbentuk kajian khusus pada bidang aviasi. Topik, pendekatan, dan keluaran pembelajaran mengikuti permasalahan atau tema yang ditentukan untuk kelas terkait."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -500,7 +579,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah berbentuk kajian lanjutan pada bidang aviasi. Mahasiswa mendalami topik tertentu melalui penelusuran literatur, analisis, atau kegiatan proyek sesuai ruang lingkup yang ditetapkan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -513,7 +594,9 @@
     "sks": 1,
     "semester": 8,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mendukung pengembangan kompetensi profesional dan keterlibatan dalam komunitas bidang dirgantara. Kegiatan dapat berfokus pada penguatan sikap profesional, komunikasi, kolaborasi, dan kontribusi kepada komunitas."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -526,7 +609,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mendukung pengembangan keprofesian melalui kegiatan terarah yang berkaitan dengan kompetensi dan komunitas bidang dirgantara. Bentuk kegiatan dan capaian mengikuti ketentuan program studi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -539,7 +624,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mendukung pendalaman pengembangan keprofesian dan kontribusi pada komunitas bidang dirgantara. Kegiatan diarahkan pada penerapan kompetensi serta refleksi atas pengalaman profesional atau kemasyarakatan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -552,7 +639,9 @@
     "sks": 2,
     "semester": 7,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Merupakan tahap awal pengerjaan tugas sarjana. Mahasiswa merumuskan topik dan permasalahan, menelusuri referensi, serta menyusun rencana dan metodologi awal penelitian atau perancangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -565,7 +654,9 @@
     "sks": 3,
     "semester": 8,
     "prodi": "Teknik Dirgantara",
-    "deskripsi": [],
+    "deskripsi": [
+      "Merupakan tahap lanjutan penyelesaian tugas sarjana. Mahasiswa melaksanakan penelitian atau perancangan, menganalisis hasil, dan menyusun serta mempresentasikan laporan akhir."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -578,7 +669,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari metode komputasi untuk menyelesaikan persoalan teknik dirgantara. Pembahasan berfokus pada perumusan masalah, pemilihan metode numerik, implementasi komputasi, dan interpretasi hasil."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -591,7 +684,9 @@
     "sks": 2,
     "semester": 2,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari dasar-dasar akuntansi sebagai proses pencatatan, penggolongan, peringkasan, dan pelaporan transaksi keuangan. Materi diarahkan pada pemahaman informasi akuntansi dan penggunaannya dalam pengambilan keputusan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -604,7 +699,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Membahas konsep dan praktik akuntansi untuk memahami pencatatan transaksi serta penyajian informasi keuangan. Ruang lingkup rinci mengikuti penekanan mata kuliah pada program studi terkait."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -617,7 +714,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari konsep akuntansi lanjutan sebagai pengembangan dari dasar-dasar pencatatan dan pelaporan keuangan. Pembahasan diarahkan pada analisis informasi akuntansi untuk mendukung keputusan ekonomi dan bisnis."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -630,7 +729,9 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari teori suku bunga dan penerapannya dalam perhitungan nilai uang terhadap waktu. Konsep ini menjadi dasar untuk menganalisis arus kas, nilai sekarang, nilai masa depan, dan berbagai persoalan keuangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -643,7 +744,9 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari perilaku konsumen dan produsen serta mekanisme pasar dalam perekonomian. Pembahasan mencakup keputusan ekonomi pada tingkat individu atau perusahaan dan pengaruhnya terhadap harga serta alokasi sumber daya."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -656,7 +759,9 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari metode numerik untuk menyelesaikan persoalan matematis yang muncul dalam ilmu aktuaria. Fokusnya adalah pendekatan komputasional, perhitungan numerik, dan evaluasi ketelitian hasil."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -669,7 +774,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan matematika keuangan untuk menganalisis nilai uang dan arus kas pada berbagai waktu. Pembahasan menjadi dasar perhitungan instrumen keuangan dan kontrak yang memiliki konsekuensi pembayaran."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -682,7 +789,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari perekonomian secara agregat, termasuk kegiatan produksi, inflasi, pengangguran, pertumbuhan, dan kebijakan ekonomi. Konsep makroekonomi digunakan untuk memahami lingkungan ekonomi yang memengaruhi risiko dan keputusan keuangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -695,7 +804,9 @@
     "sks": 4,
     "semester": 4,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari teori peluang dengan penekanan pada persoalan dan penerapan aktuaria. Materi menjadi landasan untuk memodelkan kejadian tidak pasti serta mengukur peluang dan karakteristik risiko."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -708,7 +819,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari model linier untuk menjelaskan hubungan antara variabel dan menganalisis data. Pembahasan mencakup pembentukan model, estimasi parameter, dan interpretasi hubungan statistik."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -721,7 +834,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari metode analisis data yang diamati secara berurutan menurut waktu. Fokusnya adalah mengenali pola, memodelkan ketergantungan temporal, dan menggunakan model untuk memahami atau meramalkan nilai masa depan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -734,7 +849,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah pengayaan terarah untuk memperluas atau memperdalam kompetensi mahasiswa Aktuaria pada bidang yang dipilih. Topik dan bentuk pembelajaran mengikuti paket atau kegiatan pengayaan yang ditetapkan program studi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -747,7 +864,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari penerapan pembelajaran mesin untuk persoalan aktuaria. Pembahasan berfokus pada penggunaan data dan algoritma untuk membangun model prediktif atau klasifikasi yang relevan dengan analisis risiko dan keuangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -760,7 +879,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan model kesintasan untuk menganalisis waktu hingga terjadinya suatu peristiwa. Konsep ini digunakan dalam aktuaria, khususnya untuk mempelajari mortalitas, durasi, dan risiko berbasis waktu."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -773,7 +894,9 @@
     "sks": 1,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah berbasis studi atau proyek mandiri yang memberi kesempatan kepada mahasiswa mendalami topik tertentu dalam bidang aktuaria. Ruang lingkup, metode, dan luaran ditentukan berdasarkan rencana kegiatan yang disepakati."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -786,7 +909,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan konsep optimisasi dalam persoalan keuangan. Pembahasan diarahkan pada perumusan fungsi tujuan dan kendala serta pencarian keputusan yang memberikan hasil terbaik menurut kriteria tertentu."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -799,7 +924,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari model risiko untuk mengukur dan menganalisis ketidakpastian kerugian. Pembahasan berkaitan dengan pemodelan distribusi kerugian dan penggunaan ukuran risiko dalam konteks aktuaria."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -812,7 +939,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip matematika dan aktuaria pada produk asuransi jiwa. Topik berkaitan dengan risiko mortalitas, premi, manfaat, dan penilaian kewajiban dalam kontrak asuransi jiwa."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -825,7 +954,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari penerapan teknik optimisasi matematika pada persoalan keuangan. Mahasiswa mempelajari perumusan model dan analisis solusi untuk mendukung keputusan yang berkaitan dengan tujuan serta kendala finansial."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -838,7 +969,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari simulasi dan pemodelan untuk merepresentasikan persoalan aktuaria yang melibatkan ketidakpastian. Pendekatan ini digunakan untuk mengevaluasi skenario dan memahami karakteristik hasil suatu model."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -851,7 +984,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pengembangan model risiko dan penggunaan simulasi untuk menganalisis kemungkinan kerugian. Pembahasan diarahkan pada evaluasi hasil model serta pemahaman ketidakpastian dalam persoalan aktuaria."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -864,7 +999,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pengembangan konsep aktuaria pada produk asuransi jiwa. Pembahasan berfokus pada penilaian produk dan kewajiban asuransi dengan mempertimbangkan risiko mortalitas dan arus kas."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -877,7 +1014,9 @@
     "sks": 2,
     "semester": 6,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengenalkan penerapan ilmu aktuaria dalam lingkungan industri melalui pembahasan kasus dan praktik profesional. Mahasiswa menghubungkan konsep aktuaria dengan kebutuhan organisasi dan persoalan nyata."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -890,7 +1029,9 @@
     "sks": 2,
     "semester": 7,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah pengayaan lanjut untuk memperdalam kompetensi pada bidang aktuaria yang dipilih. Topik dan bentuk kegiatan disesuaikan dengan paket pengayaan serta ketentuan program studi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -903,7 +1044,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari konsep keuangan korporasi yang relevan dengan analisis aktuaria. Pembahasan berkaitan dengan keputusan pendanaan, investasi, pengelolaan modal, dan penilaian kondisi keuangan perusahaan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -916,7 +1059,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip investasi dan pengelolaan aset, termasuk hubungan antara risiko dan imbal hasil. Pembahasan diarahkan pada analisis pilihan investasi serta pengelolaan portofolio."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -929,7 +1074,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari konsep matematika keuangan dalam kerangka transaksi dan prinsip keuangan syariah. Pembahasan menghubungkan perhitungan keuangan dengan karakteristik akad dan instrumen yang sesuai prinsip syariah."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -942,7 +1089,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari penggunaan model matematika untuk menganalisis persoalan perbankan. Pembahasan diarahkan pada pemodelan aspek keuangan dan risiko yang muncul dalam kegiatan perbankan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -955,7 +1104,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pengembangan model linier untuk analisis data yang lebih lanjut. Fokusnya adalah pemodelan hubungan antarvariabel, estimasi, evaluasi asumsi, dan interpretasi hasil dalam konteks analisis aktuaria."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -968,7 +1119,9 @@
     "sks": 1,
     "semester": 7,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Melatih mahasiswa menyampaikan dan mendiskusikan topik aktuaria secara akademik. Kegiatan seminar dapat mencakup penelusuran literatur, penyusunan materi, presentasi, dan diskusi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -981,7 +1134,9 @@
     "sks": 1,
     "semester": 8,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Melanjutkan kegiatan seminar aktuaria dengan pendalaman topik dan komunikasi hasil kajian. Mahasiswa mengembangkan kemampuan menyusun argumen, mempresentasikan analisis, dan menanggapi diskusi ilmiah."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -994,7 +1149,9 @@
     "sks": 3,
     "semester": 7,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Merupakan tahap pertama tugas akhir untuk mengkaji suatu permasalahan dalam bidang aktuaria. Kegiatan mencakup penentuan topik, kajian pustaka, perumusan masalah, dan penyusunan rancangan penelitian."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1007,7 +1164,9 @@
     "sks": 3,
     "semester": 8,
     "prodi": "Aktuaria",
-    "deskripsi": [],
+    "deskripsi": [
+      "Merupakan tahap penyelesaian tugas akhir melalui pelaksanaan analisis atau penelitian, pembahasan hasil, dan penyusunan laporan ilmiah. Mahasiswa mempresentasikan hasil kajiannya sesuai ketentuan program studi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1020,7 +1179,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memberikan pengalaman kerja melalui kegiatan magang yang berkaitan dengan bidang aktuaria. Mahasiswa mengenal lingkungan profesional dan menerapkan pengetahuan yang relevan pada kegiatan di tempat magang."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1033,7 +1194,9 @@
     "sks": 1,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah studi atau proyek mandiri untuk mendalami persoalan tertentu dalam bidang aktuaria. Kegiatan dilakukan berdasarkan rencana yang disepakati dan menghasilkan luaran sesuai tujuan proyek."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1046,7 +1209,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah studi atau proyek mandiri lanjutan yang mendorong pendalaman topik aktuaria secara lebih terstruktur. Mahasiswa mengembangkan kajian atau proyek dan melaporkan hasilnya."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1059,7 +1224,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari kalkulus stokastik untuk menganalisis proses acak yang berubah terhadap waktu. Konsep ini menjadi landasan matematis bagi pemodelan dinamika risiko dan persoalan keuangan kuantitatif."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1072,7 +1239,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memberikan pengalaman awal bekerja dalam lingkungan profesional melalui kegiatan magang. Mahasiswa mengamati proses kerja dan mengaitkan pengetahuan aktuaria dengan praktik di organisasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1085,7 +1254,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memberikan pengalaman magang lanjutan untuk memperluas pemahaman terhadap penerapan ilmu aktuaria di dunia kerja. Kegiatan dan luaran mengikuti kesepakatan dengan tempat magang serta ketentuan program studi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1098,7 +1269,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan prinsip dasar perencanaan dan perancangan dalam bidang arsitektur. Mahasiswa mengenal proses mengidentifikasi kebutuhan, memahami konteks, merumuskan gagasan, dan menerjemahkannya menjadi konsep ruang."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1111,7 +1284,9 @@
     "sks": 3,
     "semester": 2,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengembangkan pemahaman awal tentang proses perancangan melalui kegiatan workshop. Mahasiswa berlatih mengamati, mengeksplorasi gagasan, menyusun konsep, dan mengomunikasikan hasil rancangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1124,7 +1299,9 @@
     "sks": 3,
     "semester": 2,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari teknik komunikasi dan presentasi untuk menyampaikan gagasan secara jelas dan terstruktur. Pembahasan diarahkan pada penggunaan media visual, penyusunan materi, serta penyampaian hasil kerja arsitektur."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1137,7 +1314,9 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari teori dan metode yang mendasari proses perancangan arsitektur. Pembahasan mencakup cara memahami persoalan desain, menyusun pendekatan, mengembangkan konsep, dan mengevaluasi keputusan perancangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1150,7 +1329,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji karya-karya arsitektur melalui pembacaan kritis terhadap gagasan, konteks, bentuk, ruang, dan cara pembentukannya. Kegiatan ini melatih kemampuan mengamati serta mengartikulasikan kualitas dan makna suatu karya."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1163,7 +1344,9 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengembangkan pemahaman mengenai hubungan struktur, material, dan metode konstruksi dalam perancangan arsitektur. Kegiatan workshop mengarahkan mahasiswa mengeksplorasi sistem konstruksi dan menerapkannya pada gagasan rancangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1176,7 +1359,9 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari perkembangan sejarah dan tradisi arsitektur di Indonesia dalam kaitannya dengan kondisi geografis, sosial, budaya, dan teknologi. Pembahasan membantu memahami keragaman bentuk serta nilai arsitektur Nusantara."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1189,7 +1374,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari fotografi sebagai media untuk merekam dan mengomunikasikan objek serta ruang arsitektur. Pembahasan mencakup pengamatan visual, komposisi, pencahayaan, dan penyajian dokumentasi fotografis."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1202,7 +1389,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari tipologi dan morfologi perumahan serta permukiman. Pembahasan diarahkan pada pola bentuk, susunan ruang, perkembangan kawasan, dan hubungan antara hunian dengan lingkungan sekitarnya."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1215,7 +1404,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah topik khusus yang membahas tema terpilih dalam bidang arsitektur. Ruang lingkup dan pendekatan pembelajaran bergantung pada tema yang ditawarkan pada semester terkait."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1228,7 +1419,9 @@
     "sks": 6,
     "semester": 3,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Studio perancangan untuk mengembangkan kemampuan merumuskan dan menyelesaikan persoalan desain arsitektur. Mahasiswa mengolah kebutuhan ruang, konteks tapak, konsep, dan representasi rancangan melalui proses iteratif."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1241,7 +1434,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memberikan pengalaman pengamatan langsung terhadap objek, lingkungan, atau praktik yang berkaitan dengan arsitektur. Kegiatan lapangan digunakan untuk menghubungkan konsep yang dipelajari dengan kondisi nyata."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1254,7 +1449,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari hubungan antara perilaku manusia dan lingkungan binaan serta implikasinya terhadap keputusan desain. Pembahasan mencakup kebutuhan, aktivitas, persepsi, dan pengalaman pengguna ruang."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1267,7 +1464,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengembangkan kemampuan merancang dengan mempertimbangkan sistem struktur dan konstruksi bangunan. Workshop menekankan keterkaitan antara gagasan arsitektur, pemilihan sistem, material, dan logika konstruksi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1280,7 +1479,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari perkembangan sejarah dan tradisi arsitektur dunia dalam berbagai konteks peradaban. Pembahasan menelusuri perubahan bentuk, ruang, teknologi, dan gagasan arsitektur dari waktu ke waktu."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1293,7 +1494,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari metode dokumentasi untuk merekam dan menyajikan informasi mengenai bangunan atau lingkungan arsitektur. Kegiatan dapat mencakup pengumpulan data, pengukuran, penggambaran, dan penyusunan dokumentasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1306,7 +1509,9 @@
     "sks": 3,
     "semester": 4,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari penggunaan komputasi dan algoritma dalam proses perancangan arsitektur. Mahasiswa mengenal pendekatan prosedural untuk mengeksplorasi bentuk, mengolah parameter, dan mendukung pengembangan alternatif desain."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1319,7 +1524,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah topik khusus yang memperkenalkan atau mendalami tema tertentu dalam arsitektur. Isi pembelajaran mengikuti topik dan fokus yang ditetapkan pada penawaran mata kuliah."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1332,7 +1539,9 @@
     "sks": 6,
     "semester": 4,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Studio perancangan lanjutan yang mengembangkan kemampuan mengolah kebutuhan, konteks, program ruang, dan sistem bangunan menjadi rancangan arsitektur. Proses studio menekankan eksplorasi, pengembangan, dan komunikasi desain."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1345,7 +1554,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan penelitian dalam bidang arsitektur, termasuk perumusan masalah, penelusuran pustaka, pemilihan pendekatan, dan penyusunan metode. Mata kuliah ini menjadi dasar untuk melakukan kajian arsitektur secara sistematis."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1358,7 +1569,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Workshop yang membahas perencanaan dan perancangan tapak dengan memperhatikan kondisi fisik, akses, lingkungan, dan kebutuhan pengguna. Mahasiswa mengembangkan konsep penataan tapak menjadi rancangan yang terpadu."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1371,7 +1584,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan prinsip dasar arsitektur lanskap dan hubungan antara ruang luar, vegetasi, manusia, serta lingkungan. Pembahasan menjadi dasar untuk memahami perancangan lanskap sebagai bagian dari lingkungan binaan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1384,7 +1599,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pendekatan guna ulang adaptif pada bangunan atau kawasan yang telah ada. Pembahasan menekankan penyesuaian fungsi baru dengan mempertimbangkan karakter, nilai, dan kondisi fisik bangunan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1397,7 +1614,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari aspek rekayasa dalam perencanaan tapak dan ruang luar. Pembahasan berkaitan dengan pengolahan kontur, drainase, sirkulasi, dan elemen fisik yang mendukung fungsi serta kualitas ruang luar."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1410,7 +1629,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji pengaruh kondisi sosial dan budaya terhadap proses serta hasil perancangan arsitektur. Mahasiswa mempelajari bagaimana nilai, kebiasaan, identitas, dan kebutuhan masyarakat membentuk lingkungan binaan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1423,7 +1644,9 @@
     "sks": 3,
     "semester": 5,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Workshop yang memperkenalkan pendekatan perancangan sistem bangunan berkelanjutan. Pembahasan menghubungkan keputusan desain, penggunaan sumber daya, kinerja bangunan, kenyamanan, dan dampak lingkungan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1436,7 +1659,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip manajemen proyek konstruksi dengan perhatian pada aspek keberlanjutan. Pembahasan mencakup pengelolaan proses, sumber daya, waktu, biaya, dan pertimbangan lingkungan dalam proyek konstruksi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1449,7 +1674,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari arsitektur pada masa kolonial dan pengaruh konteks sejarah, politik, ekonomi, serta budaya terhadap pembentukan bangunan dan kawasan. Kajian diarahkan pada pembacaan karakter dan warisan arsitektur kolonial."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1462,7 +1689,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji prinsip dan pendekatan untuk membentuk permukiman yang berkelanjutan. Pembahasan mencakup hubungan aspek lingkungan, sosial, ekonomi, tata ruang, dan infrastruktur dalam kehidupan bermukim."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1475,7 +1704,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari karakteristik dan persoalan permukiman masyarakat berpenghasilan rendah. Kajian mencakup kebutuhan hunian, keterjangkauan, kualitas lingkungan, serta pendekatan perencanaan dan penyediaan permukiman."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1488,7 +1719,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah topik khusus yang membahas isu atau tema pilihan dalam bidang arsitektur. Materi dan metode pembelajaran mengikuti fokus yang ditentukan pada semester penawaran."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1501,7 +1734,9 @@
     "sks": 6,
     "semester": 5,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Studio perancangan yang mengembangkan kemampuan menyusun solusi arsitektur dengan mempertimbangkan konteks, kebutuhan pengguna, program ruang, dan sistem bangunan. Mahasiswa menguji serta menyempurnakan gagasan melalui proses desain."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1514,7 +1749,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan arsitektur kota dan hubungan antara bangunan, ruang publik, jaringan pergerakan, serta struktur kawasan perkotaan. Pembahasan diarahkan pada pemahaman bentuk dan dinamika lingkungan kota."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1527,7 +1764,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji ruang publik melalui pengamatan terhadap bentuk, fungsi, aktivitas, dan pengalaman penggunanya. Mahasiswa mengeksplorasi cara memahami serta meningkatkan kualitas ruang publik."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1540,7 +1779,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari metode generatif dan optimasi sebagai pendekatan komputasional dalam proses perancangan. Pembahasan mencakup penggunaan aturan, parameter, dan kriteria untuk menghasilkan serta mengevaluasi alternatif desain."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1553,7 +1794,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pendekatan perancangan arsitektur yang mempertimbangkan hubungan timbal balik antara bangunan dan ekologi. Pembahasan diarahkan pada respons desain terhadap iklim, sumber daya, ekosistem, dan dampak lingkungan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1566,7 +1809,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan pemodelan dan simulasi untuk mengevaluasi kinerja desain arsitektur. Pendekatan ini membantu memahami pengaruh keputusan desain terhadap aspek kinerja yang dapat dianalisis melalui model."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1579,7 +1824,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari sistem arsitektur modular dan prefabrikasi sebagai pendekatan dalam proses konstruksi. Pembahasan mencakup prinsip modulasi, koordinasi komponen, produksi, dan perakitan elemen bangunan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1592,7 +1839,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan prinsip arsitektur hijau dan strategi desain untuk mengurangi dampak lingkungan bangunan. Pembahasan mencakup respons terhadap iklim, efisiensi sumber daya, dan kualitas lingkungan dalam ruang."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1605,7 +1854,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji perkembangan dan karakter arsitektur Islam dalam berbagai konteks sejarah dan budaya. Pembahasan dapat mencakup hubungan antara nilai, kebutuhan ruang, bentuk, ornamen, dan lingkungan binaan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1618,7 +1869,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari perkembangan arsitektur modern, termasuk gagasan, tokoh, gerakan, teknologi, dan perubahan bentuk serta ruang. Kajian diarahkan pada pemahaman pengaruh modernisme terhadap praktik arsitektur."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1631,7 +1884,9 @@
     "sks": 3,
     "semester": 6,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip perancangan perumahan dan permukiman dengan mempertimbangkan kebutuhan penghuni, tata ruang, lingkungan, dan infrastruktur. Mahasiswa memahami hubungan antara unit hunian dan struktur kawasan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1644,7 +1899,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari aspek ekonomi dalam bangunan dan properti. Pembahasan berkaitan dengan biaya, nilai, kelayakan, serta pertimbangan ekonomi yang memengaruhi keputusan perencanaan dan pengembangan properti."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1657,7 +1914,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah topik khusus yang mendalami tema terpilih dalam arsitektur. Isi pembelajaran disesuaikan dengan isu, pendekatan, atau perkembangan bidang yang diangkat pada semester terkait."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1670,7 +1929,9 @@
     "sks": 6,
     "semester": 6,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Studio perancangan untuk mengintegrasikan berbagai pertimbangan arsitektur dalam pengembangan rancangan. Mahasiswa mengolah konsep, konteks, program, dan aspek teknis menjadi solusi desain yang dapat dikomunikasikan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1683,7 +1944,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memberikan pengalaman praktik kerja dalam lingkungan profesional yang berkaitan dengan arsitektur. Mahasiswa mengenal proses kerja, koordinasi, tanggung jawab, dan penerapan pengetahuan arsitektur pada proyek nyata."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1696,7 +1959,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memberikan kesempatan terlibat dalam proyek profesional, penelitian, atau proyek kemanusiaan. Kegiatan diarahkan pada pengalaman kolaborasi dan penerapan kompetensi arsitektur dalam konteks nyata."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1709,7 +1974,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Melanjutkan keterlibatan mahasiswa dalam proyek profesional, penelitian, atau proyek kemanusiaan. Mahasiswa mengembangkan kontribusi dan tanggung jawab melalui kegiatan yang disepakati bersama pembimbing atau mitra."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1722,7 +1989,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengembangkan kemampuan mengikuti dan menghasilkan karya dalam kompetisi perancangan. Mahasiswa berlatih memahami brief, mengembangkan konsep, menyiapkan representasi desain, dan menyampaikan gagasan secara kompetitif."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1735,7 +2004,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip pengelolaan organisasi dan kepanitiaan. Pembahasan mencakup perencanaan kegiatan, pembagian peran, koordinasi, komunikasi, dan evaluasi pelaksanaan program."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1748,7 +2019,9 @@
     "sks": 2,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memberikan pengalaman dan pemahaman mengenai organisasi kemahasiswaan serta peran mahasiswa di dalamnya. Kegiatan diarahkan pada pengembangan tanggung jawab, kolaborasi, kepemimpinan, dan kontribusi organisasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1761,7 +2034,9 @@
     "sks": 6,
     "semester": 7,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Studio perancangan tingkat lanjut yang menuntut integrasi pertimbangan konseptual, kontekstual, dan teknis dalam rancangan arsitektur. Mahasiswa mengembangkan solusi desain dan menyajikannya secara sistematis."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1774,7 +2049,9 @@
     "sks": 3,
     "semester": 7,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempersiapkan mahasiswa untuk melaksanakan tugas akhir melalui pemilihan topik, perumusan masalah, kajian pustaka, dan penyusunan rencana penelitian atau perancangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1787,7 +2064,9 @@
     "sks": 8,
     "semester": 8,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Merupakan kegiatan penyelesaian tugas akhir dalam bidang arsitektur. Mahasiswa melaksanakan penelitian atau perancangan, mengolah dan membahas hasil, serta menyusun dan mempertahankan laporan akhir."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1800,7 +2079,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pendekatan placemaking dan eksperimen sosial untuk memahami serta membentuk kualitas tempat. Pembahasan menyoroti hubungan antara ruang, aktivitas, partisipasi, dan pengalaman masyarakat."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1813,7 +2094,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan karakteristik dan peran tanaman dalam perancangan tapak. Pembahasan mencakup pemilihan serta penataan vegetasi dengan mempertimbangkan fungsi ruang dan kondisi lingkungan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1826,7 +2109,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan pemodelan Building Information Modeling (BIM) parametrik dalam proses perancangan. Mahasiswa memahami hubungan antara parameter, elemen model, dan perubahan rancangan secara terkoordinasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1839,7 +2124,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip dan pendekatan pelestarian arsitektur. Pembahasan mencakup pengenalan nilai warisan, dokumentasi, kondisi bangunan, serta pertimbangan dalam tindakan konservasi dan adaptasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1852,7 +2139,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari kebutuhan dan prinsip perancangan fasilitas kesehatan. Pembahasan diarahkan pada hubungan fungsi layanan, alur pengguna, kebutuhan ruang, keselamatan, dan kualitas lingkungan fasilitas."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1865,7 +2154,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan konsep BIM dan manajemen informasi dalam proyek bangunan. Pembahasan mencakup penggunaan model informasi, koordinasi data, dan keterkaitan informasi sepanjang proses perancangan dan konstruksi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1878,7 +2169,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji perkembangan arsitektur kontemporer serta gagasan dan praktik yang membentuknya. Pembahasan diarahkan pada pembacaan pendekatan desain, konteks, teknologi, dan isu yang berkembang saat ini."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1891,7 +2184,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan pendekatan transformasi dan adaptasi perumahan terhadap perubahan kebutuhan penghuni dan kondisi lingkungan. Kajian mencakup perubahan unit hunian maupun lingkungan permukiman."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1904,7 +2199,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prasarana yang mendukung perumahan dan permukiman, termasuk keterkaitannya dengan pelayanan dasar dan kualitas lingkungan. Pembahasan diarahkan pada perencanaan serta penyediaan prasarana kawasan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1917,7 +2214,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan konsep real estat dan properti serta faktor yang memengaruhi pengembangan dan pengelolaannya. Pembahasan mencakup karakteristik aset, pasar, nilai, dan proses pengembangan properti."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1930,7 +2229,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah topik khusus yang mengangkat tema pilihan dalam bidang arsitektur. Cakupan pembelajaran mengikuti topik yang ditawarkan dan dapat menyoroti isu atau pendekatan khusus."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1943,7 +2244,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Melatih kemampuan menyusun dan mempresentasikan rencana atau hasil penelitian arsitektur. Kegiatan seminar mencakup pembahasan masalah, metode, temuan, serta diskusi akademik."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1956,7 +2259,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji gagasan utopia dalam pemikiran dan perancangan arsitektur. Pembahasan menelaah hubungan antara visi ideal tentang masyarakat, ruang, kota, dan bentuk lingkungan binaan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1969,7 +2274,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip arsitektur tanggap bencana dalam mengurangi kerentanan dan mendukung pemulihan. Pembahasan berkaitan dengan risiko, keselamatan, ketahanan bangunan, dan kebutuhan masyarakat terdampak."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1982,7 +2289,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan pemanfaatan teknologi imersif dalam bidang arsitektur. Pembahasan diarahkan pada penggunaan lingkungan digital interaktif untuk merepresentasikan, mengeksplorasi, atau mengomunikasikan ruang dan desain."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -1995,7 +2304,9 @@
     "sks": 3,
     "semester": 8,
     "prodi": "Arsitektur",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari kritik arsitektur sebagai pendekatan untuk menafsirkan dan mengevaluasi karya serta gagasan arsitektur. Mahasiswa berlatih menyusun argumen kritis berdasarkan konteks, teori, dan kualitas rancangan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -2008,7 +2319,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari pendekatan perencanaan perumahan terpadu dengan memperhatikan keterkaitan hunian, fasilitas, infrastruktur, dan lingkungan. Pembahasan menekankan koordinasi berbagai unsur dalam membentuk kawasan bermukim."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -2021,7 +2334,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mengkaji peran partisipasi masyarakat dalam proses penyediaan perumahan. Pembahasan mencakup keterlibatan warga, kebutuhan lokal, kolaborasi pemangku kepentingan, dan pendekatan penyediaan hunian."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -2034,7 +2349,9 @@
     "sks": 3,
     "semester": null,
     "prodi": "Belum tercantum",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mata kuliah topik khusus yang membahas isu pilihan dalam arsitektur. Materi mengikuti fokus penawaran dan memberi ruang untuk mendalami tema tertentu secara terarah."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -12479,7 +12796,7 @@
     "tips": [],
     "referensi": []
   },
- {
+  {
     "id": "FI1101",
     "kode": "FI1101",
     "nama": "Fisika Dasar I",
@@ -12491,10 +12808,23 @@
       "Materinya meliputi pengukuran dan satuan, kinematika, hukum Newton, usaha dan energi, impuls dan momentum, gerak rotasi, serta elastisitas dan osilasi."
     ],
     "prasyarat": [],
-    "bobot": { "UTS": 30, "UAS": 30, "Tugas": 15, "Kuis": 15, "Proyek": 10 },
+    "bobot": {
+      "UTS": 30,
+      "UAS": 30,
+      "Tugas": 15,
+      "Kuis": 15,
+      "Proyek": 10
+    },
     "tips": [],
     "referensi": [],
-    "indeks": { "A": 75, "AB": 68, "B": 60, "BC": 55, "C": 50, "D": 45 }
+    "indeks": {
+      "A": 75,
+      "AB": 68,
+      "B": 60,
+      "BC": 55,
+      "C": 50,
+      "D": 45
+    }
   },
   {
     "id": "FI1201",
@@ -16586,7 +16916,7 @@
     "tips": [],
     "referensi": []
   },
-    {
+  {
     "id": "IF1220",
     "kode": "IF1220",
     "nama": "Matematika Diskrit",
@@ -16598,7 +16928,13 @@
       "Di antara topiknya ada logika, himpunan, relasi dan fungsi, induksi matematika, serta aljabar Boolean."
     ],
     "prasyarat": [],
-    "bobot": { "UTS": 30, "UAS": 30, "Kuis": 30, "Makalah": 7.5, "Kehadiran": 2.5 },
+    "bobot": {
+      "UTS": 30,
+      "UAS": 30,
+      "Kuis": 30,
+      "Makalah": 7.5,
+      "Kehadiran": 2.5
+    },
     "tips": [],
     "referensi": []
   },
@@ -16635,7 +16971,10 @@
     "sks": 3,
     "semester": "3, 4",
     "prodi": "Teknik Informatika, Sistem dan Teknologi Informasi",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari paradigma pemrograman berorientasi objek, termasuk konsep dan prinsip yang digunakan untuk merancang program.",
+      "Mahasiswa menerapkan paradigma tersebut untuk membangun program skala menengah, dengan memanfaatkan struktur data, algoritma, dan pola pemrograman yang sesuai."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16648,7 +16987,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Sistem dan Teknologi Informasi",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari peran sistem basis data dan model data relasional dalam mengorganisasi serta menyediakan informasi.",
+      "Materinya mencakup pemodelan data menggunakan entity-relationship, perancangan skema relasional, implementasi basis data dengan DBMS, serta penggunaan SQL untuk mengambil dan memanipulasi data."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16674,7 +17016,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Informatika",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari konsep algoritma dan struktur data sebagai dasar untuk merancang solusi komputasional.",
+      "Materinya mencakup pemrograman, struktur data fundamental, analisis kompleksitas dasar, pemecahan masalah algoritmik, serta pengenalan pemrograman fungsional."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16687,7 +17032,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Informatika",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari konsep probabilitas diskrit dan statistika untuk menganalisis ketidakpastian serta data.",
+      "Mahasiswa mempelajari distribusi peluang variabel acak diskrit dan menggunakan data hasil eksperimen untuk menarik kesimpulan mengenai parameter populasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16700,7 +17048,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Informatika",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari aljabar linier dan geometri sebagai alat untuk merepresentasikan serta menyelesaikan persoalan secara matematis.",
+      "Materinya mencakup sistem persamaan linier dalam bentuk matriks, representasi dan operasi vektor, serta pengenalan aljabar quaternion dan aljabar geometri."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16713,7 +17064,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Informatika",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip, fungsi, dan desain sistem operasi dalam mengelola sumber daya serta menyediakan layanan bagi program komputer.",
+      "Materinya mencakup proses dan konkurensi, penjadwalan, manajemen memori, sistem berkas, pengelolaan perangkat, keamanan, mesin virtual, dan virtualisasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16726,7 +17080,10 @@
     "sks": 4,
     "semester": 3,
     "prodi": "Teknik Informatika",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip dan proses rekayasa perangkat lunak untuk membangun perangkat lunak secara terstruktur, mulai dari kebutuhan hingga implementasi.",
+      "Materinya mencakup elisitasi dan spesifikasi kebutuhan, pemodelan, perancangan arsitektur dan detail, konstruksi, pengujian, manajemen konfigurasi, serta proses pengembangan seperti Waterfall, iteratif, dan Agile."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -16739,7 +17096,10 @@
     "sks": 2,
     "semester": 3,
     "prodi": "Teknik Informatika",
-    "deskripsi": [],
+    "deskripsi": [
+      "Membahas hubungan informatika dengan konteks sosial, budaya, hukum, dan etika, serta tanggung jawab profesional praktisi di bidang informatika.",
+      "Topiknya mencakup etika profesi, privasi dan hak sipil, kekayaan intelektual, kebijakan keamanan, dampak sosial teknologi, keberlanjutan, komunikasi profesional, dan kerja tim."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -17472,7 +17832,10 @@
     "sks": 2,
     "semester": 3,
     "prodi": "Sistem dan Teknologi Informasi",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari konsep dan keterampilan komunikasi interpersonal, termasuk komunikasi diri, mendengarkan, komunikasi verbal, dan komunikasi nonverbal.",
+      "Mahasiswa berlatih mengelola konflik serta menyampaikan gagasan melalui presentasi dan berbicara di depan khalayak umum."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -17485,7 +17848,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Sistem dan Teknologi Informasi",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari struktur matematika diskret yang digunakan untuk merepresentasikan dan memecahkan masalah komputasi.",
+      "Materinya mencakup logika dan pembuktian, himpunan, fungsi, barisan, matriks, kompleksitas algoritma, teori bilangan, induksi dan rekursi, kombinatorika, relasi, graf, serta pohon."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -17498,7 +17864,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Sistem dan Teknologi Informasi",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari dasar jaringan komputer, termasuk elemen, arsitektur berlapis, dan protokol komunikasi antarperangkat.",
+      "Materinya mencakup LAN, Ethernet dan Wi-Fi, perutean IPv4/IPv6, jaringan nirkabel dan seluler, TCP/UDP, layanan jaringan, aplikasi terdistribusi, serta keamanan jaringan."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -17511,7 +17880,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Sistem dan Teknologi Informasi",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari evolusi, abstraksi, komponen, fungsi, dan arsitektur sistem komputer serta kaitannya dengan kinerja komputer.",
+      "Materinya mencakup representasi informasi, interkoneksi komponen, memori dan cache, penyimpanan, pemrograman level mesin, masukan/keluaran, sistem operasi, dan virtualisasi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -22052,10 +22424,23 @@
       "Materinya meliputi teknik pengintegralan, bentuk tak tentu dan integral tak wajar, deret tak hingga, geometri di bidang dan ruang, turunan fungsi peubah banyak, integral lipat dua, serta persamaan diferensial biasa."
     ],
     "prasyarat": [],
-    "bobot": { "UTS": 35, "UAS": 35, "KBF": 10, "Proyek": 10, "PR/Keaktifan": 10 },
+    "bobot": {
+      "UTS": 35,
+      "UAS": 35,
+      "KBF": 10,
+      "Proyek": 10,
+      "PR/Keaktifan": 10
+    },
     "tips": [],
     "referensi": [],
-    "indeks": { "A": 80, "AB": 73, "B": 65, "BC": 57, "C": 50, "D": 35 }
+    "indeks": {
+      "A": 80,
+      "AB": 73,
+      "B": 65,
+      "BC": 57,
+      "C": 50,
+      "D": 35
+    }
   },
   {
     "id": "MA1202",
@@ -27936,7 +28321,10 @@
     "sks": 2,
     "semester": 3,
     "prodi": "Teknik Mesin",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan bidang teknik mesin dan penerapannya dalam sistem mekanikal, proses produksi, serta pengelolaan energi.",
+      "Materinya mencakup sistem mekanikal dan perancangan mesin, teknik produksi, serta energi dan pemanfaatannya."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -27949,7 +28337,10 @@
     "sks": 4,
     "semester": 3,
     "prodi": "Teknik Mesin",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip termodinamika untuk menganalisis hubungan antara energi, kalor, kerja, dan sifat suatu sistem.",
+      "Materinya mencakup Hukum I dan II Termodinamika, evaluasi sifat termodinamika, analisis energi dan eksergi, entropi, siklus tenaga uap dan gas, sistem refrigerasi dan pompa kalor, campuran gas ideal, psikrometri, serta pembakaran."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -27962,7 +28353,10 @@
     "sks": 4,
     "semester": 3,
     "prodi": "Teknik Mesin",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari hubungan antara struktur internal, sifat mekanik, dan penggunaan berbagai jenis material dalam bidang rekayasa.",
+      "Materinya mencakup material logam, polimer, keramik, dan komposit; penguatan dan perlakuan panas logam; pemilihan proses manufaktur; kegagalan material, perpatahan, kelelahan, mulur, korosi, mekanika retak, dan buckling."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -28742,7 +29136,10 @@
     "sks": 2,
     "semester": 3,
     "prodi": "Teknik Material",
-    "deskripsi": [],
+    "deskripsi": [
+      "Memperkenalkan bidang teknik material, penerapan ilmu material dalam kehidupan sehari-hari, serta perannya dalam berbagai sektor industri.",
+      "Materinya mencakup pengenalan material logam, keramik, polimer, komposit, material fungsional dan mutakhir, serta pengembangan kemampuan komunikasi dan kerja sama tim."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -28755,7 +29152,10 @@
     "sks": 2,
     "semester": 3,
     "prodi": "Teknik Material",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari dasar kimia polimer, hubungan struktur kimia dengan sifat polimer, serta mekanisme pembentukan berbagai jenis polimer.",
+      "Materinya mencakup ikatan kimia primer dan sekunder, polimerisasi adisi dan kondensasi, pembuatan nilon, berat molekul, struktur dan morfologi polimer, pengaruh temperatur terhadap sifat polimer, serta klasifikasi termoplastik dan termoset."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -28768,7 +29168,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Material",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari prinsip termodinamika dan penerapannya untuk memahami kestabilan, kesetimbangan, serta perubahan dalam sistem material.",
+      "Materinya mencakup Hukum I dan II Termodinamika, fungsi termodinamika, sistem terbuka dan tertutup, kesetimbangan termodinamika dan kimia, diagram fasa, reaksi elektrodik, diagram Ellingham, sel elektrokimia, serta termodinamika larutan padat dan encer."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -28781,7 +29184,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Material",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari struktur, ikatan, dan karakteristik kimia material padatan serta hubungan antara susunan atom dan sifat material.",
+      "Materinya mencakup struktur atom dan kristal, sistem kristal, simetri, kisi Bravais, indeks Miller, struktur kemasan rapat, polihedra, cacat kristal, ikatan logam, ionik dan kovalen, diagram fasa, kristalografi, serta difraksi."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -28794,7 +29200,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Material",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari sifat mekanik dan termal material serta metode pengujian untuk mengukur dan menganalisis karakteristik tersebut.",
+      "Materinya mencakup pengujian tarik, tekan, lentur, kekerasan, impak, fatigue, creep, konduktivitas dan difusivitas termal, kapasitas panas spesifik, koefisien ekspansi termal, serta standar pengujian material internasional."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -41746,7 +42155,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Mesin, Teknik Dirgantara, Teknik Material",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari respons material dan struktur terhadap berbagai jenis pembebanan melalui konsep tegangan, regangan, dan deformasi.",
+      "Materinya mencakup sifat mekanik material, beban aksial, torsi, lentur, gaya lintang, transformasi tegangan, kombinasi pembebanan, serta defleksi batang lentur."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
@@ -41759,7 +42171,10 @@
     "sks": 3,
     "semester": 3,
     "prodi": "Teknik Mesin, Teknik Dirgantara, Teknik Material",
-    "deskripsi": [],
+    "deskripsi": [
+      "Mempelajari konsep aljabar linear dan persamaan diferensial sebagai perangkat matematis untuk memodelkan dan menyelesaikan persoalan rekayasa.",
+      "Materinya mencakup ruang dan transformasi linear, matriks, sistem persamaan linear, determinan, nilai dan vektor eigen, diagonalisasi matriks, fungsi kuadrat, persamaan diferensial biasa orde satu dan lebih tinggi, serta sistem persamaan diferensial."
+    ],
     "prasyarat": [],
     "bobot": {},
     "tips": [],
