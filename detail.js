@@ -172,7 +172,6 @@ function tampilkanDetail(mk, kelompok) {
     Object.entries(mk.bobot).map(([komponen, persen]) => [komponen, `${persen}%`])
   );
   tambahTabelIndeks(mk.indeks);
-  tambahTabelIndeks(mk.indeks);
   tambahCatatanKosong(mk);
   tambahBagian("Tips Belajar", mk.tips);
   tambahBagian("Referensi", mk.referensi);
