@@ -51,12 +51,7 @@ function tambahTabel(judulBagian, judulKolom, baris) {
   const h2 = document.createElement("h2");
   h2.textContent = judulBagian;
 
-  if (baris.length === 0) {
-    const p = document.createElement("p");
-    p.textContent = "Belum ada data resmi.";
-    wadah.append(h2, p);
-    return;
-  }
+   if (baris.length === 0) return;
 
   const tabel = document.createElement("table");
   const kepala = tabel.createTHead().insertRow();
@@ -145,6 +140,17 @@ function tambahTautanSix(nomor) {
   wadah.append(p);
 }
 
+function tambahCatatanKosong(mk) {
+  const kosong = [];
+  if (Object.keys(mk.bobot ?? {}).length === 0) kosong.push("bobot penilaian");
+  if (Object.keys(mk.indeks ?? {}).length === 0) kosong.push("batas indeks");
+  if (kosong.length === 0) return;
+
+  const p = document.createElement("p");
+  p.textContent = `Data ${kosong.join(" dan ")} belum tersedia. Kalau kamu tahu, kirim lewat "Usulkan penjelasan" di bawah.`;
+  wadah.append(p);
+}
+
 function tampilkanDetail(mk, kelompok) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
@@ -166,6 +172,8 @@ function tampilkanDetail(mk, kelompok) {
     Object.entries(mk.bobot).map(([komponen, persen]) => [komponen, `${persen}%`])
   );
   tambahTabelIndeks(mk.indeks);
+  tambahTabelIndeks(mk.indeks);
+  tambahCatatanKosong(mk);
   tambahBagian("Tips Belajar", mk.tips);
   tambahBagian("Referensi", mk.referensi);
   tambahTautanSix(mk.six);
