@@ -40,9 +40,21 @@ navigasi.append(tombolSebelum, " ", infoHalaman, " ", tombolSesudah);
 navigasi.className = "navigasi";
 daftar.after(navigasi);
 
+function bacaRencana() {
+  try {
+    const data = JSON.parse(localStorage.getItem("rencana"));
+    return new Set(Array.isArray(data) ? data : []);
+  } catch (error) {
+    console.warn(error);
+    return new Set();
+  }
+}
+
 function tampilkanDaftar(matkul, halaman = 1) {
   daftar.replaceChildren();
   const awal = (halaman - 1) * BATAS_TAMPIL;
+
+  const rencana = bacaRencana();
 
   for (const mk of matkul.slice(awal, awal + BATAS_TAMPIL)) {
     const item = document.createElement("li");
@@ -56,7 +68,8 @@ function tampilkanDaftar(matkul, halaman = 1) {
 
     const kelompok = daftarKode[awalanKode(mk.kode)] ?? "";
     const label = mk.kode in semesterMatkul ? "Wajib" : "Di luar kurikulum wajib";
-    info.textContent = `${mk.kode} · ${mk.sks} SKS · ${kelompok} · ${label}`;
+    const tanda = rencana.has(mk.kode) ? " · ✓ Disimpan" : "";
+    info.textContent = `${mk.kode} · ${mk.sks} SKS · ${kelompok} · ${label}${tanda}`;
 
     item.append(nama, info);
     daftar.append(item);
@@ -350,4 +363,9 @@ pilihProdiku.addEventListener("change", () => {
   isiPilihanPaket();
   ubahPilihan();
 });
+
+window.addEventListener("pageshow", (event) => {
+  if (event.persisted) saringDaftar();
+});
+
 mulai();
