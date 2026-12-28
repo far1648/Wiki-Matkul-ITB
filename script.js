@@ -48,6 +48,7 @@ async function muatData() {
     if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
 
     semuaMatkul = await respons.json();
+    for (const mk of semuaMatkul) mk.teks = teksCari(mk);
     tampilkanDaftar(semuaMatkul);
   } catch (error) {
     console.error(error);
@@ -164,7 +165,7 @@ function saringDaftar() {
   const hasil = semuaMatkul.filter((mk) => {
     const wajib = mk.kode in semesterMatkul;
     const teks = teksCari(mk);
-    const cocokKata = kataKunci.every((kata) => teks.includes(kata));
+    const cocokKata = kataKunci.every((kata) => mk.teks.includes(kata));
     const cocokPaket = !kodePaket || kodePaket.has(mk.kode);
     const cocokProdi = !prodi || awalanKode(mk.kode) === prodi;
     const cocokSemester = !semester || (semesterMatkul[mk.kode] ?? []).includes(semester);
