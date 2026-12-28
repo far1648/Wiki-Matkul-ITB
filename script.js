@@ -150,6 +150,13 @@ function teksCari(mk) {
     .toLowerCase();
 }
 
+function peringkat(mk, kataKunci) {
+  const judul = `${mk.nama} ${mk.kode}`.toLowerCase();
+  if (kataKunci.every((kata) => judul.includes(kata))) return 0;
+  if (kataKunci.some((kata) => judul.includes(kata))) return 1;
+  return 2;
+}
+
 function saringDaftar() {
  const kataKunci = inputCari.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const paket = daftarPaket.find((p) => p.id === pilihPaket.value);
@@ -174,6 +181,7 @@ function saringDaftar() {
     return cocokKata && cocokPaket && cocokProdi && cocokSemester && cocokJenis;
   });
 
+  hasil.sort((a, b) => peringkat(a, kataKunci) - peringkat(b, kataKunci));
   tampilkanDaftar(hasil);
 
   if (paket) {
