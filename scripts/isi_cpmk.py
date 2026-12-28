@@ -71,6 +71,18 @@ def gabung_terpotong(cpmk):
             hasil.append(butir)
     return hasil
 
+LABEL_AWAL = re.compile(
+    r"^(?:(?:CPMK|CLO)\s*[-.]?\s*\d+(?:\.\d+)?\s*[.:)\-]?"
+    r"|\d{1,2}\s*[.)](?:[a-z]\s*-)?(?!\d)|[-•*–])\s*", re.I)
+LABEL_KODE = re.compile(
+    r"\s*[\(\[]\s*(?:CPL|CPMK|PLO|KK)(?![a-z])[^()\[\]]*\d[^()\[\]]*[\)\]]", re.I)
+
+
+def bersihkan_label(cpmk):
+    hasil = [LABEL_KODE.sub("", LABEL_AWAL.sub("", butir)).strip()
+             for butir in cpmk]
+    return [butir for butir in hasil if butir]
+
 def main():
     batas = int(sys.argv[1]) if len(sys.argv) > 1 else None
     cache = baca_json(CACHE) if CACHE.exists() else {}
@@ -79,7 +91,7 @@ def main():
     ambil_semua(belum, cache)
 
     hasil = {
-        kode: buang_inggris(gabung_terpotong(cpmk))
+        kode: buang_inggris(bersihkan_label(gabung_terpotong(cpmk)))
         for kode, cpmk in cache.values() if cpmk
     }
     semua = baca_json(MATKUL)
