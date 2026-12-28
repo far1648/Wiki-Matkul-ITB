@@ -148,7 +148,7 @@ function isiPilihanPaket() {
 
 function isiPilihanProdiku() {
   const urut = Object.entries(daftarKode)
-    .filter(([awalan]) => awalan !== "WI" && awalan !== "WF")
+    .filter(([awalan]) => !["WI", "WF", "KU"].includes(awalan))
     .sort((a, b) => a[1].localeCompare(b[1]));
 
   for (const [awalan, nama] of urut) {
