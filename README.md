@@ -7,11 +7,13 @@ Buka di: https://far1648.github.io/Wiki-Matkul-ITB/
 
 ## Fitur
 
-- Cari mata kuliah berdasarkan nama atau kode
+- Cari mata kuliah berdasarkan nama, kode, atau topik (penjelasan,
+  CPMK, dan Bahan Kajian), dengan hasil yang cocok di nama di urutan atas
 - Filter per kelompok kode, semester, dan jenis (wajib atau di luar
   kurikulum wajib)
 - Filter spesialisasi dan minor sesuai prodi
-- Halaman detail berisi penjelasan, bobot penilaian, CPMK, dan batas indeks
+- Halaman detail berisi penjelasan, Bahan Kajian, Capaian Pembelajaran
+  Mata Kuliah (CPMK), bobot penilaian, dan batas indeks
 - **Rencanaku**: simpan matkul incaran, lihat total SKS dan progres
   paket
 - Mode gelap mengikuti pengaturan perangkat
@@ -20,7 +22,10 @@ Rencanaku dan pilihan prodi disimpan di browser masing-masing.
 
 ## Keterbatasan data
 
-- Bobot dan batas indeks tidak tersedia untuk semua matkul.
+- Penjelasan, bobot, dan batas indeks baru tersedia untuk sebagian
+  matkul.
+- CPMK dan Bahan Kajian diambil otomatis dari SIX, sehingga sebagian
+  teksnya mungkin kurang rapi atau masih berbahasa Inggris.
 - Daftar spesialisasi dan minor belum tentu lengkap, dan sebagian
   kode matkulnya belum ada di database.
 - Progres SKS yang penuh belum tentu memenuhi syarat paket.
@@ -41,20 +46,29 @@ Perlu akun GitHub.
 
 ## Isi folder `data`
 
-| File              | Isi                                  |
-| ----------------- | ------------------------------------ |
-| `matkul.json`     | Data dan penjelasan tiap mata kuliah |
-| `kode.json`       | Nama kelompok untuk tiap awalan kode |
-| `semester.json`   | Semester tiap mata kuliah            |
-| `peminatan.json`  | Daftar spesialisasi dan minor        |
+| File             | Isi                                  |
+| ---------------- | ------------------------------------ |
+| `matkul.json`    | Data dan penjelasan tiap mata kuliah |
+| `cpmk.json`      | CPMK per kode mata kuliah            |
+| `kajian.json`    | Bahan Kajian per kode mata kuliah    |
+| `kode.json`      | Nama kelompok untuk tiap awalan kode |
+| `semester.json`  | Semester tiap mata kuliah            |
+| `peminatan.json` | Daftar spesialisasi dan minor        |
 
-## Memperbarui data CPMK
+## Memperbarui data dari SIX
 
-Jalankan dari folder repo:
+Perlu Python 3.9 atau lebih baru. Jalankan dari folder repo:
 
 ```
+pip install wordfreq
 python scripts/ambil_id.py
 python scripts/isi_cpmk.py
+python scripts/isi_kajian.py
 ```
 
-Hapus `scripts/cache_cpmk.json` dulu kalau ingin mengambil ulang semua halaman.
+`ambil_id.py` mengumpulkan ID halaman matkul, lalu dua skrip lainnya
+mengunduh tiap halaman. Prosesnya lama, jadi hasil unduhan disimpan di
+cache dan bisa dilanjutkan kalau terputus.
+
+Untuk mengambil ulang semua halaman, hapus
+`scripts/cache_cpmk.json` dan `scripts/cache_kajian.json` dulu.
