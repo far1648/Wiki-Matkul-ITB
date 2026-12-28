@@ -12,6 +12,7 @@ FOLDER = Path(__file__).parent
 DAFTAR_ID = FOLDER / "daftar_id.json"
 CACHE = FOLDER / "cache_cpmk.json"
 MATKUL = FOLDER.parent / "data" / "matkul.json"
+CPMK = FOLDER.parent / "data" / "cpmk.json"
 
 
 def baca_json(path):
@@ -95,14 +96,16 @@ def main():
         for kode, cpmk in cache.values() if cpmk
     }
     semua = baca_json(MATKUL)
-    terisi = 0
+    data_cpmk = {}
     for mk in semua:
-        if mk["kode"] in hasil:
-            mk["cpmk"] = hasil[mk["kode"]]
-            terisi += 1
+        lama = mk.pop("cpmk", [])
+        cpmk = hasil.get(mk["kode"], lama)
+        if cpmk:
+            data_cpmk[mk["kode"]] = cpmk
 
+    tulis_json(CPMK, data_cpmk)
     tulis_json(MATKUL, semua)
-    print(f"{terisi} dari {len(semua)} matkul terisi")
+    print(f"{len(data_cpmk)} dari {len(semua)} matkul punya CPMK")
 
 
 if __name__ == "__main__":
