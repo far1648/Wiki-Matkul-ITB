@@ -11,7 +11,7 @@ Buka di: https://far1648.github.io/Wiki-Matkul-ITB/
 - Filter per kelompok kode, semester, dan jenis (wajib atau di luar
   kurikulum wajib)
 - Filter spesialisasi dan minor sesuai prodi
-- Halaman detail berisi penjelasan, bobot penilaian, dan batas indeks
+- Halaman detail berisi penjelasan, bobot penilaian, CPMK, dan batas indeks
 - **Rencanaku**: simpan matkul incaran, lihat total SKS dan progres
   paket
 - Mode gelap mengikuti pengaturan perangkat
@@ -47,3 +47,14 @@ Perlu akun GitHub.
 | `kode.json`       | Nama kelompok untuk tiap awalan kode |
 | `semester.json`   | Semester tiap mata kuliah            |
 | `peminatan.json`  | Daftar spesialisasi dan minor        |
+
+## Memperbarui data CPMK
+
+Jalankan dari folder repo:
+
+```
+python scripts/ambil_id.py
+python scripts/isi_cpmk.py
+```
+
+Hapus `scripts/cache_cpmk.json` dulu kalau ingin mengambil ulang semua halaman.

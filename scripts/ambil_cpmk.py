@@ -38,7 +38,7 @@ def jadi_baris(html):
 
 def baca_halaman(html):
     baris = jadi_baris(html)
-    cocok = re.search(r"\b[A-Z]{2}\d{4}\b", " ".join(baris))
+    cocok = re.search(r"\b[A-Z]{2}\d[0-9A-Z]{3}\b", " ".join(baris))
     kode = cocok.group() if cocok else None
 
     cpmk = []

@@ -1320,7 +1320,19 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mahasiswa mampu menjelaskan proses perancangan arsitektur secara teori dan praktek",
+      "Mahasiswa mampu menjelaskan prinsip dalam berpikir perancangan (design thinking)",
+      "Mahasiswa dapat menggunakan berbagai metode perancangan dalam proses analisis dan sintesis dalam perancangan bangunan untuk menghasilkan alternatif desain",
+      "Mahasiswa dapat mengevaluasi proses perancangannya sendiri melalui pemikiran dan analisis yang reflektif",
+      "Mahasiswa dapat menggunakan berbagai metode perancangan dalam proses perancangan tapak untuk menghasilkan alternatif desain",
+      "Students are able to explain the architectural design process in theory and practice",
+      "Students are able to explain the principles of design thinking",
+      "Students are able to use various design methods in the process of analysis and synthesis in building design to produce design alternatives",
+      "Students are able to evaluate their own design process through reflective thinking and analysis",
+      "Students are able to use various design methods in the process of site design to produce alternative designs"
+    ]
   },
   {
     "id": "AR2113",
@@ -1335,7 +1347,27 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mahasiswa mampu menjelaskan tiga pilar dalam Arsitektur yang tertuang dalam Vitruvian triumvirates",
+      "Mahasiswa mampu mengapresiasi dan mengkritisi karya-karya arsitektur secara proporsional",
+      "Mahasiswa mampu menganalisis desain arsitektur yang didesain oleh mesin (AI generated architecture)",
+      "Mahasiswa mampu menganalisis bagaimana suatu karya arsitektur digunakan oleh penggunanya dan dampak sosial yang diberikan kepada masyarakat sekitarnya",
+      "Mahasiswa mampu menjelaskan arti penting pembelajaran preseden dalam perancangan arsitektur",
+      "Mahasiswa mampu menganalisis gambar preliminari desain (denah, tampak, potongan)",
+      "Mahasiswa mampu menganalisis aspek-aspek internal dan eksternal arsitektur dalam menilai arsitektur yang baik (good architecture)",
+      "Mahasiswa mampu menerapkan ide yang didapatkan dari analisis dalam konsep desain arsitektur",
+      "Mahasiswa mampu menganalisis desain arsitektur dan dampaknya pada ruang kota",
+      "Students are able to explain the three pillars in architecture as stated in Vitruvian triumvirates",
+      "Students are able to appreciate and criticise architectural works proportionally",
+      "Students are able to analyse architecture designs that are designed by machine (AI generated architecture)",
+      "Students are able to analyse how an architectural work is used by its users and the social impact given to the surrounding community",
+      "Students are able to explain the importance of precedent learning in architectural design",
+      "Students are able to analyse preliminary design drawings (plan, elevation, section)",
+      "Students are able to analyse internal and external aspects of architecture in assessing good architecture",
+      "Students are able to apply ideas obtained from analyses in architectural design concepts",
+      "Students are able to analyse architectural design and its impact on urban space"
+    ]
   },
   {
     "id": "AR2120",
@@ -1350,7 +1382,19 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu mendeskripsikan prinsip sistem struktur dan dimensioning bangunan bertingkat rendah dan atap bentang sedang dengan menggunakan bambu, kayu solid, dan kayu rekayasa.",
+      "Mampu mendeskripsikan berbagai macam jenis konstruksi lantai, dinding, dan atap pada bangunan bertingkat rendah dan atap bentang sedang dengan menggunakan bambu, kayu solid, dan kayu rekayasa.",
+      "Mampu menganalisa secara konseptual perilaku vector-active dan bulk-active.",
+      "Mampu merancang konsep sistem struktur dan konstruksi bangunan bertingkat rendah dan atap bentang sedang dengan menggunakan bambu, dan kayu solid.",
+      "Mampu merancang konsep sistem struktur dan konstruksi bangunan bertingkat rendah dan atap bentang sedang dengan menggunakan kayu rekayasa.",
+      "Able to describe the structural system principles and dimensioning of low-rise and medium-span roof buildings using bamboo, solid wood, and engineered wood.",
+      "Able to describe various types of floor, wall, and roof construction in low-rise and medium-span roof buildings using bamboo, solid wood, and engineered wood.",
+      "Able to conceptually analyse vector-active and bulk-active behaviour.",
+      "Able to design the concept of structural system and construction of low-rise and medium-span roof buildings using bamboo and solid wood.",
+      "Able to design the concept of structural system and construction of low-rise buildings and medium-span roofs using engineered wood."
+    ]
   },
   {
     "id": "AR2131",
@@ -1365,7 +1409,15 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu memberikan definisi, lingkup, konteks dan definisi dari Arsitektur di Indonesia",
+      "Mampu mengidentifikasi karakter kultural dan fisik dari arsitektur asli Indonesia.",
+      "Mampu memberi contoh-contoh wujud persentuhan antara arsitektur asli Indonesia dengan arsitektur di Asia Tenggara, Arsitektur di Indonesia bagian Barat, Arsitektur di Indonesia bagian Timur, Arsitektur dimasa kebudayaan Hindu-Buddha dan Islam, Arsitektur di Masa Kolonial Belanda, dan Arsitektur di masa Pasca Kemerdekaan Indonesia (Arsitektur Modern Indonesia)",
+      "Able to provide definition, scope, context and definition of Architecture in Indonesia.",
+      "Able to identify the cultural and physical characteristics of Indonesian indigenous architecture.",
+      "Able to give examples of the contact between Indonesian indigenous architecture and architecture in Southeast Asia, Architecture in Western Indonesia, Architecture in Eastern Indonesia, Architecture during Hindu-Buddhist and Islamic cultures, Architecture in the Dutch Colonial Period, and Architecture in Post-Independence Indonesia (Indonesian Modern Architecture)."
+    ]
   },
   {
     "id": "AR2132",
@@ -1380,7 +1432,17 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu mengoperasikan peralatan fotografi dengan baik",
+      "Mengetahui berbagai genre, teknik pengambilan gambar dan komposisi dalam fotografi",
+      "Mampu mendokumentasikan obyek arsitektural melalui teknik fotografi yang benar",
+      "Mampu mengapresiasi obyek arsitektural dengan konsep visual yang baik.",
+      "Able to operate photography equipment well",
+      "Know the various genres, shooting techniques and composition in photography",
+      "Able to document architectural objects through proper photography techniques.",
+      "Able to appreciate architectural objects with good visual concepts."
+    ]
   },
   {
     "id": "AR2141",
@@ -1425,7 +1487,27 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu berfikir imajinatif dan kreatif dalam mengembangkan gagasan rancangan yang dilatih melalui berbagai metoda yang berbeda di tiap tugasnya",
+      "Mampu mengembangkan ketrampilan komunikasi grafis, maket 3D dan lisan untuk menyampaikan gagasan dan konsep rancangannya dengan efektif.",
+      "Mampu mengembangkan konsep rancangan menjadi gubahan bentuk dan ruang arsitektural melalui metoda parti.",
+      "Mampu mengevaluasi, menilai/ mensintesakan studi preseden, serta mengaplikasikan studi preseden tersebut hingga mengartikulasikannya dalam usulan perancangan",
+      "Mampu menerapkan prinsip-prinsip ergonomic dan perancangan inklusif dalam menyelesaikan perosalan perancangan",
+      "Mampu memahami tapak dan konteks dan memberikan respon terhadapnya melalui bangunan sederhana.",
+      "Mampu mengembangkan eksplorasi material berdasarkan pilihan material seperti kayu dan bambu",
+      "Mampu mengintegrasikan struktur rangka sederhana dengan bentuk arsitektural.",
+      "Mampu mempresentasikan perancangan dalam komposisi serta teknik presentasi manual/dengan tangan",
+      "Able to think imaginatively and creatively in developing design ideas that are trained through a variety of different methods in each task",
+      "Able to develop graphic, 3D mock-up and oral communication skills to convey ideas and design concepts effectively.",
+      "Able to understand the site and context and respond to them through simple buildings.",
+      "Able to evaluate, assess/synthesise precedent studies, and apply the precedent studies to articulate them in the design proposal.",
+      "Able to apply the principles of ergonomics and inclusive design in solving design problems",
+      "Able to understand the site and context and respond to them through simple buildings.",
+      "Able to develop material exploration based on material choices such as wood and bamboo",
+      "Able to integrate simple frame structure with architectural form.",
+      "Able to present the design in composition as well as manual/hand-held presentation techniques."
+    ]
   },
   {
     "id": "AR2201",
@@ -1440,7 +1522,35 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu mengidentifikasi teori desain dari obyek arsitektur yang diamati",
+      "Mampu mengidentifikasi konteks sejarah dan budaya dari obyek arsitektur yang diamati",
+      "Mampu memaparkan kajian sejarah pada lokasi, berkaitan dengan artefak khas yang ada",
+      "Mampu menjelaskan konteks dan bagaimana obyek arsitektur bisa dihasilkan pada wilayah tertentu",
+      "Mampu menganalisis elemen sistem bangunan terutama sistem struktur dan utilitas yang ada",
+      "Mampu mengidentifikai elemen struktur dan material yang digunakan beserta sistem sambungan yang ada",
+      "Mampu mengidentifikasi cara kerja bangunan terkait fisika bangunannya",
+      "Mampu mengidentifikai sistem pendukung berupa utilitas pada bangunan dan perannya untuk mendukung fungsi bangunan",
+      "Mampu memahami aspek operasional pada bangunan yang diamati dikaitkan dengan pengelolaan serta penyelesaian dari masalah yang timbul akibat penerapan satu sistem tertentu",
+      "Mahasiswa mampu mendokumentasikan dengan baik data lapangan ke catatan atau laporan kunjungan",
+      "Mahasiswa mampu mempresentasikan sistem bangunan yang diamati",
+      "Mahasiswa dapat menyebarluaskan hasil kunjungan dan pengamatan dalam bentuk acara diseminasi serta buku hasil kunjungan.",
+      "Mahasiswa mampu mengorganisasi kegiatan ke lapangan mulai dari persiapan, perjalanan dan mengurus berbagai aspek berkaitan dengan korespondensi dan pelaporan",
+      "Able to identify design theories from the observed architectural objects",
+      "Able to identify the historical and cultural context of the observed architectural objects",
+      "Able to explain the historical study of the location, related to the existing typical artefacts",
+      "Able to explain the context and how architectural objects can be produced in certain areas",
+      "Able to analyse building system elements, especially existing structural and utility systems",
+      "Able to identify structural elements and materials used along with the existing connection system",
+      "Able to identify how the building works related to building physics",
+      "Able to identify supporting systems in the form of utilities in buildings and their role to support building functions",
+      "Able to understand the operational aspects of the observed building associated with the management and resolution of problems arising from the application of a particular system.",
+      "Students are able to properly document field data into notes or visit reports",
+      "Students are able to present the building system observed",
+      "Students are able to disseminate the results of visits and observations in the form of dissemination events and visit result books.",
+      "Students are able to organise activities to the field starting from preparation, travel and taking care of various aspects related to correspondence and reporting."
+    ]
   },
   {
     "id": "AR2211",
@@ -1455,7 +1565,15 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu memahami (menganalisis dan mengevaluasi) keterkaitan antara teori-teori perilaku lingkungan dan alasan penggunaannya dalam perancangan arsitektur (Environmental Cognition Theory, Env,ironmental Stress Theory and Theurapeutic Theory, Privacy, Personal Space, and Territory, Environmental Preference Theory, Place Attachment Theory, dan Environmental Affordance Theory)",
+      "Mampu menjelaskan hubungan sebab-akibat antara lingkungan yang dirancang oleh arsitek dan manusia sebagai pengguna lingkungan tersebut dengan menjelaskan teori-teori berkaitan dengan perilaku yang relevan dengan persoalan-persoalan perancangan",
+      "Mampu menjelaskan kriteria-kritera perancangan yang disebutkan di dalam teori dan bagaimana menerapkan dalam solusi atas persoalan perancangan",
+      "Able to understand (analyse and evaluate) the relationship between theories of environmental behaviour and the reasons for their use in architectural design (Environmental Cognition Theory, Environmental Stress Theory and Theurapeutic Theory, Privacy, Personal Space, and Territory, Environmental Preference Theory, Place Attachment Theory, and Environmental Affordance Theory).",
+      "Able to explain the cause-and-effect relationship between the environment designed by architects and humans as users of the environment by explaining theories related to behaviour relevant to design issues.",
+      "Able to explain the design criteria mentioned in the theory and how to apply them in the solution of design problems."
+    ]
   },
   {
     "id": "AR2220",
@@ -1500,7 +1618,19 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu memahami keunikan filosofi arsitektur di Indonesia berikut tradisi budayanya, yang tertuang dalam tipologi dan gaya pada arsitektur di Indonesia.",
+      "Mampu memahami konteks kesejarahan, budaya, konteks dan teknologi dari suatu rancangan bangunan.",
+      "Mampu mengaplikasikan teknik pendokumentasian grafis (sketsa dan fotografi)",
+      "Mampu mengaplikasikan teknik pengukuran bangunan",
+      "Mampu mengaplikasikan teknik fotogrametri",
+      "Able to understand the uniqueness of architectural philosophy in Indonesia and its cultural traditions, which are expressed in typologies and styles in Indonesian architecture.",
+      "Able to understand the historical, cultural, context and technological context of a building design.",
+      "Able to apply graphic documentation techniques (sketching and photography)",
+      "Able to apply building measurement techniques",
+      "Able to apply photogrammetric techniques"
+    ]
   },
   {
     "id": "AR2250",
@@ -1515,7 +1645,17 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Mampu memahami pengetahuan konseptual dan keterampilan berpikir komputasional menggunakan pemrograman visual",
+      "Mampu memahami pengetahuan dasar mengenai konsep geometri komputasional",
+      "Mampu mengaplikasikan berpikir komputasional untuk eksplorasi kreatif pemodelan parametrik",
+      "Mampu mengembangkan keterampilan berkomunikasi lewat kerjasama tim dan pembuatan portofolio",
+      "Able to understand conceptual knowledge and computational thinking skills using visual programming",
+      "Able to understand basic knowledge of computational geometry concepts",
+      "Able to apply computational thinking for creative exploration of parametric modelling",
+      "Able to develop communication skills through teamwork and portfolio creation"
+    ]
   },
   {
     "id": "AR2255",
@@ -2115,7 +2255,15 @@
     "prasyarat": [],
     "bobot": {},
     "tips": [],
-    "referensi": []
+    "referensi": [],
+    "cpmk": [
+      "Memahami konsep dan prinsip fundamental komponen BIM sebagai obyek geometri dan unit informasi.",
+      "Memahami konsep, prinsip fundamental dan metode pemodelan parametrik pada BIM",
+      "Mampu menggunakan metode pemodelan parametrik BIM untuk menciptakan desain obyek BIM parametrik",
+      "Understand the fundamental concepts and principles of BIM components as object geometry and information units. geometry and information units.",
+      "Understand the concepts, fundamental principles and methods of parametric modelling in BIM",
+      "Able to use BIM parametric modelling methods to create parametric BIM object design"
+    ]
   },
   {
     "id": "AR4114",
