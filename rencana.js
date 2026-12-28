@@ -76,6 +76,35 @@ function hapusDariRencana(kode) {
   tampilkanRencana();
 }
 
+const MINIMUM_SKS = 144;
+
+const ringkasan = document.createElement("div");
+total.after(ringkasan);
+
+function tampilkanSisaSks(sks) {
+  ringkasan.replaceChildren();
+
+  let prodiku = "";
+  try {
+    prodiku = localStorage.getItem("prodiku") ?? "";
+  } catch (error) {
+    console.warn(error);
+  }
+  if (!prodiku) return;
+
+  const teks = document.createElement("p");
+  const sisa = Math.max(0, MINIMUM_SKS - sks);
+  teks.textContent = sisa > 0
+    ? `${sks} dari minimum ${MINIMUM_SKS} SKS, sisa ${sisa} SKS lagi.`
+    : `${sks} SKS, sudah memenuhi minimum ${MINIMUM_SKS} SKS.`;
+
+  const bar = document.createElement("progress");
+  bar.max = MINIMUM_SKS;
+  bar.value = Math.min(sks, MINIMUM_SKS);
+
+  ringkasan.append(teks, bar);
+}
+
 function tampilkanRencana() {
   const rencana = bacaRencana();
   const matkul = semuaMatkul.filter((mk) => rencana.includes(mk.kode));
@@ -106,7 +135,10 @@ function tampilkanRencana() {
     ? "Belum ada matkul. Simpan dari halaman detail."
     : `${matkul.length} matkul, total ${sks} SKS`;
 
-    tampilkanProgres(matkul);
+  tampilkanSisaSks(sks);
+  tampilkanProgres(matkul);
+ 
+  tampilkanProgres(matkul);
 }
 
 async function mulai() {
