@@ -33,9 +33,10 @@ Rencanaku dan pilihan prodi disimpan di browser masing-masing.
 Cek kembali ke dosen pengampu dan
 [SIX](https://six.itb.ac.id/pub/kur2024).
 
-## Ikut menambah penjelasan
+## Kirim feedback
 
-Buka halaman matkul, klik **Usulkan penjelasan**, lalu kirim issue.
+Buka halaman matkul, klik **Kirim feedback**, lalu isi bagian yang
+diperlukan saja: info matkul, laporan bug, atau usul fitur.
 Perlu akun GitHub.
 
 ## Menjalankan di komputer

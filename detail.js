@@ -33,17 +33,22 @@ function tambahPenjelasan(paragraf) {
 
 function tambahTombolUsul(mk) {
   const url = new URL("https://github.com/far1648/Wiki-Matkul-ITB/issues/new");
-  url.searchParams.set("title", `Penjelasan: ${mk.kode} ${mk.nama}`);
-  url.searchParams.set("body", "Tulis penjelasan, tips, atau referensi di sini:\n\n");
+  url.searchParams.set("template", "feedback.yml");
+  url.searchParams.set("title", `Feedback: ${mk.kode} ${mk.nama}`);
+  url.searchParams.set("matkul", `${mk.kode} ${mk.nama}`);
 
   const link = document.createElement("a");
   link.href = url.href;
-  link.textContent = "Usulkan penjelasan";
+  link.textContent = "Kirim feedback";
   link.target = "_blank";
   link.rel = "noopener";
 
+  const keterangan = document.createElement("small");
+  keterangan.textContent =
+    " Info matkul, lapor bug, atau usul fitur. Cukup isi yang diperlukan.";
+
   const p = document.createElement("p");
-  p.append(link);
+  p.append(link, keterangan);
   wadah.append(p);
 }
 
@@ -147,7 +152,7 @@ function tambahCatatanKosong(mk) {
   if (kosong.length === 0) return;
 
   const p = document.createElement("p");
-  p.textContent = `Data ${kosong.join(" dan ")} belum tersedia. Kalau kamu tahu, kirim lewat "Usulkan penjelasan" di bawah.`;
+  p.textContent = `Data ${kosong.join(" dan ")} belum tersedia. Kalau kamu tahu, kirim lewat "Kirim feedback" di bawah.`;
   wadah.append(p);
 }
 

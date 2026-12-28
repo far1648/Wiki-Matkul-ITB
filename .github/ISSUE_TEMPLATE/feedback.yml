@@ -1,0 +1,54 @@
+name: Kirim feedback
+description: Tambah info matkul, lapor bug, atau usul fitur
+body:
+  - type: markdown
+    attributes:
+      value: >
+        **Tidak semua kolom wajib diisi.** Cukup isi bagian yang kamu
+        perlukan, sisanya biarkan kosong.
+
+  - type: markdown
+    attributes:
+      value: "## Info mata kuliah"
+
+  - type: input
+    id: matkul
+    attributes:
+      label: Mata kuliah
+      placeholder: "Contoh: FI1101 Fisika Dasar I"
+
+  - type: textarea
+    id: penjelasan
+    attributes:
+      label: Penjelasan
+
+  - type: textarea
+    id: tips
+    attributes:
+      label: Tips belajar
+
+  - type: textarea
+    id: referensi
+    attributes:
+      label: Referensi
+
+  - type: textarea
+    id: penilaian
+    attributes:
+      label: Bobot penilaian dan batas indeks
+      description: Sebutkan juga semester dan dosennya kalau tahu.
+
+  - type: markdown
+    attributes:
+      value: "## Lapor bug atau usul fitur"
+
+  - type: textarea
+    id: bug
+    attributes:
+      label: Lapor bug
+      description: Apa yang terjadi, di halaman mana, dan memakai perangkat apa?
+
+  - type: textarea
+    id: fitur
+    attributes:
+      label: Usul fitur
