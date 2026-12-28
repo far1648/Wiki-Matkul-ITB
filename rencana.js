@@ -102,7 +102,26 @@ function tampilkanSisaSks(tersimpan) {
   } catch (error) {
     console.warn(error);
   }
+  if (!prodiku) {
+    const ajakan = document.createElement("p");
+    const link = document.createElement("a");
+    link.href = "index.html";
+    link.textContent = "Pilih prodi di halaman utama";
+    ajakan.append(
+      link,
+      ` untuk melihat SKS matkul wajib dan sisa SKS menuju minimum ${MINIMUM_SKS} SKS.`
+    );
+    ringkasan.append(ajakan);
+    return;
+  }
+
   const wajib = new Set(daftarWajib[prodiku] ?? []);
+  if (wajib.size === 0) {
+    const info = document.createElement("p");
+    info.textContent = "Data matkul wajib untuk prodi ini belum tersedia.";
+    ringkasan.append(info);
+    return;
+  }
   if (wajib.size === 0) return;
 
   const jumlahSks = (matkul) => matkul.reduce((jumlah, mk) => jumlah + mk.sks, 0);
