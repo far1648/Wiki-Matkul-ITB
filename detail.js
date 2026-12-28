@@ -131,6 +131,20 @@ function tambahTombolSimpan(mk) {
   wadah.append(tombol);
 }
 
+function tambahTautanSix(nomor) {
+  if (!nomor || nomor.length === 0) return;
+
+  const link = document.createElement("a");
+  link.href = `https://six.itb.ac.id/pub/kur2024/matakuliah/${nomor}`;
+  link.textContent = "Lihat di SIX";
+  link.target = "_blank";
+  link.rel = "noopener";
+
+  const p = document.createElement("p");
+  p.append(link);
+  wadah.append(p);
+}
+
 function tampilkanDetail(mk, kelompok) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
@@ -154,6 +168,7 @@ function tampilkanDetail(mk, kelompok) {
   tambahTabelIndeks(mk.indeks);
   tambahBagian("Tips Belajar", mk.tips);
   tambahBagian("Referensi", mk.referensi);
+  tambahTautanSix(mk.six);
   tambahTombolUsul(mk);
 }
 
@@ -187,10 +202,11 @@ async function muatDetail() {
 
     const daftarKode = await (await fetch("data/kode.json")).json();
     const awalan = mk.kode.match(/^[A-Z]+/)?.[0];
-    [mk.cpmk, mk.kajian] = await Promise.all([
+    [mk.cpmk, mk.kajian] = await Promise.all(   [mk.cpmk, mk.kajian, mk.six] = await Promise.all([
       muatPerKode("data/cpmk.json", mk.kode),
       muatPerKode("data/kajian.json", mk.kode),
-    ]);
+      muatPerKode("data/six.json", mk.kode),
+    ]););
     tampilkanDetail(mk, daftarKode[awalan] ?? "Lainnya");
 
   } catch (error) {
