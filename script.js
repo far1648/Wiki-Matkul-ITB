@@ -141,6 +141,7 @@ function teksCari(mk) {
     mk.kode,
     ...(mk.deskripsi ?? []),
     ...(mk.cpmk ?? []),
+    ...(mk.kajian ?? []),
     ...(mk.tips ?? []),
     ...(mk.referensi ?? []),
     ...(mk.prasyarat ?? []),
@@ -244,14 +245,14 @@ function ubahPilihan() {
   saringDaftar();
 }
 
-async function muatCpmk() {
+async function muatTambahan(file, kunci) {
   try {
-    const respons = await fetch("data/cpmk.json");
+    const respons = await fetch(file);
     if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
 
-    const semuaCpmk = await respons.json();
+    const data = await respons.json();
     for (const mk of semuaMatkul) {
-      mk.cpmk = semuaCpmk[mk.kode] ?? [];
+      mk[kunci] = data[mk.kode] ?? [];
       mk.teks = teksCari(mk);
     }
     if (inputCari.value.trim()) saringDaftar();
@@ -267,7 +268,8 @@ async function mulai() {
 
   pulihkanPilihan();
   saringDaftar();
-  muatCpmk();
+  muatTambahan("data/cpmk.json", "cpmk");
+  muatTambahan("data/kajian.json", "kajian");
 }
 
 inputCari.addEventListener("input", ubahPilihan);
