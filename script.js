@@ -19,6 +19,7 @@ tombolSesudah.type = "button";
 tombolSebelum.textContent = "← Sebelumnya";
 tombolSesudah.textContent = "Selanjutnya →";
 navigasi.append(tombolSebelum, " ", infoHalaman, " ", tombolSesudah);
+navigasi.className = "navigasi";
 daftar.after(navigasi);
 
 function tampilkanDaftar(matkul, halaman = 1) {
