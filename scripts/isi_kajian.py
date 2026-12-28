@@ -44,11 +44,15 @@ def skor_inggris(teks):
     selisih = sum(zipf_frequency(k, "en") - zipf_frequency(k, "id") for k in kata)
     return selisih / max(1, len(kata))
 
+def topik_inggris(teks):
+    skor = skor_inggris(teks)
+    ada_kata_hubung = re.search(r"\b(of|the|and)\b", teks, re.I)
+    return skor >= 1 or (skor > 0 and bool(ada_kata_hubung))
 
 def buang_topik_inggris(topik):
     if not any(skor_inggris(t) < -1 for t in topik):
         return topik
-    return list(dict.fromkeys(t for t in topik if skor_inggris(t) < 1))
+    return list(dict.fromkeys(t for t in topik if not topik_inggris(t)))
 
 def simpan_kajian(cache):
     kode_ada = {mk["kode"] for mk in baca_json(MATKUL)}

@@ -401,8 +401,7 @@
     "Cahaya sebagai sumber energi biosistem",
     "Proses fotosinthesis",
     "Bioenergetika chloroplas dan mitochondria",
-    "Perambatan sinyal pada sel saraf",
-    "Light as a source of biosystem energy"
+    "Perambatan sinyal pada sel saraf"
   ],
   "FI1203": [
     "Muatan dan gaya listrik (hukum Coulomb)",
@@ -436,7 +435,6 @@
     "Fungsi analitik dan integral kontur",
     "Deret laurent",
     "Teorema residu dan aplikasinya",
-    "Gamma function and beta function",
     "Error function",
     "Laurent series"
   ],
@@ -760,7 +758,6 @@
     "Struktur elektronik bahan: konduktivitas listrik dan klasifikasi bahan logam, isolator, dan semikonduktor, sifat magnet bahan"
   ],
   "FI2171": [
-    "Internet of Things (IoT)",
     "Machine Learning",
     "Arsitektur sistem IoT"
   ],
@@ -960,8 +957,7 @@
     "Sukuk Negara Ritel",
     "Asuransi Syariah",
     "Pemodelan Bagi Hasil Investasi Modal Kecil",
-    "Bank Financial Balance Sheet",
-    "Ijarah (Rent) and Hiwalah (Transfer of Debt)"
+    "Bank Financial Balance Sheet"
   ],
   "AK2171": [
     "Pendahuluan",
@@ -1281,7 +1277,6 @@
     "Algoritma Grover",
     "Algoritma Deutsch-Jozsa",
     "Density matrix",
-    "Dynamic map and Quantum channel",
     "Quantum computing",
     "Quantum gates"
   ],
@@ -1453,8 +1448,7 @@
     "Metode visualisasi data untuk memahami pola dan hubungan dalam data fisis",
     "Dasar-dasar pemrosesan citra",
     "Metoda pemrosesan citra untuk pemrosesan data fisis",
-    "Penggabungan visualisasi data dan pemrosesan citra dalam fisika",
-    "Basic of image processing"
+    "Penggabungan visualisasi data dan pemrosesan citra dalam fisika"
   ],
   "FI3171": [
     "Elektronika digital dan arsitektur mikrokontroller",
@@ -1511,8 +1505,7 @@
     "Aplikasi praktis pemodelan sederhana dan pembangkitan data",
     "Pengetahuan komprehensif pemodelan dan generasi data",
     "Peracangan pemodelan sederhana dan pembangkitan data",
-    "Contoh implementasi pemodelan sederhana dan generasi data",
-    "Simple modeling design and data generation"
+    "Contoh implementasi pemodelan sederhana dan generasi data"
   ],
   "FI3263": [
     "Pendahuluan Kecerdasan Buatan, Chaos, dan Nonlinearitas sistem Fisis Bumi",
@@ -1590,8 +1583,7 @@
     "Jenis-jenis mesin pasca panen produk pertanian tebu dan kelapa sawit",
     "Jenis-jenis mesin pasca panen produk kehutanan",
     "Jenis-jenis mesin pasca panen produk perikanan",
-    "Rancangan dan desain mesin pasca panen",
-    "Post-harvest machine design and design"
+    "Rancangan dan desain mesin pasca panen"
   ],
   "PP2211": [
     "Ruang lingkup ilmu pangan",
@@ -1770,7 +1762,6 @@
   ],
   "BA2203": [
     "Genetika Mendel",
-    "Extension of Mendelism",
     "Pautan, Pindah Silang dan Pemetaan Kromosom",
     "Variasi Jumlah dan Struktur Kromosom",
     "Pewarisan Karakter Kompleks",
@@ -1801,8 +1792,7 @@
     "Analisis Dimensional untuk Perpindahan Panas (Sistem Non-isotermis)",
     "Mekanisme Peristiwa Perpindahan Massa",
     "Difusi dan Konveksi Massa",
-    "Persamaan Peubah Massa (Kontinuitas) dan Analisis Bilangan Tak Berdimensi",
-    "Basic Theory of Momentum Transfer"
+    "Persamaan Peubah Massa (Kontinuitas) dan Analisis Bilangan Tak Berdimensi"
   ],
   "BA2206": [
     "Neraca Massa Sistem Tanpa Reaksi Biokimia",
@@ -2690,9 +2680,7 @@
     "Penggunaan Turunan",
     "Integral",
     "Penggunaan Integral",
-    "Fungsi Transenden",
-    "Application of derivaties",
-    "Application of integral"
+    "Fungsi Transenden"
   ],
   "PP4205": [
     "Prinsip-prinsip dasar teknologi pemrosesan produk segar untuk memperpanjang masa simpan",
@@ -3734,8 +3722,7 @@
     "Perkerasan bandara (sisi udara)",
     "Hierarki pelabuhan dan prinsip perencanaan pelabuhan serta masterplan",
     "Penanganan barang di pelabuhan",
-    "Tata letak dan perencanan kawasan pelabuhan",
-    "Port area layout and planning"
+    "Tata letak dan perencanan kawasan pelabuhan"
   ],
   "BI2103": [
     "Dasar informasi biologi",
@@ -4137,7 +4124,6 @@
     "Pengujian dan sifat material akibat beban kejut (uji impak)",
     "Pengujian dan sifat material akibat beban dinamik (uji fatigue)",
     "Pengujian dan sifat material akibat beban creep (uji creep)",
-    "Pengujian dan sifat material akibat beban termal (thermal conductivity, thermal diffusivity, specific heat capacity, coefficient of thermal expansion)",
     "Standar internasional pengujian material"
   ],
   "MT3103": [
@@ -4310,9 +4296,7 @@
     "Konsep Tegangan dan Regangan",
     "Continuum Plasticity (Kriteria Luluh dan Anisotropi Plastis)",
     "Analisis Tegangan-Regangan Plastis (Metode Klasik: Ideal Work and Force Balance Methods)",
-    "Analisis Tegangan-Regangan Plastis (Metoda Klasik: Upper-bound and Slip-Line Field Methods)",
     "Geometri Daerah Deformasi Plastis",
-    "Proses Deformasi Plastis (Sistem dan Klasifikasi Proses Deformasi Sheet Metal Forming, Forming Limit Diagram & Formability of Sheet Metal, Bulk Metal Forming: Rolling, Forging)",
     "Pengaruh Proses Deformasi Plastis terhadap Karakteristik Material"
   ],
   "MT4115": [
@@ -4597,8 +4581,7 @@
     "Karakter tumbuhan : Pengenalan jenis tumbuhan hutan; karakter khas; metode identifikasi",
     "Eksplorasi jenis-jenis tumbuhan hutan berpotensi bioprospek",
     "Metabolit sekunder : Fungsi metabolit sekunder; Kelompok utama metabolit sekunder; Contoh tumbuhan penghasil metabolit sekunder",
-    "Metode-metode dalam bioprospeksi tumbuhan: ethnobotanical study; koleksi dan preparasi, ekstraksi dan metode biproses",
-    "Concept of bioprospection, forest bioprospect and human life"
+    "Metode-metode dalam bioprospeksi tumbuhan: ethnobotanical study; koleksi dan preparasi, ekstraksi dan metode biproses"
   ],
   "EB2201": [
     "Human anatomical & physiological organization: organisasi struktural & fisiologis manusia (sistem organ), terminologi dan kerangka referensi anatomis, karakteristik kehidupan",
@@ -5116,8 +5099,7 @@
     "Format dan standar",
     "Kompres",
     "Citra, audio, video, dan realitas virtual",
-    "Kekayaan intelektual",
-    "Image, audio, video, and virtual reality"
+    "Kekayaan intelektual"
   ],
   "II2221": [
     "Konsep dan strategi analisis bisnis",
@@ -5314,8 +5296,7 @@
     "Forensik Web dan Dark Web",
     "Forensik Data dan Basis Data",
     "Forensik Multimedia",
-    "Pelaporan Hasil Forensik Digital untuk Proses Hukum",
-    "Operating System Forensics (Windows, Linux, and Android)"
+    "Pelaporan Hasil Forensik Digital untuk Proses Hukum"
   ],
   "TK2101": [
     "Pengantar mikrobiologi",
@@ -5581,8 +5562,7 @@
     "Metode inventarisasi hutan",
     "Model pertumbuhan pohon",
     "Model pemanfaatan hasil hutan",
-    "Analisis model dinamika tegakan hutan",
-    "Model of tree growth"
+    "Analisis model dinamika tegakan hutan"
   ],
   "BW4110": [
     "Pengertian, tujuan, ruang lingkup dan kebijakan pemerintah yang terkait dengan pemanenan hasil hutan",
@@ -5851,8 +5831,7 @@
     "Konsep pengendalian proses secara statistik (SPC)",
     "Diagram kendali proses dan analisis kapabilitas proses",
     "Pengolahan data urut waktu",
-    "Rancangan percobaan lanjut",
-    "Data summarization and visual display"
+    "Rancangan percobaan lanjut"
   ],
   "TK4005": [
     "Prinsip dasar korosi elektrokimia",
@@ -6139,8 +6118,7 @@
     "Neraca Energi Sistem dengan Reaksi Biokimia Tunggal",
     "Neraca Energi Sistem dengan Reaksi Biokimia Jamak",
     "Neraca Energi Sistem Tak Tunak (Dinamik)",
-    "Aplikasi Neraca Energi Sistem Dinamik dalam Sistem Hayati",
-    "Mass Balance of Dynamic System"
+    "Aplikasi Neraca Energi Sistem Dinamik dalam Sistem Hayati"
   ],
   "BE2103": [
     "Neraca Mol",
@@ -6215,8 +6193,7 @@
     "Analisis dimensional untuk perpindahan panas (sistem non-isotermis)",
     "Mekanisme Peristiwa Perpindahan Massa",
     "Difusi dan Konveksi Massa",
-    "Persamaan Peubah Massa (Kontinuitas) dan analisis Bilangan tak berdimensi",
-    "Basic Theory of Momentum Transfer"
+    "Persamaan Peubah Massa (Kontinuitas) dan analisis Bilangan tak berdimensi"
   ],
   "BE3103": [
     "Konsep dasar biosafety",
@@ -6328,8 +6305,7 @@
     "Biogas II: Proses Produksi Hidrogen",
     "Oleokimia dan Biodiesel",
     "Teknologi Elektrokimia Mikroba",
-    "Green Chemistry dalam Produksi Bahan Bakar berbasis Biomassa",
-    "Oleochemistry and Biodiesel"
+    "Green Chemistry dalam Produksi Bahan Bakar berbasis Biomassa"
   ],
   "BE4203": [
     "Pengantar Regulasi dan Standar Bioproduk",
@@ -6575,8 +6551,6 @@
     "Pirometalurgi alumunium",
     "Pirometalurgi magnesium",
     "Pirometalurgi logam lainnya",
-    "Pyrometallurgy of lead and zinc",
-    "Pyrometallurgy of tin",
     "Pyrometallurgy of magnesium"
   ],
   "MG4021": [
@@ -6710,7 +6684,6 @@
     "Kendali proses level 1",
     "Kendali proses level 2",
     "Aplikasi kendali proses di industri metalurgi",
-    "Block diagram of a control system",
     "PLC/DCS (Level 1), HMI"
   ],
   "MG4025": [
@@ -6810,9 +6783,7 @@
     "Pengolahan bijih non ferous lainnya",
     "Global metal demand",
     "Mineral value added",
-    "Industrial mineral processing",
-    "Processing of tin ore",
-    "Processing of iron ore"
+    "Industrial mineral processing"
   ],
   "MG4024": [
     "Teknologi pembuatan besi dan baja",
@@ -7251,9 +7222,7 @@
   "TM4016": [
     "Unconventional hydrocarbon termasuk oil dan gas tight sands, coalbed methane (CBM), gas dan oil shales, dan gas hydrat",
     "CBM sebagai unconventional gas dan pengaruh geologi tehadap batubara.",
-    "Lapisan batubara sebagai reservoir rekah alam; Sorption Analisis reservoir; Field Operation; Water production and disposal; Model matematika; Simulasi reservoir CBM; Reservoir Management CBM",
-    "Gas alam hidrat, kadar air gas alam, pembentukan hidrat, eksploitasi dan produksi gas hidrat",
-    "Natural Gas Hydrates and environment; Water Content of natural gas; Hydrate formation; Eksploitasi dan produksi hidrat gas"
+    "Gas alam hidrat, kadar air gas alam, pembentukan hidrat, eksploitasi dan produksi gas hidrat"
   ],
   "TA2201": [
     "Pendahuluan Tambang Terbuka",
@@ -7614,7 +7583,6 @@
     "Metode penambangan bawah tanah batubara",
     "Pemanfaatan batubara : metalurgical coal",
     "Batubara dan masa depan",
-    "History of Coal Development in Indonesia",
     "Coal Genesis"
   ],
   "TA3210": [
@@ -8300,7 +8268,6 @@
     "Koreksi radiometrik",
     "Koreksi geometrik",
     "Klasifikasi citra",
-    "Thermal and multi/hyper-spectral penginderan jauh",
     "Pengolahan citra digital",
     "Pemetaan lidar",
     "Penginderaan jauh gelombang mikro",
@@ -9051,8 +9018,7 @@
     "Tekanan dan gaya hidrodinamika",
     "Gaya hidrodinamika pada pola aliran sederhana",
     "Teori gelombang linier",
-    "Gaya gelombang",
-    "Type of flow"
+    "Gaya gelombang"
   ],
   "KL3102": [
     "Derajat Kebebasan Tunggal",
@@ -9067,7 +9033,6 @@
     "e. Gerakan relatif / gempa",
     "Respons dinamika struktur terhadap beban acak/random.",
     "Dengan pendekatan domain frekuensi dan pendekatan domain waktu",
-    "Single Degree of Freedom (SDOF)",
     "b. Eigen value dan eigen vector"
   ],
   "IL1201": [
@@ -9430,8 +9395,7 @@
   ],
   "PL4044": [
     "Dasar Perencanaan Pariwisata",
-    "Pengembangan Pariwisata dalam Perencanaan",
-    "Basic of Tourism Planning"
+    "Pengembangan Pariwisata dalam Perencanaan"
   ],
   "PL4051": [
     "Ekonomi dalam Perencanaan",
@@ -10261,8 +10225,7 @@
     "U1 Komunikasi",
     "U2 Berpikir Kritis, Penyelesaian Masalah, Pengambilan Keputusan",
     "U3 Literasi data dan Analisis",
-    "U4 Kerjasama Tim dan Kepemimpinan",
-    "Literation and Analysis Data"
+    "U4 Kerjasama Tim dan Kepemimpinan"
   ],
   "BM3110": [
     "Kuliah ini membahas biodiversitas bakteri, keragaman metabolisme bakteri, ekologi bakteri sampai aplikasi bakteri dalam kehidupan, misalnya dalam industri, lingkungan, kesehatan maupun penelitian lainnya."
@@ -10344,8 +10307,7 @@
     "U1 Komunikasi",
     "U3 Literasi Data dan Analisis",
     "U4 Kerjasama Tim dan Kepemimpinan",
-    "Design",
-    "Literation and Analysis Data"
+    "Design"
   ],
   "BM4101": [
     "Dasar pengelolaan laboratorium (sarana prasarana, instrumen, dan dokumen)",
@@ -10405,7 +10367,6 @@
     "Aplikasi next generation sequencing dalam diagnostik",
     "Aplikasi Biosensor dalam diagnostik",
     "Internet of things dalam diagnostik",
-    "Point of care diagnostik",
     "Sensitivitas dan spesifisitas tes diagnostik"
   ],
   "BM4203": [
@@ -10438,7 +10399,6 @@
     "Biodiesel",
     "Bioetanol",
     "Oleokimia",
-    "Global and Indonesia Energy Mix",
     "Biohydrogen",
     "Oleochemistry"
   ],
@@ -10913,8 +10873,7 @@
     "Temple in Sumatra",
     "Temple in West Java",
     "Temple in Central Java",
-    "Temple in East Java",
-    "Trowulan and Majapahit Terracotta"
+    "Temple in East Java"
   ],
   "SR2203": [
     "Seni Rupa Prasejarah India",
@@ -10955,8 +10914,7 @@
     "Karya arsitektur",
     "Karya kerajinan",
     "Perkembangan Seni Rupa Islam di Indonesia",
-    "Analisis Karya Seni Rupa Islam",
-    "The Development of Islamic Fine Arts in Indonesia"
+    "Analisis Karya Seni Rupa Islam"
   ],
   "SR3130": [
     "Pengantar Kajian Perempuan",
@@ -11009,9 +10967,7 @@
     "Tinjauan kebudayaan posmodern",
     "Paradigma seni dalam era posmodern",
     "Selayang pandang seni rupa modern di Asia (Cina, Jepang, India)",
-    "Selayang pandang seni rupa modern di Indonesia",
-    "A glimpse of modern art in Asia (China, Japan, India)",
-    "A glimpse of modern art in Indonesia"
+    "Selayang pandang seni rupa modern di Indonesia"
   ],
   "SR2002": [
     "Pengantar Perkuliahan",
@@ -11128,8 +11084,7 @@
     "Metodologi Penciptaan Seni",
     "Laboratorium dan Kerja Studio Seni Rupa",
     "Kreativitas",
-    "Proses Kreatif/Proses Produksi",
-    "Laboratorium and studio practice in art"
+    "Proses Kreatif/Proses Produksi"
   ],
   "SR4115": [
     "Pengantar Perkuliahan",
@@ -11164,13 +11119,7 @@
     "Seni rupa modern Indonesia: periode 1960an",
     "Seni rupa modern Indonesia: periode 1970an",
     "Seni rupa modern Indonesia: periode 1980an",
-    "Seni rupa modern Indonesia: periode 1990an",
-    "Indonesian modern art: the 1930s period",
-    "Indonesian modern art: the 1940s period",
-    "Indonesian modern art: the 1950s period",
-    "Indonesian modern art: the 1960s period",
-    "Indonesian modern art: the 1970s period",
-    "Indonesian modern art: the 1990s period"
+    "Seni rupa modern Indonesia: periode 1990an"
   ],
   "SR4116": [
     "Pengertian dan ruang lingkup sosiologi",
@@ -11517,7 +11466,6 @@
     "Menghitung signifikansi, asosiasi, RR, OR, AR",
     "studi kasus",
     "UU No. 23 of 1992",
-    "Prosodemic and holomiantic spread",
     "Matrix n x n",
     "Data processing"
   ],
@@ -12291,8 +12239,7 @@
     "Mitigasi di Skala Perkotaan dan Regional",
     "Strategi mitigasi di perkotaan",
     "Integrasi mitigasi dalam perencanaan tata ruang",
-    "Studi kasus mitigasi di kota-kota besar",
-    "Analysis of inventory data"
+    "Studi kasus mitigasi di kota-kota besar"
   ],
   "TL4208": [
     "Pengenalan Pemodelan Pencemaran Udara",
@@ -12349,8 +12296,7 @@
     "Aplikasi Pemodelan untuk Manajemen Kualitas Udara",
     "Penggunaan model untuk perencanaan dan kebijakan",
     "Simulasi skenario mitigasi",
-    "Studi kasus aplikasi model dalam pengambilan keputusan",
-    "Case study of regional scale model application"
+    "Studi kasus aplikasi model dalam pengambilan keputusan"
   ],
   "TL4210": [
     "Kebijakan Lingkungan Kebijakan lingkungan, aspek teknologi, ekonomi, kelembagaan, dan hukum",
@@ -13367,7 +13313,6 @@
     "Sejarah Singkat Kedirgantaraan",
     "Lingkungan Penerbangan",
     "Struktur Ringan dan Material: the Strength of Flight",
-    "Propulsi: the Power of Flight",
     "Sistem Pesawat Udara: the Muscle of Flight",
     "Mekanika Terbang: the Soul of Flight",
     "Desain dan Sertifikasi: Integration",
@@ -13713,13 +13658,11 @@
     "Menangkap Waktu dan Animasi",
     "Rekaman dan Mediatisasi",
     "Budaya Sinema dan Perluasannya",
-    "Film dalam Seni Rupa",
-    "Film in the Arts"
+    "Film dalam Seni Rupa"
   ],
   "AE4033": [
     "Sistem komunikasi pesawat udara: radio VHF, radio HF, komunikasi satelit, datalink, sistem audio kokpit, perekam suara kokpit (CVR), dan emergency locator transmitter (ELT)",
     "Sistem navigasi pesawat udara: ADF, VOR, DME, ILS, radar altimeter, sistem navigasi inersial (INS), sistem navigasi satelit global (GNSS), navigasi area (RNAV), dan flight management system (FMS)",
-    "Sistem pengamatan pesawat udara: radar cuaca, transponder ATC, traffic alert and colision avoidance system (TCAS), automatic dependent surveillance-broadcast (ADS-B), dan ground proximity warning system (GPWS)",
     "Perencanaan sistem navigasi penerbangan"
   ],
   "SR3126": [
@@ -13754,7 +13697,6 @@
     "Kelanjutan Media (Abad 21)",
     "Seni Media Baru di Indonesia",
     "Understanding Media",
-    "The Internet, Big Data and AI",
     "New Media Arts in Indonesia"
   ],
   "SA4114": [
@@ -13774,8 +13716,7 @@
     "Akuisisi Data",
     "Tunnel angin",
     "Teknik Pengukuran",
-    "Pengenalan Instrumen Pengukuruan Mekanika Terbang",
-    "Error and Data Analysis"
+    "Pengenalan Instrumen Pengukuruan Mekanika Terbang"
   ],
   "SR2106": [
     "Estetika dan Filsafat Seni",
@@ -13917,8 +13858,7 @@
     "Psikologi Seni",
     "Kreativitas",
     "Proses Kreasi dan Apresiasi Seni",
-    "Seni sebagai Terapi",
-    "Psychology of Art"
+    "Seni sebagai Terapi"
   ],
   "SR3228": [
     "Pengantar Antropologi",
@@ -14146,8 +14086,7 @@
     "Komponen Jet (Inlet dan Nozzle, Compressor, Combustion",
     "Analisis performa roket propelan",
     "Propelan cair dan padat",
-    "Propulsi hybrid dan electric",
-    "Review of thermodyamics and thermochemistry"
+    "Propulsi hybrid dan electric"
   ],
   "AE3204": [
     "Pengenalan Dinamika Terbang",
@@ -14536,8 +14475,7 @@
     "Kanal ion",
     "Kotranspor oleh simporter dan antiporter",
     "Transpor antar sel",
-    "Tren riset biomembran",
-    "Cotransport by simporter and antiporter"
+    "Tren riset biomembran"
   ],
   "KI2121": [
     "Dasar-dasar analisis kimia yang mencakup pemahaman tentang cara penyiapan sampel dan pengukuran",
@@ -14598,8 +14536,7 @@
     "Spektrometri Raman",
     "Turbidimetri dan Nefelometri",
     "Fluorometri Molekul",
-    "Spektrometri Serapan Sinar X",
-    "Turbidimetry and Nephelometry"
+    "Spektrometri Serapan Sinar X"
   ],
   "AS2202": [
     "Prinsip-prinsip dasar fisika/mekanika statistik",
@@ -14635,8 +14572,7 @@
     "Evolusi bintang dengan transfer massa",
     "Bintang-bintang mampat (compact) dalam sistem bintang ganda berdekatan dan skenario pembentukannya",
     "Fisika piringan akresi",
-    "Pembangkitan energi oleh akresi",
-    "Review of single star evolution"
+    "Pembangkitan energi oleh akresi"
   ],
   "AE4099": [
     "Perumusan Persoalan Teknik",
@@ -14874,8 +14810,7 @@
     "Potensiometri dan Voltammetri",
     "Perancangan dan Pelaksanaan Mini Project",
     "Kemajuan-1,2,3,4,5 mini project",
-    "Laporan akhir mini project",
-    "Final Report of the Mini Project"
+    "Laporan akhir mini project"
   ],
   "KI4035": [
     "Pengantar peran bahan kimia anorganik di industri kimia dan petrokimia",
@@ -15425,7 +15360,6 @@
     "geografi dan logika spasial",
     "aturan lingkungan",
     "fungsi naratif dari ruang dan lokasi",
-    "Langkah World Building 2: Visualizing the World.",
     "Mengubah konsep dunia menjadi representasi visual melalui:",
     "visualisasi lokasi utama",
     "suasana lingkungan dan tone visual",
@@ -15545,8 +15479,7 @@
     "Pesan&Konten Media",
     "Kanal Media",
     "Pengukuran dan Tujuan Media",
-    "Audience & Media",
-    "Message&Content of Media"
+    "Audience & Media"
   ],
   "DK3076": [
     "Dasar-dasar pemrograman dan coding",
@@ -15931,8 +15864,7 @@
     "Pola spasiotemporal dari distribusi organisme",
     "Biogeografi Indonesia",
     "Biogeografi Konservasi",
-    "Pemodelan pola spasiotemporal distribusi organisme",
-    "Biogeography of Indonesia"
+    "Pemodelan pola spasiotemporal distribusi organisme"
   ],
   "BI4108": [
     "Anatomi dan Morfologi Serangga (Kepala, Toraks, Abdomen);",
@@ -15969,8 +15901,6 @@
     "Konsep Dasar Populasi dan Metapopulasi",
     "Struktur Genetik Populasi dan Kesetimbangan Hardy-Weinberg",
     "Bahasa Indonesia English Level",
-    "Konsep Dasar Populasi dan Metapopulasi Population and Metapopulation Concepts Expose",
-    "Struktur Genetik Populasi dan Kesetimbangan Hardy-Weinberg Population Genetic Structure and Hardy-Weinberg Equilibrium Explore",
     "Faktor-faktor yang Mempengaruhi Variasi Genetik Populasi",
     "Dinamika Populasi dan Kelangsungan Populasi",
     "Aplikasi Genetika Populasi dalam Konservasi"
@@ -16116,8 +16046,6 @@
     "Gambar Model Hidup - Gestur Aktif",
     "Gambar Model Hidup - Kontur dan Gerak",
     "Ujian Akhir Semester",
-    "Understanding of Model Drawing",
-    "Model Drawing and Art Academy",
     "Live Model Drawing-Male",
     "Live Model Drawing-Female"
   ],
@@ -16164,7 +16092,6 @@
     "Gaya terdistribusi",
     "Gaya dalam",
     "Gesekan",
-    "Frame sctructure and machine",
     "Internal force"
   ],
   "MS2100": [
@@ -16416,8 +16343,7 @@
     "Kestabilan sistem",
     "Respon frekuensi, Bode plot",
     "State space dan sistem waktu diskrit",
-    "PLC dan diagram ladder",
-    "Transfer Function and Block Diagram"
+    "PLC dan diagram ladder"
   ],
   "MS3200": [
     "Pendahuluan tentang Konsep dan Filosofi Desain dan Rekayasa Sistem Mekanikal dan Termofluida. Contoh-contoh dan Fungsi Sistem Mekanikal dan Termofluida (Alat transport di industri dan bangunan gedung, Sistem plambing, Sistem Udara Tekan dan Gas industri, Sistem Pemadam Kebakaran Berbasis Air, Sistem Ventilasi dan Pengondisian Udara). Pengenalan penggambaran sistem (diagram skematik sistem dan peralatan utama, penjelasan fungsi dan manfaat sistem).",
@@ -16605,7 +16531,6 @@
     "Penukar Panas Pipa Ganda dan Hairpin",
     "Penukar Panas Pipa dan Cangkang",
     "Penukar Panas Bersirip Pelat",
-    "Penukar Panas Plate and Frame",
     "Penukar Panas Pendinginan Udara",
     "Kondensor",
     "Menara Pendingin",
@@ -16830,8 +16755,6 @@
     "Data GeoSpasial Real-Time untuk Pemantauan Parameter Kota Cerdas",
     "Penerapan Analisis Spasial untuk Menyelesaikan Masalah Spasial",
     "Analisis Prediktif dalam Perencanaan Kota Cerdas",
-    "3D-GIS in Smart City Planning and Development",
-    "Mobile GIS in Smart City Data Collection and Public Engagement",
     "Real-Time GeoSpatial Data for Smart City Parameter Monitoring"
   ],
   "BI3208": [
@@ -17284,8 +17207,7 @@
     "Modernisme baru dan Post Modernisme.",
     "Desain Nusantara dan Indonesia.",
     "Perkembangan Desain Produk di Indonesia.",
-    "Nusantara and Indonesian Design",
-    "Development of Product Design in Indonesi"
+    "Nusantara and Indonesian Design"
   ],
   "DP3004": [
     "Pengenalan Riset Desain Produk",
@@ -17315,8 +17237,7 @@
     "Ruang Lingkup Kerja Profesi Desain Produk",
     "Pengetahuan dan wawasan tentang Program Studi Desain Produk, FSRD, ITB.",
     "Pengetahuan dan wawasan tentang bidang keilmuan dan profesi Desain Produk secara umum.",
-    "Tata Tulis Laporan Kegiatan Kerja Profesi Desain Produk.",
-    "Knowledge and insight about the Product Design Study Program, FSRD, ITB"
+    "Tata Tulis Laporan Kegiatan Kerja Profesi Desain Produk."
   ],
   "DP4005": [
     "Identifikasi Nilai Budaya Lokal",
@@ -17550,8 +17471,7 @@
     "Panduan untuk menavigasi proses mendesain Produk Sirkular",
     "Desain Produk untuk masa depan berkelanjutan",
     "Inspirasi desain dan kemasan ramah lingkungan.",
-    "Studi tentang strategi desain ekonomi sirkular",
-    "Inspiration design and eco-friendly packaging"
+    "Studi tentang strategi desain ekonomi sirkular"
   ],
   "DP3243": [
     "Pendahuluan Biomimikri",
@@ -18182,7 +18102,6 @@
     "Strategi Pemasaran (STP dan 4P Marketing Mix)",
     "Keberlanjutan dan Etika dalam Pemasaran",
     "Pemasaran Global",
-    "Marketing Strategy (STP and 4P Marketing Mix)",
     "Global Marketing"
   ],
   "MK2202": [
@@ -18449,7 +18368,6 @@
   ],
   "MK3016": [
     "Fondasi masyarakat",
-    "Theorty of Change",
     "Bisnis model untuk bisnis berbasis misi"
   ],
   "MK3017": [
@@ -19888,7 +19806,6 @@
     "Project Manajemen Data",
     "Statistik Deskriptif dan Visualisasi Data",
     "Teori Probabilitas",
-    "Sampling, Estimasi, and Confidence Interval",
     "Pengujian Hipotesis",
     "Analisa Variansi",
     "Analisa Regresi Sederhana",
@@ -20668,8 +20585,7 @@
     "Kontaminan dan kontaminasi dalam pemrosesan pangan",
     "Konsep Good Manufacturing Practice (GMP)",
     "Konsep HACPP",
-    "ISO22000",
-    "Dynamic modeling of food processing"
+    "ISO22000"
   ],
   "PG2206": [
     "Distilasi sederhana",
@@ -21190,7 +21106,6 @@
   "MB4023": [
     "Makna pemerekan, rantai nilai merek, dan peran merek",
     "Elemen merek dan posisi merek",
-    "Proses audit pemerekan (brand inventory and brand exploratory)",
     "Riset merek",
     "Strategi komunikasi merek terintegrasi"
   ],
@@ -21199,8 +21114,7 @@
     "Konten dan Manajemen Media Sosial",
     "Optimisasi Mesin Pencari (SEO) dan Pemasaran Mesin Pencari (SEM)",
     "Analitik dan Pengukuran Kinerja Digital",
-    "Digital Marketing Strategy",
-    "Search Engine Optimization (SEO) and Search Engine Marketing (SEM)"
+    "Digital Marketing Strategy"
   ],
   "MB4027": [
     "Aliansi Strategis & IEPSA",
@@ -21473,7 +21387,6 @@
     "Strategi Pemasaran (STP dan 4P Marketing Mix)",
     "Keberlanjutan dan Etika dalam Pemasaran",
     "Pemasaran Global",
-    "Marketing Strategy (STP and 4P Marketing Mix)",
     "Global Marketing"
   ],
   "MK2252": [
@@ -21963,7 +21876,6 @@
     "Kompartemen model dan kekekalan massa",
     "Model ekosistem sederhana:",
     "Model dengan siklus C (karbon), N (nitrogen), P (fosforus)",
-    "The Fasham-Ducklow-McKelvie (FDM)-Model",
     "Persamaan diferensial parsial dalam model ekosistem",
     "Diskritisasi vertikal",
     "Aplikasi model ekosistem:",
@@ -23067,8 +22979,7 @@
     "Apotek",
     "Iklan",
     "Studi kasus",
-    "Obat Tradisional, Obat Herbal Terstandard and Fitofarmaka",
-    "GDP and distributor"
+    "Obat Tradisional, Obat Herbal Terstandard and Fitofarmaka"
   ],
   "FA2012": [
     "Pendahuluan, lingkungan, manusia dan lingkungan, pencemaran lingkungan dan dampak terhadap kesehatan manusia, toksikologi lingkungan",
@@ -23534,7 +23445,6 @@
   "TI3105": [
     "Kerangka Analisis Sistem Produksi",
     "Sistem Produksi Tepat Waktu",
-    "Theory of Constraint: teknik Drum-Buffer-Rope (DBR) dan penerapan Optimal Production Theory (OPT)",
     "Load Oriented Manufacturing Control (LOMC) System",
     "Sistem Jaringan Produksi",
     "Sistem produksi berbasis proyek",
@@ -23579,8 +23489,7 @@
     "Verifikasi dan Validasi Model",
     "Analisis Output",
     "Analisis Perbandingan Sistem",
-    "Simulasi Determinisitik",
-    "Data Collection and Analysis of Input Data"
+    "Simulasi Determinisitik"
   ],
   "TI3202": [
     "Definisi Logistik dan Supply Chain Management",
@@ -23798,7 +23707,6 @@
   "TI4035": [
     "Konsep dan Model Sistem Kompensasi",
     "Strategi Organisasi, Strategi Manajemen SDM dan Desain Sistem Kompensasi",
-    "Prinsip Pay for Person, Position and Performance",
     "Metoda Penyusunan Komponen Pay for Person",
     "Metoda Perhitungan Pay for Position",
     "Asuransi, Pensiun, Jaminan Hari Tua dan Kesejahteraan Pegawai",
@@ -24094,7 +24002,6 @@
     "Rangkaian Sekuensial Sinkron",
     "Rangkaian Sekuensial Asinkron",
     "Perancangan Sistem Digital",
-    "History of digital system",
     "Arithmatic Operation",
     "Digital System Design"
   ],
@@ -24145,8 +24052,7 @@
     "Parameter Desain dan Isu-Isu MOS Logic",
     "Bagian Keluaran dan Penguat Daya",
     "Bipolar transistor",
-    "MOS transistor",
-    "Output Stage and Power Amplifier"
+    "MOS transistor"
   ],
   "EL2205": [
     "Dioda: Karakterisasi dan Analisis Rangkaian Aplikasi",
@@ -24201,8 +24107,7 @@
     "Frekuensi Analisis Sinyal dan Sistem",
     "Transformasi Fourier Diskrit dan FFT (Fast Fourier Transform)",
     "Implementasi Sistem Waktu Diskrit",
-    "Desain Filter Digital",
-    "Design of Digital Filter"
+    "Desain Filter Digital"
   ],
   "EL3011": [
     "Pengantar",
@@ -24237,7 +24142,6 @@
     "Timer",
     "Interupsi",
     "FreeRTOS",
-    "Internet of Things",
     "Kendali motor digital",
     "Digital I/O",
     "Analog I/O",
@@ -24448,8 +24352,7 @@
     "Sistem Formularium dan Formularium Nasional",
     "Standar Minimal Farmasi di RS",
     "Kunjungan/Visit ke RS, Kuliah Lapangan",
-    "Primary Health Care /Puskesmas",
-    "Drug Management in Hospitals and Puskesmas"
+    "Primary Health Care /Puskesmas"
   ],
   "FK3132": [
     "Pengantar produk biologi",
@@ -25239,8 +25142,7 @@
     "DKV Masa Orde Baru:",
     "Perkembangan industri media, iklan, propaganda modern, dan budaya visual populer.",
     "DKV Abad 21 dan Perkembangan Teknologi Digital: Transformasi desain digital, budaya visual internet, dan tantangan masa depan DKV.",
-    "History of Visual Communication Design in Indonesia: Perjalanan perkembangan disiplin DKV sebagai bidang keilmuan dan profesi di Indonesia.",
-    "VCD in the New Order Era: Development of media industry, advertising, propaganda, and popular visual culture."
+    "History of Visual Communication Design in Indonesia: Perjalanan perkembangan disiplin DKV sebagai bidang keilmuan dan profesi di Indonesia."
   ],
   "DK3074": [
     "wawasan perkembangan media untuk anak-anak",
@@ -25880,7 +25782,6 @@
     "Western Indonesia",
     "Sunda Exposure",
     "Sumatra Exposure",
-    "Java and Madura Exposure",
     "Borneo Island",
     "Eastern Indonesia Region",
     "Sulawesi Island",
@@ -26175,7 +26076,6 @@
     "Konsep fasies, seri fasies metamorphosis",
     "Macam-macam matamorf/batuan metamorf",
     "Dinamo-termal",
-    "Definition of magma",
     "Rock type",
     "Frozen Rocks:"
   ],
@@ -26550,8 +26450,7 @@
     "Lito, bio, dan kronostratigrafi",
     "Korelasi:",
     "Korelasi dan Sejarah geologi",
-    "Aplikasi Stratigrafi",
-    "Progradation, Aggradation, and Retrogradation"
+    "Aplikasi Stratigrafi"
   ],
   "GL2202": [
     "Pendahuluan (Sistem koordinat, Geofisika Umum: - Sistem tata surya - Medan magnetik - Gravitasi - Gelombang elektromagnetik - Geodinamika - Pembentukan), Planet Bumi (Perkembangan teori evolusi alam semesta - Pembentukan bumi), Geodinamika dan Tektonik Lempeng (Teori tektonik lempeng Proses dinamika bumi)",
@@ -26700,7 +26599,6 @@
     "Metoda konsentrasi",
     "Dampak penambangan dan pemrosesan mineral terhadap",
     "lingkungan",
-    "Mapping of mine area",
     "Rock sampling"
   ],
   "GL4031": [
@@ -26793,7 +26691,6 @@
     "Survei Lain yang Dilakukan di Daerah Geotermal: - Volkanostratigrafi - Hidrogeokimia",
     "Survei udara tanah",
     "Type",
-    "Geothermometers: Water Geothermometer and Gas Geothermometer Mineral Geothermometer:",
     "Clay mineral geothermometer",
     "Other mineral geoindicators",
     "Volcanostratigraphy",
@@ -26884,8 +26781,7 @@
     "Kemungkinan konflik antar wilayah",
     "Beach System",
     "Sedimentigenous, Biogenic, Autigenic",
-    "Sampling Method",
-    "Paleoclimate, Paleoseanography, and paleotsunami"
+    "Sampling Method"
   ],
   "GL4020": [
     "Pendahuluan.",
@@ -26949,7 +26845,6 @@
     "Pemekaran Benua:",
     "Pemekaran oleh mantle plumes",
     "Pandangan terhadap toeri mantle plume",
-    "Kerak basin and range struktur",
     "Cekungan Sedimen Benua:",
     "Klasifikasi cekungan",
     "Mekanisme penurunan cekungan",
@@ -27015,7 +26910,6 @@
     "Hubungan Antar Batuan:",
     "Batuan beku, piroklastik, sedimen dan metamorf",
     "Observasi lapangan dan laboratorium",
-    "Indikatriks and Skiodrom Indikatriks:",
     "Frozen Rocks:"
   ],
   "GL2207": [
@@ -27061,7 +26955,6 @@
     "Magmatisme kontinental aktif - Magmatisme Flood",
     "Laporan Akhir Kuliah (Petrogenesis Batuan Volkanik di salah",
     "satu gunungapi di Indonesia)",
-    "Magma and rocks",
     "Rock Chemistry",
     "Sunda Arc Magmatism - Japanese Arc Magmatism",
     "Banda Arc Magmatism"
@@ -27198,7 +27091,6 @@
     "Penggunaan Batubara dan Dampaknya terhadap Lingkungan",
     "Penggunaan Khusus Batubara: Coal Gasification, Underground",
     "Traditional model",
-    "A modern model of Coal Organic Petrology:",
     "Maseral type"
   ],
   "GL3104": [
@@ -27395,7 +27287,6 @@
     "Manufaktur IC; Kemasan IC",
     "Manufaktur IC; Pengujian & Keandalan",
     "Tren dan Tantangan Masa Depan",
-    "Crystal Growth and Silicon Wafer",
     "Pattern Transfer"
   ],
   "EL4023": [
@@ -27462,7 +27353,6 @@
     "Client Server Programming",
     "Keamanan Jaringan",
     "Aplikasi Pemrograman Jaringan",
-    "Review of TCP/IP",
     "Unix Programming Model"
   ],
   "EL4042": [
@@ -27528,8 +27418,7 @@
     "Operasi morfologi",
     "Rekonstruksi citra hasil proyeksi",
     "Pemampatan data citra",
-    "Dasar-dasar pengenalan pola",
-    "2D system and matrix review"
+    "Dasar-dasar pengenalan pola"
   ],
   "EL4004": [
     "Komponen sistem penggerak listrik",
@@ -28271,7 +28160,6 @@
     "Strategi Pemasaran (STP dan 4P Marketing Mix)",
     "Keberlanjutan dan Etika dalam Pemasaran",
     "Pemasaran Global",
-    "Marketing Strategy (STP and 4P Marketing Mix)",
     "Global Marketing"
   ],
   "MK225X": [
@@ -28489,7 +28377,6 @@
     "Sistem pemroses LNG dan LPG",
     "Regasifikasi LNG",
     "Penyimpanan gas yang dicairkan;",
-    "LNG and LPG processing systems",
     "LNG regasification"
   ],
   "WF4002": [
@@ -28595,8 +28482,7 @@
     "Persiapan bijih, blending, pengecilan ukuran",
     "Pemisahan dan pengayaan",
     "Flotasi",
-    "Hidrometalurgi, pirometalurgi, dan elektrometalurgi.",
-    "hydrometallurgy, pyrometallurgy and electrometallurgy."
+    "Hidrometalurgi, pirometalurgi, dan elektrometalurgi."
   ],
   "TK4038": [
     "Rekayasa sistem produksi senyawa-senyawa hasil metabolisme oleh mikroba",
@@ -28704,7 +28590,6 @@
   ],
   "BA2208": [
     "Genetika Mendel",
-    "Extension of Mendelism",
     "Pautan, Pindah Silang dan Pemetaan Kromosom",
     "Variasi Jumlah dan Struktur Kromosom",
     "Pewarisan Karakter Kompleks",
@@ -28740,8 +28625,7 @@
     "Analisis Dimensional untuk Perpindahan Panas (Sistem Non-isotermis)",
     "Mekanisme Peristiwa Perpindahan Massa",
     "Difusi dan Konveksi Massa",
-    "Persamaan Peubah Massa (Kontinuitas) dan Analisis Bilangan Tak Berdimensi",
-    "Basic Theory of Momentum Transfer"
+    "Persamaan Peubah Massa (Kontinuitas) dan Analisis Bilangan Tak Berdimensi"
   ],
   "BA2210": [
     "Neraca Massa Sistem Tanpa Reaksi Biokimia",

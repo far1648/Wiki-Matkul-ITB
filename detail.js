@@ -142,6 +142,7 @@ function tampilkanDetail(mk, kelompok) {
   tambahTombolSimpan(mk);
   tambahBagian("Informasi", info);
   tambahPenjelasan(mk.deskripsi);
+  tambahBagian("Bahan Kajian", mk.kajian ?? []);
   tambahBagian("Capaian Pembelajaran Mata Kuliah (CPMK)", mk.cpmk ?? []);
   tambahBagian("Prasyarat", mk.prasyarat);
   tambahBagian("Prasyarat", mk.prasyarat);
@@ -156,13 +157,13 @@ function tampilkanDetail(mk, kelompok) {
   tambahTombolUsul(mk);
 }
 
-async function muatCpmk(kode) {
+async function muatPerKode(file, kode) {
   try {
-    const respons = await fetch("data/cpmk.json");
+    const respons = await fetch(file);
     if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
 
-    const semuaCpmk = await respons.json();
-    return semuaCpmk[kode] ?? [];
+    const data = await respons.json();
+    return data[kode] ?? [];
   } catch (error) {
     console.warn(error);
     return [];
@@ -186,7 +187,10 @@ async function muatDetail() {
 
     const daftarKode = await (await fetch("data/kode.json")).json();
     const awalan = mk.kode.match(/^[A-Z]+/)?.[0];
-    mk.cpmk = await muatCpmk(mk.kode);
+    [mk.cpmk, mk.kajian] = await Promise.all([
+      muatPerKode("data/cpmk.json", mk.kode),
+      muatPerKode("data/kajian.json", mk.kode),
+    ]);
     tampilkanDetail(mk, daftarKode[awalan] ?? "Lainnya");
 
   } catch (error) {
