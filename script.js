@@ -52,6 +52,11 @@ function tampilkanDaftar(matkul, halaman = 1) {
   tombolSesudah.disabled = halaman === jumlahHalaman;
 
   const pindah = (tujuan) => {
+    try {
+      sessionStorage.setItem("halaman", tujuan);
+    } catch (error) {
+      console.warn(error);
+    }
     tampilkanDaftar(matkul, tujuan);
     daftar.scrollIntoView();
   };
@@ -174,6 +179,16 @@ function peringkat(mk, kataKunci) {
   return 2;
 }
 
+function halamanTersimpan(jumlah) {
+  let halaman = 1;
+  try {
+    halaman = Number(sessionStorage.getItem("halaman")) || 1;
+  } catch (error) {
+    console.warn(error);
+  }
+  return Math.min(halaman, Math.max(1, Math.ceil(jumlah / BATAS_TAMPIL)));
+}
+
 function saringDaftar() {
  const kataKunci = inputCari.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const paket = daftarPaket.find((p) => p.id === pilihPaket.value);
@@ -199,7 +214,7 @@ function saringDaftar() {
   });
 
   hasil.sort((a, b) => peringkat(a, kataKunci) - peringkat(b, kataKunci));
-  tampilkanDaftar(hasil);
+  tampilkanDaftar(hasil, halamanTersimpan(hasil.length));
 
   if (paket) {
     const ada = new Set(semuaMatkul.map((mk) => mk.kode));
@@ -266,6 +281,11 @@ function pulihkanPilihan() {
 }
 
 function ubahPilihan() {
+  try {
+    sessionStorage.removeItem("halaman");
+  } catch (error) {
+    console.warn(error);
+  }
   simpanPilihan();
   saringDaftar();
 }
