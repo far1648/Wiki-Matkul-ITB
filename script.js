@@ -139,6 +139,7 @@ function teksCari(mk) {
     mk.nama,
     mk.kode,
     ...(mk.deskripsi ?? []),
+    ...(mk.cpmk ?? []),
     ...(mk.tips ?? []),
     ...(mk.referensi ?? []),
     ...(mk.prasyarat ?? []),
