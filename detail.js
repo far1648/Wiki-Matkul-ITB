@@ -142,6 +142,9 @@ function tampilkanDetail(mk, kelompok) {
   tambahTombolSimpan(mk);
   tambahBagian("Informasi", info);
   tambahPenjelasan(mk.deskripsi);
+  tambahPenjelasan(mk.deskripsi);
+  tambahBagian("Capaian Pembelajaran Mata Kuliah (CPMK)", mk.cpmk ?? []);
+  tambahBagian("Prasyarat", mk.prasyarat);
   tambahBagian("Prasyarat", mk.prasyarat);
   tambahTabel(
     "Bobot Penilaian",
