@@ -8,7 +8,25 @@ function tampilkanPesan(teks) {
   pesan.hidden = teks === "";
 }
 
-const BATAS_TAMPIL = 50;
+const pilihBatas = document.getElementById("batas");
+
+try {
+  pilihBatas.value = localStorage.getItem("batas") ?? "10";
+} catch (error) {
+  console.warn(error);
+}
+
+let BATAS_TAMPIL = Number(pilihBatas.value) || 10;
+
+pilihBatas.addEventListener("change", () => {
+  BATAS_TAMPIL = Number(pilihBatas.value);
+  try {
+    localStorage.setItem("batas", pilihBatas.value);
+  } catch (error) {
+    console.warn(error);
+  }
+  ubahPilihan();
+});
 
 const navigasi = document.createElement("div");
 const tombolSebelum = document.createElement("button");
