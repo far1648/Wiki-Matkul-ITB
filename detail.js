@@ -156,6 +156,19 @@ function tampilkanDetail(mk, kelompok) {
   tambahTombolUsul(mk);
 }
 
+async function muatCpmk(kode) {
+  try {
+    const respons = await fetch("data/cpmk.json");
+    if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
+
+    const semuaCpmk = await respons.json();
+    return semuaCpmk[kode] ?? [];
+  } catch (error) {
+    console.warn(error);
+    return [];
+  }
+}
+
 async function muatDetail() {
   const id = new URLSearchParams(window.location.search).get("id");
 
@@ -173,6 +186,7 @@ async function muatDetail() {
 
     const daftarKode = await (await fetch("data/kode.json")).json();
     const awalan = mk.kode.match(/^[A-Z]+/)?.[0];
+    mk.cpmk = await muatCpmk(mk.kode);
     tampilkanDetail(mk, daftarKode[awalan] ?? "Lainnya");
 
   } catch (error) {
