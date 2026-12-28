@@ -202,11 +202,11 @@ async function muatDetail() {
 
     const daftarKode = await (await fetch("data/kode.json")).json();
     const awalan = mk.kode.match(/^[A-Z]+/)?.[0];
-    [mk.cpmk, mk.kajian] = await Promise.all(   [mk.cpmk, mk.kajian, mk.six] = await Promise.all([
+    [mk.cpmk, mk.kajian] = await Promise.all([
       muatPerKode("data/cpmk.json", mk.kode),
       muatPerKode("data/kajian.json", mk.kode),
       muatPerKode("data/six.json", mk.kode),
-    ]););
+    ]);
     tampilkanDetail(mk, daftarKode[awalan] ?? "Lainnya");
 
   } catch (error) {
