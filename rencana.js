@@ -81,7 +81,19 @@ const MINIMUM_SKS = 144;
 const ringkasan = document.createElement("div");
 total.after(ringkasan);
 
-function tampilkanSisaSks(sks) {
+let daftarWajib = {};
+
+async function muatWajib() {
+  try {
+    const respons = await fetch("data/wajib.json");
+    if (!respons.ok) throw new Error(`HTTP ${respons.status}`);
+    daftarWajib = await respons.json();
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+function tampilkanSisaSks(tersimpan) {
   ringkasan.replaceChildren();
 
   let prodiku = "";
@@ -90,17 +102,24 @@ function tampilkanSisaSks(sks) {
   } catch (error) {
     console.warn(error);
   }
-  if (!prodiku) return;
+  const wajib = new Set(daftarWajib[prodiku] ?? []);
+  if (wajib.size === 0) return;
+
+  const jumlahSks = (matkul) => matkul.reduce((jumlah, mk) => jumlah + mk.sks, 0);
+  const sksWajib = jumlahSks(semuaMatkul.filter((mk) => wajib.has(mk.kode)));
+  const sksPilihan = jumlahSks(tersimpan.filter((mk) => !wajib.has(mk.kode)));
+  const terisi = sksWajib + sksPilihan;
+  const sisa = Math.max(0, MINIMUM_SKS - terisi);
 
   const teks = document.createElement("p");
-  const sisa = Math.max(0, MINIMUM_SKS - sks);
-  teks.textContent = sisa > 0
-    ? `${sks} dari minimum ${MINIMUM_SKS} SKS, sisa ${sisa} SKS lagi.`
-    : `${sks} SKS, sudah memenuhi minimum ${MINIMUM_SKS} SKS.`;
+  teks.textContent =
+    `${terisi} dari minimum ${MINIMUM_SKS} SKS ` +
+    `(${sksWajib} wajib + ${sksPilihan} pilihan). ` +
+    (sisa > 0 ? `Sisa ${sisa} SKS lagi.` : "Minimum sudah terpenuhi.");
 
   const bar = document.createElement("progress");
   bar.max = MINIMUM_SKS;
-  bar.value = Math.min(sks, MINIMUM_SKS);
+  bar.value = Math.min(terisi, MINIMUM_SKS);
 
   ringkasan.append(teks, bar);
 }
@@ -135,9 +154,7 @@ function tampilkanRencana() {
     ? "Belum ada matkul. Simpan dari halaman detail."
     : `${matkul.length} matkul, total ${sks} SKS`;
 
-  tampilkanSisaSks(sks);
-  tampilkanProgres(matkul);
- 
+  tampilkanSisaSks(matkul);
   tampilkanProgres(matkul);
 }
 
@@ -148,6 +165,8 @@ async function mulai() {
 
     semuaMatkul = await respons.json();
     await muatPaket();
+    await muatWajib();
+    tampilkanRencana();
     tampilkanRencana();
   } catch (error) {
     console.error(error);
