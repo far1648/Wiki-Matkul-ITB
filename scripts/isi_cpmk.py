@@ -60,6 +60,17 @@ def ambil_semua(belum, cache):
         pekerja.shutdown(cancel_futures=True)
         tulis_json(CACHE, cache)
 
+def gabung_terpotong(cpmk):
+    hasil = []
+    for butir in cpmk:
+        sambungan = butir.startswith("(") or (
+            butir[0].islower() and not re.match(r"[a-z][.)]\s", butir))
+        if hasil and sambungan and not hasil[-1].endswith((".", ";", ":")):
+            hasil[-1] += " " + butir
+        else:
+            hasil.append(butir)
+    return hasil
+
 def main():
     batas = int(sys.argv[1]) if len(sys.argv) > 1 else None
     cache = baca_json(CACHE) if CACHE.exists() else {}
@@ -67,7 +78,10 @@ def main():
 
     ambil_semua(belum, cache)
 
-    hasil = {kode: buang_inggris(cpmk) for kode, cpmk in cache.values() if cpmk}
+    hasil = {
+        kode: buang_inggris(gabung_terpotong(cpmk))
+        for kode, cpmk in cache.values() if cpmk
+    }
     semua = baca_json(MATKUL)
     terisi = 0
     for mk in semua:
