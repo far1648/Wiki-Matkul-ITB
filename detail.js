@@ -156,16 +156,65 @@ function tambahCatatanKosong(mk) {
   wadah.append(p);
 }
 
+function tambahInfobox(mk, kelompok) {
+  const tabel = document.createElement("table");
+  tabel.className = "infobox";
+  tabel.createCaption().textContent = mk.nama;
+
+  const baris = [
+    ["Kode", mk.kode],
+    ["SKS", mk.sks],
+    ["Semester", mk.semester],
+    ["Kelompok", kelompok],
+  ];
+
+  for (const [label, nilai] of baris) {
+    if (!nilai) continue;
+
+    const tr = tabel.insertRow();
+    const th = document.createElement("th");
+    th.textContent = label;
+    tr.append(th);
+    tr.insertCell().textContent = nilai;
+  }
+
+  wadah.append(tabel);
+}
+
+function tambahDaftarIsi() {
+  const judulBagian = wadah.querySelectorAll("h2");
+  if (judulBagian.length < 3) return;
+
+  const kotak = document.createElement("details");
+  kotak.className = "daftar-isi";
+  kotak.open = true;
+
+  const ringkasan = document.createElement("summary");
+  ringkasan.textContent = "Daftar isi";
+
+  const ol = document.createElement("ol");
+  judulBagian.forEach((h2, i) => {
+    h2.id = `bagian-${i + 1}`;
+
+    const link = document.createElement("a");
+    link.href = `#${h2.id}`;
+    link.textContent = h2.textContent;
+
+    const li = document.createElement("li");
+    li.append(link);
+    ol.append(li);
+  });
+
+  kotak.append(ringkasan, ol);
+  judulBagian[0].before(kotak);
+}
+
 function tampilkanDetail(mk, kelompok) {
   document.title = mk.nama;
   judul.textContent = mk.nama;
 
-  const info = [`${mk.sks} SKS`, `Kelompok: ${kelompok}`];
-  if (mk.kode) info.push(`Kode: ${mk.kode}`);
-  if (mk.semester) info.push(`Semester: ${mk.semester}`);
-
+  tambahInfobox(mk, kelompok);
   tambahTombolSimpan(mk);
-  tambahBagian("Informasi", info);
   tambahPenjelasan(mk.deskripsi);
   tambahBagian("Bahan Kajian", mk.kajian ?? []);
   tambahBagian("Capaian Pembelajaran Mata Kuliah (CPMK)", mk.cpmk ?? []);
@@ -181,6 +230,7 @@ function tampilkanDetail(mk, kelompok) {
   tambahBagian("Referensi", mk.referensi);
   tambahTautanSix(mk.six);
   tambahTombolUsul(mk);
+  tambahDaftarIsi();
 }
 
 async function muatPerKode(file, kode) {

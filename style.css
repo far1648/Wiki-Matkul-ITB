@@ -237,3 +237,215 @@ button:disabled {
 .navigasi[hidden] {
   display: none;
 }
+
+/* ===== Tema wiki ===== */
+:root {
+  --latar: #eaecf0;
+  --panel: #ffffff;
+  --teks: #202122;
+  --redup: #54595d;
+  --garis: #a2a9b1;
+  --kepala: #eaecf0;
+  --tautan: #3366cc;
+  --dikunjungi: #6b4ba1;
+  --aksen: #1e3a5f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --latar: #101418;
+    --panel: #1b2026;
+    --teks: #eaecf0;
+    --redup: #a2a9b1;
+    --garis: #54595d;
+    --kepala: #2a3038;
+    --tautan: #88a3e8;
+    --dikunjungi: #b59ad9;
+    --aksen: #6d8fc7;
+  }
+}
+
+body {
+  color: var(--teks);
+  background: var(--latar);
+  border-top: 6px solid var(--aksen);
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 24px 28px;
+  background: var(--panel);
+  border: 1px solid var(--garis);
+}
+
+h1,
+#detail h2 {
+  border-bottom: 1px solid var(--garis);
+}
+
+.utama h1 {
+  margin-bottom: 8px;
+  font-size: 1.9rem;
+}
+
+#detail h2 {
+  font-size: 1.4rem;
+}
+
+a {
+  color: var(--tautan);
+}
+
+a:visited {
+  color: var(--dikunjungi);
+}
+
+select,
+input[type="search"] {
+  color: var(--teks);
+  background: var(--panel);
+  border: 1px solid var(--garis);
+  border-radius: 2px;
+}
+
+button {
+  background: #3366cc;
+  border-radius: 2px;
+}
+
+#daftar-matkul li,
+.utama #daftar-matkul li {
+  margin: 0;
+  padding: 8px 4px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--garis);
+  border-radius: 0;
+}
+
+.utama #daftar-matkul h2 {
+  font-size: 1.15rem;
+}
+
+#daftar-matkul p,
+#pesan,
+footer {
+  color: var(--redup);
+}
+
+table {
+  background: var(--panel);
+}
+
+th,
+td {
+  border: 1px solid var(--garis);
+}
+
+th {
+  background: var(--kepala);
+}
+
+footer {
+  border-color: var(--garis);
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 0;
+    padding: 16px;
+    border: 0;
+  }
+}
+
+/* ===== Bilah atas ===== */
+body {
+  border-top: 0;
+}
+
+.bilah {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 24px;
+  padding: 10px max(16px, calc((100% - 900px) / 2));
+  background: #1e3a5f;
+}
+
+.bilah nav {
+  justify-content: flex-start;
+  gap: 4px 16px;
+}
+
+.bilah a,
+.bilah a:visited {
+  color: white;
+}
+
+.bilah .merek {
+  font-weight: 700;
+}
+
+/* ===== Infobox ===== */
+.infobox {
+  float: right;
+  width: 260px;
+  margin: 0 0 12px 20px;
+  font-size: 0.9rem;
+  background: var(--panel);
+  border: 1px solid var(--garis);
+}
+
+.infobox caption {
+  padding: 8px;
+  font-weight: 700;
+  background: var(--kepala);
+  border: 1px solid var(--garis);
+  border-bottom: 0;
+}
+
+.infobox th,
+.infobox td {
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* garis judul tidak menembus ke belakang infobox */
+#detail h2 {
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 12px;
+  }
+}
+
+/* ===== Daftar isi ===== */
+.daftar-isi {
+  display: table;
+  margin: 16px 0;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  background: var(--kepala);
+  border: 1px solid var(--garis);
+}
+
+.daftar-isi summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.daftar-isi ol {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.daftar-isi a:visited {
+  color: var(--tautan);
+}
