@@ -201,7 +201,6 @@ async function mulai() {
     await muatPaket();
     await muatWajib();
     tampilkanRencana();
-    tampilkanRencana();
   } catch (error) {
     console.error(error);
     total.textContent = "Data gagal dimuat.";
