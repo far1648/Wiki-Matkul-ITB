@@ -40,21 +40,11 @@ navigasi.append(tombolSebelum, " ", infoHalaman, " ", tombolSesudah);
 navigasi.className = "navigasi";
 daftar.after(navigasi);
 
-function bacaRencana() {
-  try {
-    const data = JSON.parse(localStorage.getItem("rencana"));
-    return new Set(Array.isArray(data) ? data : []);
-  } catch (error) {
-    console.warn(error);
-    return new Set();
-  }
-}
-
 function tampilkanDaftar(matkul, halaman = 1) {
   daftar.replaceChildren();
   const awal = (halaman - 1) * BATAS_TAMPIL;
 
-  const rencana = bacaRencana();
+  const rencana = new Set(bacaRencana());
 
   for (const mk of matkul.slice(awal, awal + BATAS_TAMPIL)) {
     const item = document.createElement("li");
@@ -236,7 +226,6 @@ function saringDaftar() {
 
   const hasil = semuaMatkul.filter((mk) => {
     const wajib = mk.kode in semesterMatkul;
-    const teks = teksCari(mk);
     const cocokKata = kataKunci.every((kata) => mk.teks.includes(kata));
     const cocokPaket = !kodePaket || kodePaket.has(mk.kode);
     const cocokProdi = !prodi || awalanKode(mk.kode) === prodi;

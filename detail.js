@@ -53,10 +53,10 @@ function tambahTombolUsul(mk) {
 }
 
 function tambahTabel(judulBagian, judulKolom, baris) {
+  if (baris.length === 0) return;
+
   const h2 = document.createElement("h2");
   h2.textContent = judulBagian;
-
-   if (baris.length === 0) return;
 
   const tabel = document.createElement("table");
   const kepala = tabel.createTHead().insertRow();
@@ -93,16 +93,6 @@ function tambahTabelIndeks(indeks) {
   tambahTabel("Batas Indeks", ["Indeks", "Rentang Nilai"], baris);
 }
 
-function bacaRencana() {
-  try {
-    const data = JSON.parse(localStorage.getItem("rencana"));
-    return Array.isArray(data) ? data : [];
-  } catch (error) {
-    console.warn(error);
-    return [];
-  }
-}
-
 function tambahTombolSimpan(mk) {
   const tombol = document.createElement("button");
   tombol.type = "button";
@@ -119,11 +109,8 @@ function tambahTombolSimpan(mk) {
       ? rencana.filter((kode) => kode !== mk.kode)
       : [...rencana, mk.kode];
 
-    try {
-      localStorage.setItem("rencana", JSON.stringify(baru));
-    } catch (error) {
-      console.warn(error);
-    }
+    simpanRencana(baru);
+    
     perbaruiTeks();
   });
 

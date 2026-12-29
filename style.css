@@ -1,3 +1,30 @@
+/* ===== Warna ===== */
+:root {
+  --latar: #eaecf0;
+  --panel: #ffffff;
+  --teks: #202122;
+  --redup: #54595d;
+  --garis: #a2a9b1;
+  --kepala: #eaecf0;
+  --tautan: #3366cc;
+  --dikunjungi: #6b4ba1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --latar: #101418;
+    --panel: #1b2026;
+    --teks: #eaecf0;
+    --redup: #a2a9b1;
+    --garis: #54595d;
+    --kepala: #2a3038;
+    --tautan: #88a3e8;
+    --dikunjungi: #b59ad9;
+  }
+}
+
+/* ===== Dasar ===== */
 * {
   box-sizing: border-box;
 }
@@ -6,29 +33,45 @@ body {
   margin: 0;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
-  color: #1f2937;
-  background: #f3f4f6;
+  color: var(--teks);
+  background: var(--latar);
 }
 
 main {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 24px 16px;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 24px 28px;
+  background: var(--panel);
+  border: 1px solid var(--garis);
 }
 
 h1 {
   line-height: 1.25;
+  border-bottom: 1px solid var(--garis);
 }
 
 a {
-  color: #1d4ed8;
+  color: var(--tautan);
   text-decoration: none;
+}
+
+a:visited {
+  color: var(--dikunjungi);
 }
 
 a:hover {
   text-decoration: underline;
 }
 
+footer {
+  margin-top: 32px;
+  padding-top: 12px;
+  font-size: 0.85rem;
+  color: var(--redup);
+  border-top: 1px solid var(--garis);
+}
+
+/* ===== Form dan tombol ===== */
 label {
   display: block;
   margin-bottom: 4px;
@@ -38,155 +81,86 @@ label {
 select,
 input[type="search"] {
   width: 100%;
-  padding: 10px 12px;
+  padding: 6px 8px;
   font: inherit;
-  border: 1px solid #d1d5db;
-  border-radius: 8px;
-}
-
-#daftar-matkul {
-  padding: 0;
-  list-style: none;
-}
-
-#daftar-matkul li {
-  margin-bottom: 8px;
-  padding: 12px 16px;
-  background: white;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-}
-
-#daftar-matkul h2 {
-  margin: 0;
-  font-size: 1.1rem;
-}
-
-#daftar-matkul p {
-  margin: 4px 0 0;
   font-size: 0.9rem;
-  color: #6b7280;
-}
-
-#pesan {
-  text-align: center;
-  color: #6b7280;
-}
-
-#detail h2 {
-  margin-top: 24px;
-  font-size: 1.15rem;
-  border-bottom: 1px solid #d1d5db;
-}
-
-footer {
-  margin-top: 32px;
-  padding-top: 12px;
-  font-size: 0.85rem;
-  color: #6b7280;
-  border-top: 1px solid #d1d5db;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  background: white;
-}
-
-th,
-td {
-  padding: 8px 12px;
-  text-align: center;
-  border: 1px solid #e5e7eb;
-}
-
-th {
-  background: #e5e7eb;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-  }
-
-  body {
-    color: #e5e7eb;
-    background: #111827;
-  }
-
-  a {
-    color: #93c5fd;
-  }
-
-  select,
-  input[type="search"] {
-    color: #e5e7eb;
-    background: #1f2937;
-    border-color: #4b5563;
-  }
-
-  #daftar-matkul li,
-  table {
-    background: #1f2937;
-    border-color: #374151;
-  }
-
-  th,
-  td {
-    border-color: #374151;
-  }
-
-  th {
-    background: #374151;
-  }
-
-  #daftar-matkul p,
-  #pesan,
-  footer {
-    color: #9ca3af;
-  }
-
-  #detail h2,
-  footer {
-    border-color: #374151;
-  }
+  color: var(--teks);
+  background: var(--panel);
+  border: 1px solid var(--garis);
+  border-radius: 2px;
 }
 
 button {
   padding: 8px 14px;
   font: inherit;
   color: white;
-  background: #1d4ed8;
+  background: #3366cc;
   border: none;
-  border-radius: 8px;
+  border-radius: 2px;
   cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
 }
 
 progress {
   width: 100%;
 }
 
+/* ===== Tabel ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+}
+
+th,
+td {
+  padding: 8px 12px;
+  text-align: center;
+  border: 1px solid var(--garis);
+}
+
+th {
+  background: var(--kepala);
+}
+
+/* ===== Bilah atas ===== */
+.bilah {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 24px;
+  padding: 10px max(16px, calc((100% - 900px) / 2));
+  background: #1e3a5f;
+}
+
+.bilah nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.bilah a,
+.bilah a:visited {
+  color: white;
+}
+
+.bilah .merek {
+  font-weight: 700;
+}
+
+/* ===== Halaman utama ===== */
 .utama main {
   padding-top: 12px;
 }
 
 .utama h1 {
-  margin: 0;
-  font-size: 1.4rem;
-}
-
-.menu {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin: 4px 0 12px;
+  margin: 0 0 8px;
+  font-size: 1.9rem;
 }
 
 .filter {
@@ -202,29 +176,9 @@ progress {
   font-size: 0.8rem;
 }
 
-.utama select,
-.utama input[type="search"] {
-  padding: 6px 8px;
-  font-size: 0.9rem;
-}
-
-.utama #daftar-matkul li {
-  margin-bottom: 6px;
-  padding: 8px 12px;
-}
-
-.utama #daftar-matkul h2 {
-  font-size: 1rem;
-}
-
-.utama #daftar-matkul p {
-  margin: 0;
-  font-size: 0.8rem;
-}
-
-button:disabled {
-  opacity: 0.4;
-  cursor: default;
+#pesan {
+  text-align: center;
+  color: var(--redup);
 }
 
 .navigasi {
@@ -238,163 +192,51 @@ button:disabled {
   display: none;
 }
 
-/* ===== Tema wiki ===== */
-:root {
-  --latar: #eaecf0;
-  --panel: #ffffff;
-  --teks: #202122;
-  --redup: #54595d;
-  --garis: #a2a9b1;
-  --kepala: #eaecf0;
-  --tautan: #3366cc;
-  --dikunjungi: #6b4ba1;
-  --aksen: #1e3a5f;
+/* ===== Daftar matkul ===== */
+#daftar-matkul {
+  padding: 0;
+  list-style: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --latar: #101418;
-    --panel: #1b2026;
-    --teks: #eaecf0;
-    --redup: #a2a9b1;
-    --garis: #54595d;
-    --kepala: #2a3038;
-    --tautan: #88a3e8;
-    --dikunjungi: #b59ad9;
-    --aksen: #6d8fc7;
-  }
-}
-
-body {
-  color: var(--teks);
-  background: var(--latar);
-  border-top: 6px solid var(--aksen);
-}
-
-main {
-  max-width: 900px;
-  margin: 20px auto;
-  padding: 24px 28px;
-  background: var(--panel);
-  border: 1px solid var(--garis);
-}
-
-h1,
-#detail h2 {
-  border-bottom: 1px solid var(--garis);
-}
-
-.utama h1 {
-  margin-bottom: 8px;
-  font-size: 1.9rem;
-}
-
-#detail h2 {
-  font-size: 1.4rem;
-}
-
-a {
-  color: var(--tautan);
-}
-
-a:visited {
-  color: var(--dikunjungi);
-}
-
-select,
-input[type="search"] {
-  color: var(--teks);
-  background: var(--panel);
-  border: 1px solid var(--garis);
-  border-radius: 2px;
-}
-
-button {
-  background: #3366cc;
-  border-radius: 2px;
-}
-
-#daftar-matkul li,
-.utama #daftar-matkul li {
-  margin: 0;
+#daftar-matkul li {
   padding: 8px 4px;
-  background: transparent;
-  border: 0;
   border-bottom: 1px solid var(--garis);
-  border-radius: 0;
+}
+
+#daftar-matkul h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+#daftar-matkul p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: var(--redup);
 }
 
 .utama #daftar-matkul h2 {
   font-size: 1.15rem;
 }
 
-#daftar-matkul p,
-#pesan,
-footer {
-  color: var(--redup);
+.utama #daftar-matkul p {
+  margin: 0;
+  font-size: 0.8rem;
 }
 
-table {
-  background: var(--panel);
+/* ===== Halaman detail ===== */
+#detail h2 {
+  margin-top: 24px;
+  font-size: 1.4rem;
+  border-bottom: 1px solid var(--garis);
+  /* garis judul tidak menembus ke belakang infobox */
+  overflow: hidden;
 }
 
-th,
-td {
-  border: 1px solid var(--garis);
-}
-
-th {
-  background: var(--kepala);
-}
-
-footer {
-  border-color: var(--garis);
-}
-
-@media (max-width: 600px) {
-  main {
-    margin: 0;
-    padding: 16px;
-    border: 0;
-  }
-}
-
-/* ===== Bilah atas ===== */
-body {
-  border-top: 0;
-}
-
-.bilah {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px 24px;
-  padding: 10px max(16px, calc((100% - 900px) / 2));
-  background: #1e3a5f;
-}
-
-.bilah nav {
-  justify-content: flex-start;
-  gap: 4px 16px;
-}
-
-.bilah a,
-.bilah a:visited {
-  color: white;
-}
-
-.bilah .merek {
-  font-weight: 700;
-}
-
-/* ===== Infobox ===== */
 .infobox {
   float: right;
   width: 260px;
   margin: 0 0 12px 20px;
   font-size: 0.9rem;
-  background: var(--panel);
   border: 1px solid var(--garis);
 }
 
@@ -413,20 +255,6 @@ body {
   vertical-align: top;
 }
 
-/* garis judul tidak menembus ke belakang infobox */
-#detail h2 {
-  overflow: hidden;
-}
-
-@media (max-width: 600px) {
-  .infobox {
-    float: none;
-    width: 100%;
-    margin: 0 0 12px;
-  }
-}
-
-/* ===== Daftar isi ===== */
 .daftar-isi {
   display: table;
   margin: 16px 0;
@@ -448,4 +276,19 @@ body {
 
 .daftar-isi a:visited {
   color: var(--tautan);
+}
+
+/* ===== Layar kecil ===== */
+@media (max-width: 600px) {
+  main {
+    margin: 0;
+    padding: 16px;
+    border: 0;
+  }
+
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 12px;
+  }
 }

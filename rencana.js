@@ -67,12 +67,7 @@ function bacaRencana() {
 }
 
 function hapusDariRencana(kode) {
-  const baru = bacaRencana().filter((item) => item !== kode);
-  try {
-    localStorage.setItem("rencana", JSON.stringify(baru));
-  } catch (error) {
-    console.warn(error);
-  }
+  simpanRencana(bacaRencana().filter((item) => item !== kode));
   tampilkanRencana();
 }
 
@@ -123,7 +118,6 @@ function tampilkanSisaSks(tersimpan) {
     ringkasan.append(info);
     return;
   }
-  if (wajib.size === 0) return;
 
   const jumlahSks = (matkul) => matkul.reduce((jumlah, mk) => jumlah + mk.sks, 0);
   const sksWajib = jumlahSks(semuaMatkul.filter((mk) => wajib.has(mk.kode)));
