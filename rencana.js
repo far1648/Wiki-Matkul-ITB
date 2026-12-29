@@ -56,16 +56,6 @@ async function muatPaket() {
   }
 }
 
-function bacaRencana() {
-  try {
-    const data = JSON.parse(localStorage.getItem("rencana"));
-    return Array.isArray(data) ? data : [];
-  } catch (error) {
-    console.warn(error);
-    return [];
-  }
-}
-
 function hapusDariRencana(kode) {
   simpanRencana(bacaRencana().filter((item) => item !== kode));
   tampilkanRencana();
